@@ -27,7 +27,7 @@
         <tr><td colspan='2' align=center></td></tr>
         <tr>
             <td align=right><strong>Health:</strong></td>
-            <td>6390</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/health.png" title="health" /> 6390</td>
         </tr>
         <tr>
             <td align=right><strong>Armour:</strong></td>
@@ -35,11 +35,11 @@
         </tr>
         <tr>
             <td align=right><strong>Shield health:</strong></td>
-            <td>35000</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/shield.png" title="shield" /> 35000</td>
         </tr>
         <tr>
             <td align=right><strong>Shield regen:</strong></td>
-            <td>336/s</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/shield.png" title="shield" /> 336/s</td>
         </tr>
         <tr>
             <td align=right><strong>Shield radius:</strong></td>
@@ -56,7 +56,7 @@
         </tr>
         <tr>
             <td align=right><strong>Build time:</strong></td>
-            <td>1915 (<a href="#construction">Details</a>)</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/time.png" title="time" /> 1915 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr>
             <td align=right><strong>Maintenance cost:</strong></td>
