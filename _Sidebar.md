@@ -14,7 +14,7 @@
 * <a title="Gantry" href="../wiki/SEB0401">Experimental Factory</a>
 * <a title="Excalibur" href="../wiki/SEB2401">Experimental Point Defence</a>
 * <a title="Panopticon" href="../wiki/SEB3404">Experimental Sensor Array</a>
-* <a title="SEA0004" href="../wiki/SEA0004">Hologram</a>
+* <a title="ASFaux" href="../wiki/SEA4302">False Radar Signal</a>
 * <a title="Wally" href="../wiki/SEL0119">Tech 1 Field Engineer</a>
 * <a title="Mendy Class" href="../wiki/SES0119">Tech 1 Field Engineering Boat</a>
 * <a title="Resupply" href="../wiki/SEB5104">Tech 1 Light Air Staging Facility</a>
@@ -33,7 +33,7 @@
 * <a title="Harrow" href="../wiki/SEB5311">Tech 3 Armored Gate Section</a>
 * <a title="Citadel" href="../wiki/SEB5310">Tech 3 Armored Wall Section</a>
 * <a title="Recoil" href="../wiki/SEB4303">Tech 3 Artillery Defense Grid</a>
-* <a title="Vaxis" href="../wiki/SEA0003">Tech 3 Counterintelligence Satellite</a>
+* <a title="Vaxis" href="../wiki/SEA4301">Tech 3 Counterintelligence Satellite</a>
 * <a title="Nark" href="../wiki/SEA0310">Tech 3 Decoy Plane</a>
 * <a title="Mass Pump 3E" href="../wiki/SEB1312">Tech 3 Engineering Mass Extractor</a>
 * <a title="SEB1313" href="../wiki/SEB1313">Tech 3 Engineering Mass Fabricator</a>
@@ -49,7 +49,7 @@
 * <a title="Aster" href="../wiki/SEL0321">Tech 3 Mobile Strategic Missile Defense</a>
 * <a title="Trickshot" href="../wiki/SEL0323">Tech 3 Mobile Tactical Missile Defense</a>
 * <a title="AM-36 Trinity" href="../wiki/SEB2222">Tech 3 Nuclear Mine</a>
-* <a title="Burning Star" href="../wiki/SEA0002">Tech 3 Observation Satellite</a>
+* <a title="Burning Star" href="../wiki/SEA3301">Tech 3 Observation Satellite</a>
 * <a title="Novax Center" href="../wiki/SEB3303">Tech 3 Satellite Launch Complex</a>
 </p>
 </details>
