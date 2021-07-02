@@ -275,7 +275,7 @@
 <summary>Seraphim</summary>
 <p>
 
-* <a title="Aezesel" href="../wiki/SSB3302">Tech 3 Omni Sensor Suite</a>
+* <a title="Selaez" href="../wiki/SSB3302">Tech 3 Omni Sensor Array</a>
 </p>
 </details>
 <details markdown="1">
