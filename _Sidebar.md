@@ -23,6 +23,7 @@
 * <a title="LSD - Pulse" href="../wiki/SEB4102">Tech 1 Light Shield Generator</a>
 * <a title="Seagull" href="../wiki/SEA0106">Tech 1 Light Torpedo Bomber</a>
 * <a title="AP-12 Trapper" href="../wiki/SEB2220">Tech 1 Pressure Mine</a>
+* <a title="Cochrane" href="../wiki/SES0204">Tech 2 Attack Submarine</a>
 * <a title="PW4TH12-ST Capacitor" href="../wiki/SEB1205">Tech 2 Energy Storage</a>
 * <a title="Fixxie Class" href="../wiki/SES0219">Tech 2 Field Engineering Ship</a>
 * <a title="General Destruction Impasse" href="../wiki/SEB5210">Tech 2 Heavy Wall Section</a>
