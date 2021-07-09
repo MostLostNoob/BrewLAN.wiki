@@ -1,5 +1,5 @@
 <details markdown="1">
-<summary>[Show] <a href="BrewLAN.md">BrewLAN</a></summary>
+<summary>[Show] <a href="BrewLAN">BrewLAN</a></summary>
 <p>
 <table>
 <tr>
@@ -198,7 +198,7 @@
 </p>
 </details>
 <details markdown="1">
-<summary>[Show] <a href="BrewLAN Penetration.md">BrewLAN: Penetration</a></summary>
+<summary>[Show] <a href="BrewLAN Penetration">BrewLAN: Penetration</a></summary>
 <p>
 <table>
 <tr>
@@ -251,7 +251,7 @@
 </p>
 </details>
 <details markdown="1">
-<summary>[Show] <a href="BrewLAN Bletchley Park.md">BrewLAN: Bletchley Park</a></summary>
+<summary>[Show] <a href="BrewLAN Bletchley Park">BrewLAN: Bletchley Park</a></summary>
 <p>
 <table>
 <tr>
@@ -293,7 +293,7 @@
 </p>
 </details>
 <details markdown="1">
-<summary>[Show] <a href="BrewLAN Magnum Dong.md">BrewLAN: Magnum Dong</a></summary>
+<summary>[Show] <a href="BrewLAN Magnum Dong">BrewLAN: Magnum Dong</a></summary>
 <p>
 <table>
 <tr>
@@ -313,7 +313,7 @@
 </p>
 </details>
 <details markdown="1">
-<summary>[Show] <a href="BrewLAN Research & Daiquiris.md">BrewLAN: Research & Daiquiris</a></summary>
+<summary>[Show] <a href="BrewLAN Research & Daiquiris">BrewLAN: Research & Daiquiris</a></summary>
 <p>
 <table>
 <tr>
@@ -376,7 +376,7 @@
 </p>
 </details>
 <details markdown="1">
-<summary>[Show] <a href="BrewLAN Bubble Tea.md">BrewLAN: Bubble Tea</a></summary>
+<summary>[Show] <a href="BrewLAN Bubble Tea">BrewLAN: Bubble Tea</a></summary>
 <p>
 <table>
 <tr>
@@ -412,7 +412,7 @@
 </p>
 </details>
 <details markdown="1">
-<summary>[Show] <a href="BrewLAN Tea Party.md">BrewLAN: Tea Party</a></summary>
+<summary>[Show] <a href="BrewLAN Tea Party">BrewLAN: Tea Party</a></summary>
 <p>
 <table>
 <tr>
@@ -432,7 +432,7 @@
 </p>
 </details>
 <details markdown="1">
-<summary>[Show] <a href="BrewLAN Caffe Corretto.md">BrewLAN: Caffe Corretto</a></summary>
+<summary>[Show] <a href="BrewLAN Caffe Corretto">BrewLAN: Caffe Corretto</a></summary>
 <p>
 <table>
 <tr>
