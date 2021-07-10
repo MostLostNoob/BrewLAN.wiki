@@ -27,7 +27,7 @@
         <tr><td colspan='2' align=center></td></tr>
         <tr>
             <td align=right><strong>Health:</strong></td>
-            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/health.png" title="health" /> 4750</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/health.png" title="Health" /> 4750</td>
         </tr>
         <tr>
             <td align=right><strong>Armour:</strong></td>
@@ -35,7 +35,7 @@
         </tr>
         <tr>
             <td align=right><strong>Shield health:</strong></td>
-            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/shield.png" title="shield" /> 17500 (+336/s)</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/shield.png" title="Shield" /> 17500 (+336/s)</td>
         </tr>
         <tr>
             <td align=right><strong>Shield radius:</strong></td>
@@ -44,11 +44,11 @@
         <tr><td colspan='2' align=center></td></tr>
         <tr>
             <td align=right><strong>Energy cost:</strong></td>
-            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/energy.png" title="energy" /> 0</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/energy.png" title="Energy" /> 0</td>
         </tr>
         <tr>
             <td align=right><strong>Mass cost:</strong></td>
-            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/mass.png" title="mass" /> 0</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/mass.png" title="Mass" /> 0</td>
         </tr>
         <tr>
             <td align=right><strong>Build time:</strong></td>
@@ -56,7 +56,7 @@
         </tr>
         <tr>
             <td align=right><strong>Maintenance cost:</strong></td>
-            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/energy.png" title="energy" /> 15/s</td>
+            <td><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/energy.png" title="Energy" /> 15/s</td>
         </tr>
         <tr><td colspan='2' align=center></td></tr>
         <tr>
