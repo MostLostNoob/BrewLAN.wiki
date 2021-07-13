@@ -90,3 +90,6 @@ It is classified as a experimental shield drone unit with no defined tech level.
 ### Abilities
 Hover over abilities to see effect descriptions.
 * <span title="Has a bubble shield that can protect others" >Shield Dome</span>
+
+<table align=center><td>
+Categories : <a href="_categories.SERAPHIM">SERAPHIM</a> · <a href="_categories.AIR">AIR</a>
