@@ -1,4 +1,4 @@
-Units with the TECH1 category.
+Units with the <code>TECH1</code> category.
 
 * <a href="../wiki/SAA0105">SAA0105: Respirer: Tech 1 Light Gunship</a>
 * <a href="../wiki/SAA0106">SAA0106: Saksinokka: Tech 1 Light Torpedo Bomber</a>

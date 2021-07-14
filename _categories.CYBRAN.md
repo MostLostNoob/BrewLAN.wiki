@@ -1,4 +1,4 @@
-Units with the CYBRAN category.
+Units with the <code>CYBRAN</code> category.
 
 * <a href="../wiki/SRA0106">SRA0106: Gannet: Tech 1 Light Torpedo Bomber</a>
 * <a href="../wiki/SRB1101">SRB1101: W.A.T: Tech 1 Wind Generator</a>

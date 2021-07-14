@@ -1,4 +1,4 @@
-Units with the UEF category.
+Units with the <code>UEF</code> category.
 
 * <a href="../wiki/SEA0105">SEA0105: Pigeon: Tech 1 Light Gunship</a>
 * <a href="../wiki/SEA0106">SEA0106: Seagull: Tech 1 Light Torpedo Bomber</a>

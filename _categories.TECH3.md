@@ -1,4 +1,4 @@
-Units with the TECH3 category.
+Units with the <code>TECH3</code> category.
 
 * <a href="../wiki/SAA0306">SAA0306: Solaris: Tech 3 Heavy Air Transport</a>
 * <a href="../wiki/SAA0313">SAA0313: Helios: Tech 3 Penetration Fighter</a>

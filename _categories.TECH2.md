@@ -1,4 +1,4 @@
-Units with the TECH2 category.
+Units with the <code>TECH2</code> category.
 
 * <a href="../wiki/SAA0201">SAA0201: Beguiler: Tech 2 Decoy Plane</a>
 * <a href="../wiki/SAA0211">SAA0211: Impaler: Tech 2 Tactical Bomber</a>

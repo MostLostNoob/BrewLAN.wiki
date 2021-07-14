@@ -1,4 +1,4 @@
-Units with the STRUCTURE category.
+Units with the <code>STRUCTURE</code> category.
 
 * <a href="../wiki/SAB0105">SAB0105: Tech 1 Hovercraft Factory</a>
 * <a href="../wiki/SAB1101">SAB1101: Lamp: Tech 1 Wind Generator</a>

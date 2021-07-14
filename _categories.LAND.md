@@ -1,4 +1,4 @@
-Units with the LAND category.
+Units with the <code>LAND</code> category.
 
 * <a href="../wiki/SAB0105">SAB0105: Tech 1 Hovercraft Factory</a>
 * <a href="../wiki/SAL0119">SAL0119: Vivifier: Tech 1 Defense Engineer</a>

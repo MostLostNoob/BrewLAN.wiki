@@ -1,4 +1,4 @@
-Units with the AEON category.
+Units with the <code>AEON</code> category.
 
 * <a href="../wiki/SAA0105">SAA0105: Respirer: Tech 1 Light Gunship</a>
 * <a href="../wiki/SAA0106">SAA0106: Saksinokka: Tech 1 Light Torpedo Bomber</a>

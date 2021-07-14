@@ -1,4 +1,4 @@
-Units with the NAVAL category.
+Units with the <code>NAVAL</code> category.
 
 * <a href="../wiki/SEB1102">SEB1102: Tide Pod: Tech 1 Tidal Generator</a>
 * <a href="../wiki/SES0119">SES0119: Mendy Class: Tech 1 Field Engineering Boat</a>

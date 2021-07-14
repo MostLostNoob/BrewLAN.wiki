@@ -1,4 +1,4 @@
-Units with the EXPERIMENTAL category.
+Units with the <code>EXPERIMENTAL</code> category.
 
 * <a href="../wiki/SAB0401">SAB0401: Independence Engine: Experimental Air Factory</a>
 * <a href="../wiki/SAB4401">SAB4401: Pillar of Prominence: Experimental Shield Generator</a>

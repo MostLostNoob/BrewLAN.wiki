@@ -1,4 +1,4 @@
-Units with the FIELDENGINEER category.
+Units with the <code>FIELDENGINEER</code> category.
 
 * <a href="../wiki/SAL0119">SAL0119: Vivifier: Tech 1 Defense Engineer</a>
 * <a href="../wiki/SEL0119">SEL0119: Wally: Tech 1 Field Engineer</a>

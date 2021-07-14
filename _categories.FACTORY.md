@@ -1,4 +1,4 @@
-Units with the FACTORY category.
+Units with the <code>FACTORY</code> category.
 
 * <a href="../wiki/SAB0105">SAB0105: Tech 1 Hovercraft Factory</a>
 * <a href="../wiki/SAB9101">SAB9101: Insight: Tech 1 Research Center</a>

@@ -1,4 +1,4 @@
-Units with the SERAPHIM category.
+Units with the <code>SERAPHIM</code> category.
 
 * <a href="../wiki/SSA0105">SSA0105: Vulesel: Tech 1 Light Gunship</a>
 * <a href="../wiki/SSA0106">SSA0106: Sou-ioz: Tech 1 Light Torpedo Bomber</a>
