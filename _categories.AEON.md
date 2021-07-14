@@ -1,49 +1,49 @@
 Units with the <code>AEON</code> category.
-
-* <a href="../wiki/SAA0105">SAA0105: Respirer: Tech 1 Light Gunship</a>
-* <a href="../wiki/SAA0106">SAA0106: Saksinokka: Tech 1 Light Torpedo Bomber</a>
-* <a href="../wiki/SAB0105">SAB0105: Tech 1 Hovercraft Factory</a>
-* <a href="../wiki/SAB1101">SAB1101: Lamp: Tech 1 Wind Generator</a>
-* <a href="../wiki/SAB2103">SAB2103: Charis: Tech 1 Light Artillery Installation</a>
-* <a href="../wiki/SAB2220">SAB2220: Molehill: Tech 1 Pressure Mine</a>
-* <a href="../wiki/SAB4102">SAB4102: Aspis: Tech 1 Light Shield Generator</a>
-* <a href="../wiki/SAB5104">SAB5104: Pedestal: Tech 1 Light Air Staging Facility</a>
-* <a href="../wiki/SAB9101">SAB9101: Insight: Tech 1 Research Center</a>
-* <a href="../wiki/SAL0119">SAL0119: Vivifier: Tech 1 Defense Engineer</a>
-* <a href="../wiki/SAA0201">SAA0201: Beguiler: Tech 2 Decoy Plane</a>
-* <a href="../wiki/SAA0211">SAA0211: Impaler: Tech 2 Tactical Bomber</a>
-* <a href="../wiki/SAB0205">SAB0205: Tech 2 Hovercraft Factory</a>
-* <a href="../wiki/SAB1201">SAB1201: Tech 2 Power Generator</a>
-* <a href="../wiki/SAB1205">SAB1205: Tech 2 Energy Storage</a>
-* <a href="../wiki/SAB1206">SAB1206: Tech 2 Mass Storage</a>
-* <a href="../wiki/SAB2221">SAB2221: Mound: Tech 2 Proximity Mine</a>
-* <a href="../wiki/SAB5210">SAB5210: Tech 2 Heavy Wall Section</a>
-* <a href="../wiki/SAB9201">SAB9201: Guidance: Tech 2 Research Center</a>
-* <a href="../wiki/SAL0209">SAL0209: Butler: Tech 2 Defense Engineer</a>
-* <a href="../wiki/SAL0323">SAL0323: Rupture: Tech 2 Mobile Tactical Missile Defense</a>
-* <a href="../wiki/SAA0306">SAA0306: Solaris: Tech 3 Heavy Air Transport</a>
-* <a href="../wiki/SAA0313">SAA0313: Helios: Tech 3 Penetration Fighter</a>
-* <a href="../wiki/SAA0314">SAA0314: Shrieker: Tech 3 Penetrator Bomber</a>
-* <a href="../wiki/SAB0104">SAB0104: Pearl: Tech 3 Engineering Station</a>
-* <a href="../wiki/SAB0305">SAB0305: Tech 3 Hovercraft Factory</a>
-* <a href="../wiki/SAB1311">SAB1311: Von Mayer Reactor: Tech 3 Shielded Power Generator</a>
-* <a href="../wiki/SAB1312">SAB1312: Tech 3 Shielded Mass Extractor</a>
-* <a href="../wiki/SAB1313">SAB1313: Tech 3 Shielded Mass Fabricator</a>
-* <a href="../wiki/SAB2222">SAB2222: Mountain: Tech 3 Nuclear Mine</a>
-* <a href="../wiki/SAB2306">SAB2306: Orbos: Tech 3 Heavy Point Defense</a>
-* <a href="../wiki/SAB2308">SAB2308: Flash Flood: Tech 3 Heavy Torpedo Launcher</a>
-* <a href="../wiki/SAB2311">SAB2311: Nihiloid: Tech 3 Anti-Armor Point Defense</a>
-* <a href="../wiki/SAB3301">SAB3301: Heimdallr: Tech 3 Omni Sensor Array</a>
-* <a href="../wiki/SAB5301">SAB5301: Aegis: Tech 3 Shield Wall Section</a>
-* <a href="../wiki/SAB9301">SAB9301: Enlightenment: Tech 3 Research Center</a>
-* <a href="../wiki/SAL0311">SAL0311: Moldavite: Tech 3 Armored Assault Tank</a>
-* <a href="../wiki/SAL0319">SAL0319: Bilmon: Tech 3 Defense Engineer</a>
-* <a href="../wiki/SAL0320">SAL0320: Armillary: Tech 3 Mobile Anti-Air Defense</a>
-* <a href="../wiki/SAL0321">SAL0321: Scarab: Tech 3 Mobile Strategic Missile Defense</a>
-* <a href="../wiki/SAL0322">SAL0322: Flame Lotus: Tech 3 Mobile Shield Generator</a>
-* <a href="../wiki/SAL0324">SAL0324: Metatron: Tech 3 Mobile Sensor Array</a>
-* <a href="../wiki/SAB0401">SAB0401: Independence Engine: Experimental Air Factory</a>
-* <a href="../wiki/SAB4401">SAB4401: Pillar of Prominence: Experimental Shield Generator</a>
-* <a href="../wiki/SAB5401">SAB5401: Ascension: Experimental Quantum Teleporter</a>
-* <a href="../wiki/SAL0401">SAL0401: Absolution: Experimental Siege Tank</a>
-* <a href="../wiki/SAS0401">SAS0401: Deluge Class: Experimental Battlecruiser</a>
+<table>
+<tr><td><a href="SAA0105"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAA0105_icon.png" width="21px" /></a><td><code>SAA0105</code></td><td><a href="SAA0105">Respirer: Tech 1 Light Gunship</a>
+<tr><td><a href="SAA0106"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAA0106_icon.png" width="21px" /></a><td><code>SAA0106</code></td><td><a href="SAA0106">Saksinokka: Tech 1 Light Torpedo Bomber</a>
+<tr><td><a href="SAB0105"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB0105_icon.png" width="21px" /></a><td><code>SAB0105</code></td><td><a href="SAB0105">Tech 1 Hovercraft Factory</a>
+<tr><td><a href="SAB1101"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1101_icon.png" width="21px" /></a><td><code>SAB1101</code></td><td><a href="SAB1101">Lamp: Tech 1 Wind Generator</a>
+<tr><td><a href="SAB2103"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2103_icon.png" width="21px" /></a><td><code>SAB2103</code></td><td><a href="SAB2103">Charis: Tech 1 Light Artillery Installation</a>
+<tr><td><a href="SAB2220"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2220_icon.png" width="21px" /></a><td><code>SAB2220</code></td><td><a href="SAB2220">Molehill: Tech 1 Pressure Mine</a>
+<tr><td><a href="SAB4102"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB4102_icon.png" width="21px" /></a><td><code>SAB4102</code></td><td><a href="SAB4102">Aspis: Tech 1 Light Shield Generator</a>
+<tr><td><a href="SAB5104"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB5104_icon.png" width="21px" /></a><td><code>SAB5104</code></td><td><a href="SAB5104">Pedestal: Tech 1 Light Air Staging Facility</a>
+<tr><td><a href="SAB9101"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB9101_icon.png" width="21px" /></a><td><code>SAB9101</code></td><td><a href="SAB9101">Insight: Tech 1 Research Center</a>
+<tr><td><a href="SAL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0119_icon.png" width="21px" /></a><td><code>SAL0119</code></td><td><a href="SAL0119">Vivifier: Tech 1 Defense Engineer</a>
+<tr><td><a href="SAA0201"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAA0201_icon.png" width="21px" /></a><td><code>SAA0201</code></td><td><a href="SAA0201">Beguiler: Tech 2 Decoy Plane</a>
+<tr><td><a href="SAA0211"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAA0211_icon.png" width="21px" /></a><td><code>SAA0211</code></td><td><a href="SAA0211">Impaler: Tech 2 Tactical Bomber</a>
+<tr><td><a href="SAB0205"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB0205_icon.png" width="21px" /></a><td><code>SAB0205</code></td><td><a href="SAB0205">Tech 2 Hovercraft Factory</a>
+<tr><td><a href="SAB1201"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1201_icon.png" width="21px" /></a><td><code>SAB1201</code></td><td><a href="SAB1201">Tech 2 Power Generator</a>
+<tr><td><a href="SAB1205"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1205_icon.png" width="21px" /></a><td><code>SAB1205</code></td><td><a href="SAB1205">Tech 2 Energy Storage</a>
+<tr><td><a href="SAB1206"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1206_icon.png" width="21px" /></a><td><code>SAB1206</code></td><td><a href="SAB1206">Tech 2 Mass Storage</a>
+<tr><td><a href="SAB2221"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2221_icon.png" width="21px" /></a><td><code>SAB2221</code></td><td><a href="SAB2221">Mound: Tech 2 Proximity Mine</a>
+<tr><td><a href="SAB5210"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB5210_icon.png" width="21px" /></a><td><code>SAB5210</code></td><td><a href="SAB5210">Tech 2 Heavy Wall Section</a>
+<tr><td><a href="SAB9201"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB9201_icon.png" width="21px" /></a><td><code>SAB9201</code></td><td><a href="SAB9201">Guidance: Tech 2 Research Center</a>
+<tr><td><a href="SAL0209"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0209_icon.png" width="21px" /></a><td><code>SAL0209</code></td><td><a href="SAL0209">Butler: Tech 2 Defense Engineer</a>
+<tr><td><a href="SAL0323"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0323_icon.png" width="21px" /></a><td><code>SAL0323</code></td><td><a href="SAL0323">Rupture: Tech 2 Mobile Tactical Missile Defense</a>
+<tr><td><a href="SAA0306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAA0306_icon.png" width="21px" /></a><td><code>SAA0306</code></td><td><a href="SAA0306">Solaris: Tech 3 Heavy Air Transport</a>
+<tr><td><a href="SAA0313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAA0313_icon.png" width="21px" /></a><td><code>SAA0313</code></td><td><a href="SAA0313">Helios: Tech 3 Penetration Fighter</a>
+<tr><td><a href="SAA0314"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAA0314_icon.png" width="21px" /></a><td><code>SAA0314</code></td><td><a href="SAA0314">Shrieker: Tech 3 Penetrator Bomber</a>
+<tr><td><a href="SAB0104"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB0104_icon.png" width="21px" /></a><td><code>SAB0104</code></td><td><a href="SAB0104">Pearl: Tech 3 Engineering Station</a>
+<tr><td><a href="SAB0305"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB0305_icon.png" width="21px" /></a><td><code>SAB0305</code></td><td><a href="SAB0305">Tech 3 Hovercraft Factory</a>
+<tr><td><a href="SAB1311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1311_icon.png" width="21px" /></a><td><code>SAB1311</code></td><td><a href="SAB1311">Von Mayer Reactor: Tech 3 Shielded Power Generator</a>
+<tr><td><a href="SAB1312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1312_icon.png" width="21px" /></a><td><code>SAB1312</code></td><td><a href="SAB1312">Tech 3 Shielded Mass Extractor</a>
+<tr><td><a href="SAB1313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1313_icon.png" width="21px" /></a><td><code>SAB1313</code></td><td><a href="SAB1313">Tech 3 Shielded Mass Fabricator</a>
+<tr><td><a href="SAB2222"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2222_icon.png" width="21px" /></a><td><code>SAB2222</code></td><td><a href="SAB2222">Mountain: Tech 3 Nuclear Mine</a>
+<tr><td><a href="SAB2306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2306_icon.png" width="21px" /></a><td><code>SAB2306</code></td><td><a href="SAB2306">Orbos: Tech 3 Heavy Point Defense</a>
+<tr><td><a href="SAB2308"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2308_icon.png" width="21px" /></a><td><code>SAB2308</code></td><td><a href="SAB2308">Flash Flood: Tech 3 Heavy Torpedo Launcher</a>
+<tr><td><a href="SAB2311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2311_icon.png" width="21px" /></a><td><code>SAB2311</code></td><td><a href="SAB2311">Nihiloid: Tech 3 Anti-Armor Point Defense</a>
+<tr><td><a href="SAB3301"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB3301_icon.png" width="21px" /></a><td><code>SAB3301</code></td><td><a href="SAB3301">Heimdallr: Tech 3 Omni Sensor Array</a>
+<tr><td><a href="SAB5301"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB5301_icon.png" width="21px" /></a><td><code>SAB5301</code></td><td><a href="SAB5301">Aegis: Tech 3 Shield Wall Section</a>
+<tr><td><a href="SAB9301"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB9301_icon.png" width="21px" /></a><td><code>SAB9301</code></td><td><a href="SAB9301">Enlightenment: Tech 3 Research Center</a>
+<tr><td><a href="SAL0311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0311_icon.png" width="21px" /></a><td><code>SAL0311</code></td><td><a href="SAL0311">Moldavite: Tech 3 Armored Assault Tank</a>
+<tr><td><a href="SAL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0319_icon.png" width="21px" /></a><td><code>SAL0319</code></td><td><a href="SAL0319">Bilmon: Tech 3 Defense Engineer</a>
+<tr><td><a href="SAL0320"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0320_icon.png" width="21px" /></a><td><code>SAL0320</code></td><td><a href="SAL0320">Armillary: Tech 3 Mobile Anti-Air Defense</a>
+<tr><td><a href="SAL0321"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0321_icon.png" width="21px" /></a><td><code>SAL0321</code></td><td><a href="SAL0321">Scarab: Tech 3 Mobile Strategic Missile Defense</a>
+<tr><td><a href="SAL0322"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0322_icon.png" width="21px" /></a><td><code>SAL0322</code></td><td><a href="SAL0322">Flame Lotus: Tech 3 Mobile Shield Generator</a>
+<tr><td><a href="SAL0324"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0324_icon.png" width="21px" /></a><td><code>SAL0324</code></td><td><a href="SAL0324">Metatron: Tech 3 Mobile Sensor Array</a>
+<tr><td><a href="SAB0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB0401_icon.png" width="21px" /></a><td><code>SAB0401</code></td><td><a href="SAB0401">Independence Engine: Experimental Air Factory</a>
+<tr><td><a href="SAB4401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB4401_icon.png" width="21px" /></a><td><code>SAB4401</code></td><td><a href="SAB4401">Pillar of Prominence: Experimental Shield Generator</a>
+<tr><td><a href="SAB5401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB5401_icon.png" width="21px" /></a><td><code>SAB5401</code></td><td><a href="SAB5401">Ascension: Experimental Quantum Teleporter</a>
+<tr><td><a href="SAL0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0401_icon.png" width="21px" /></a><td><code>SAL0401</code></td><td><a href="SAL0401">Absolution: Experimental Siege Tank</a>
+<tr><td><a href="SAS0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAS0401_icon.png" width="21px" /></a><td><code>SAS0401</code></td><td><a href="SAS0401">Deluge Class: Experimental Battlecruiser</a>

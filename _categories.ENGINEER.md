@@ -1,24 +1,24 @@
 Units with the <code>ENGINEER</code> category.
-
-* <a href="../wiki/SAL0119">SAL0119: Vivifier: Tech 1 Defense Engineer</a>
-* <a href="../wiki/SEL0119">SEL0119: Wally: Tech 1 Field Engineer</a>
-* <a href="../wiki/SES0119">SES0119: Mendy Class: Tech 1 Field Engineering Boat</a>
-* <a href="../wiki/SRL0119">SRL0119: Outy: Tech 1 Field Engineer</a>
-* <a href="../wiki/SRS0119">SRS0119: Franklin Class: Tech 1 Field Engineering Boat</a>
-* <a href="../wiki/SSL0119">SSL0119: Iyaz: Tech 1 Field Engineer</a>
-* <a href="../wiki/SAL0209">SAL0209: Butler: Tech 2 Defense Engineer</a>
-* <a href="../wiki/SES0219">SES0219: Fixxie Class: Tech 2 Field Engineering Ship</a>
-* <a href="../wiki/SRL0209">SRL0209: Wilson: Tech 2 Field Engineer</a>
-* <a href="../wiki/SRS0219">SRS0219: Barwick Class: Tech 2 Field Engineering Ship</a>
-* <a href="../wiki/SSB0304">SSB0304: Iya: Tech 2 Engineering Station</a>
-* <a href="../wiki/SSL0219">SSL0219: Iyazyn: Tech 2 Field Engineer</a>
-* <a href="../wiki/SAL0319">SAL0319: Bilmon: Tech 3 Defense Engineer</a>
-* <a href="../wiki/SEB1311">SEB1311: Bessemer Reactor: Tech 3 Engineering Power Generator</a>
-* <a href="../wiki/SEB1312">SEB1312: Mass Pump 3E: Tech 3 Engineering Mass Extractor</a>
-* <a href="../wiki/SEB1313">SEB1313: Tech 3 Engineering Mass Fabricator</a>
-* <a href="../wiki/SEL0319">SEL0319: Custodian: Tech 3 Field Engineer</a>
-* <a href="../wiki/SES0319">SES0319: Patch Class: Tech 3 Field Engineering Ship</a>
-* <a href="../wiki/SRL0319">SRL0319: House: Tech 3 Field Engineer</a>
-* <a href="../wiki/SRS0319">SRS0319: Stillson Class: Tech 3 Field Engineering Ship</a>
-* <a href="../wiki/SSL0319">SSL0319: Iyazyne: Tech 3 Field Engineer</a>
-* <a href="../wiki/SSA0001">SSA0001: Drone</a>
+<table>
+<tr><td><a href="SAL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0119_icon.png" width="21px" /></a><td><code>SAL0119</code></td><td><a href="SAL0119">Vivifier: Tech 1 Defense Engineer</a>
+<tr><td><a href="SEL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SEL0119_icon.png" width="21px" /></a><td><code>SEL0119</code></td><td><a href="SEL0119">Wally: Tech 1 Field Engineer</a>
+<tr><td><a href="SES0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SES0119_icon.png" width="21px" /></a><td><code>SES0119</code></td><td><a href="SES0119">Mendy Class: Tech 1 Field Engineering Boat</a>
+<tr><td><a href="SRL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0119_icon.png" width="21px" /></a><td><code>SRL0119</code></td><td><a href="SRL0119">Outy: Tech 1 Field Engineer</a>
+<tr><td><a href="SRS0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0119_icon.png" width="21px" /></a><td><code>SRS0119</code></td><td><a href="SRS0119">Franklin Class: Tech 1 Field Engineering Boat</a>
+<tr><td><a href="SSL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0119_icon.png" width="21px" /></a><td><code>SSL0119</code></td><td><a href="SSL0119">Iyaz: Tech 1 Field Engineer</a>
+<tr><td><a href="SAL0209"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0209_icon.png" width="21px" /></a><td><code>SAL0209</code></td><td><a href="SAL0209">Butler: Tech 2 Defense Engineer</a>
+<tr><td><a href="SES0219"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SES0219_icon.png" width="21px" /></a><td><code>SES0219</code></td><td><a href="SES0219">Fixxie Class: Tech 2 Field Engineering Ship</a>
+<tr><td><a href="SRL0209"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0209_icon.png" width="21px" /></a><td><code>SRL0209</code></td><td><a href="SRL0209">Wilson: Tech 2 Field Engineer</a>
+<tr><td><a href="SRS0219"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0219_icon.png" width="21px" /></a><td><code>SRS0219</code></td><td><a href="SRS0219">Barwick Class: Tech 2 Field Engineering Ship</a>
+<tr><td><a href="SSB0304"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0304_icon.png" width="21px" /></a><td><code>SSB0304</code></td><td><a href="SSB0304">Iya: Tech 2 Engineering Station</a>
+<tr><td><a href="SSL0219"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0219_icon.png" width="21px" /></a><td><code>SSL0219</code></td><td><a href="SSL0219">Iyazyn: Tech 2 Field Engineer</a>
+<tr><td><a href="SAL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0319_icon.png" width="21px" /></a><td><code>SAL0319</code></td><td><a href="SAL0319">Bilmon: Tech 3 Defense Engineer</a>
+<tr><td><a href="SEB1311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SEB1311_icon.png" width="21px" /></a><td><code>SEB1311</code></td><td><a href="SEB1311">Bessemer Reactor: Tech 3 Engineering Power Generator</a>
+<tr><td><a href="SEB1312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SEB1312_icon.png" width="21px" /></a><td><code>SEB1312</code></td><td><a href="SEB1312">Mass Pump 3E: Tech 3 Engineering Mass Extractor</a>
+<tr><td><a href="SEB1313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SEB1313_icon.png" width="21px" /></a><td><code>SEB1313</code></td><td><a href="SEB1313">Tech 3 Engineering Mass Fabricator</a>
+<tr><td><a href="SEL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SEL0319_icon.png" width="21px" /></a><td><code>SEL0319</code></td><td><a href="SEL0319">Custodian: Tech 3 Field Engineer</a>
+<tr><td><a href="SES0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SES0319_icon.png" width="21px" /></a><td><code>SES0319</code></td><td><a href="SES0319">Patch Class: Tech 3 Field Engineering Ship</a>
+<tr><td><a href="SRL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0319_icon.png" width="21px" /></a><td><code>SRL0319</code></td><td><a href="SRL0319">House: Tech 3 Field Engineer</a>
+<tr><td><a href="SRS0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0319_icon.png" width="21px" /></a><td><code>SRS0319</code></td><td><a href="SRS0319">Stillson Class: Tech 3 Field Engineering Ship</a>
+<tr><td><a href="SSL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0319_icon.png" width="21px" /></a><td><code>SSL0319</code></td><td><a href="SSL0319">Iyazyne: Tech 3 Field Engineer</a>
+<tr><td><a href="SSA0001"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0001_icon.png" width="21px" /></a><td><code>SSA0001</code></td><td><a href="SSA0001">Drone</a>
