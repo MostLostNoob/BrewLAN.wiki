@@ -78,6 +78,7 @@
 * <a title="Night Skimmer" href="../wiki/SRA0306">Tech 3 Heavy Air Transport</a>
 * <a title="Hades" href="../wiki/SRB2306">Tech 3 Heavy Point Defense</a>
 * <a title="Zenith" href="../wiki/SRA0307">Tech 3 Heavy Torpedo Bomber</a>
+* <a title="Toxotai" href="../wiki/SRL0312">Tech 3 Missile Tank</a>
 * <a title="Hexatron" href="../wiki/SRL0311">Tech 3 Mobile Rocket Platform</a>
 * <a title="Slink" href="../wiki/SRL0320">Tech 3 Mobile SAM Launcher</a>
 * <a title="Adramelech" href="../wiki/SRL0324">Tech 3 Mobile Sensor Array</a>

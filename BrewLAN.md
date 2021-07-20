@@ -92,6 +92,7 @@ Version 0.891 contains the following units:
 <a title="Procyon Defiance" href="../wiki/SRB5312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5312_icon.png" /></a>
 <a title="SRL0000" href="../wiki/SRL0000"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0000_icon.png" /></a>
 <a title="Hexatron" href="../wiki/SRL0311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0311_icon.png" /></a>
+<a title="Toxotai" href="../wiki/SRL0312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0312_icon.png" /></a>
 <a title="Operative" href="../wiki/SRL0316"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0316_icon.png" /></a>
 <a title="Aracme" href="../wiki/SRL0318"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0318_icon.png" /></a>
 <a title="House" href="../wiki/SRL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0319_icon.png" /></a>
