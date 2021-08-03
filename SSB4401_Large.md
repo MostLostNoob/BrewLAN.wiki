@@ -4,9 +4,7 @@
     <thead>
         <tr>
             <th colspan='2' align=left>
-                <img align="left" title="Iaathanah unit icon" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB4401_Large_icon.png" />
-                Iaathanah<br />
-                Experimental Shield Drone
+                <img align="left" title="Iaathanah unit icon" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB4401_Large_icon.png" />Iaathanah<br />Experimental Shield Drone
             </th>
         </tr>
     </thead>
@@ -95,12 +93,9 @@ Hover over abilities to see effect descriptions.
 ### Order capabilities
 The following orders can be issued to the unit:
 <table>
-<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/move.png" title="Move
-" /></td>
-<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/patrol.png" title="Patrol
-" /></td>
-<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/stop.png" title="Stop
-" /></td>
+<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/move.png" title="Move" /></td>
+<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/patrol.png" title="Patrol" /></td>
+<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/stop.png" title="Stop" /></td>
 </table>
 
 <table align=center>
