@@ -85,11 +85,23 @@
 </table>
 
 "Iaathanah" is a Seraphim aircraft unit included in *BrewLAN: Bubble Tea*.
-It is classified as a experimental shield drone unit with no defined tech level. It has no defined build description.
+It is classified as a experimental shield drone unit with no defined tech level.It has no defined build description.
 
 ### Abilities
 Hover over abilities to see effect descriptions.
+
 * <span title="Has a bubble shield that can protect others" >Shield Dome</span>
 
-<table align=center><td>
-Categories : <a href="_categories.SERAPHIM">SERAPHIM</a> · <a href="_categories.AIR">AIR</a>
+### Order capabilities
+The following orders can be issued to the unit:
+<table>
+<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/move.png" title="Move
+" /></td>
+<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/patrol.png" title="Patrol
+" /></td>
+<td><img float="left" src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/orders/stop.png" title="Stop
+" /></td>
+</table>
+
+<table align=center>
+<td>Categories : <a href="_categories.SERAPHIM">SERAPHIM</a> · <a href="_categories.AIR">AIR</a>

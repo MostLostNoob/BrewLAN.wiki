@@ -6,52 +6,54 @@
 <td>
 
 <details markdown="1">
-<summary>UEF</summary>
+<summary>Seraphim</summary>
 <p>
 
-* <a title="AC-500 Centurion" href="../wiki/SEA0401">Experimental AA Gunship</a>
-* <a title="Ivan" href="../wiki/SEB2404">Experimental Drop-Pod Artillery</a>
-* <a title="Gantry" href="../wiki/SEB0401">Experimental Factory</a>
-* <a title="Excalibur" href="../wiki/SEB2401">Experimental Point Defence</a>
-* <a title="Panopticon" href="../wiki/SEB3404">Experimental Sensor Array</a>
-* <a title="Guardian" href="../wiki/SEB2311">Tech 3 Anti-Armor Point Defense</a>
-* <a title="Harrow" href="../wiki/SEB5311">Tech 3 Armored Gate Section</a>
-* <a title="Citadel" href="../wiki/SEB5310">Tech 3 Armored Wall Section</a>
-* <a title="Recoil" href="../wiki/SEB4303">Tech 3 Artillery Defense Grid</a>
-* <a title="Vaxis" href="../wiki/SEA4301">Tech 3 Counterintelligence Satellite</a>
-* <a title="Nark" href="../wiki/SEA0310">Tech 3 Decoy Plane</a>
-* <a title="Mass Pump 3E" href="../wiki/SEB1312">Tech 3 Engineering Mass Extractor</a>
-* <a title="SEB1313" href="../wiki/SEB1313">Tech 3 Engineering Mass Fabricator</a>
-* <a title="Bessemer Reactor" href="../wiki/SEB1311">Tech 3 Engineering Power Generator</a>
-* <a title="Custodian" href="../wiki/SEL0319">Tech 3 Field Engineer</a>
-* <a title="Patch Class" href="../wiki/SES0319">Tech 3 Field Engineering Ship</a>
-* <a title="Albatross" href="../wiki/SEA0307">Tech 3 Heavy Torpedo Bomber</a>
-* <a title="Harpoon" href="../wiki/SEB2308">Tech 3 Heavy Torpedo Launcher</a>
-* <a title="Bird Nest" href="../wiki/SEL0326">Tech 3 Mobile Air Staging Platform</a>
-* <a title="NG3 Longbow" href="../wiki/SEL0324">Tech 3 Mobile SAM Launcher</a>
-* <a title="Archimedes" href="../wiki/SEL0320">Tech 3 Mobile Satellite Uplink</a>
-* <a title="Ella" href="../wiki/SEL0322">Tech 3 Mobile Shield Generator</a>
-* <a title="Aster" href="../wiki/SEL0321">Tech 3 Mobile Strategic Missile Defense</a>
-* <a title="Trickshot" href="../wiki/SEL0323">Tech 3 Mobile Tactical Missile Defense</a>
-* <a title="AM-36 Trinity" href="../wiki/SEB2222">Tech 3 Nuclear Mine</a>
-* <a title="Burning Star" href="../wiki/SEA3301">Tech 3 Observation Satellite</a>
-* <a title="Novax Center" href="../wiki/SEB3303">Tech 3 Satellite Launch Complex</a>
-* <a title="Cochrane" href="../wiki/SES0204">Tech 2 Attack Submarine</a>
-* <a title="PW4TH12-ST Capacitor" href="../wiki/SEB1205">Tech 2 Energy Storage</a>
-* <a title="Fixxie Class" href="../wiki/SES0219">Tech 2 Field Engineering Ship</a>
-* <a title="General Destruction Impasse" href="../wiki/SEB5210">Tech 2 Heavy Wall Section</a>
-* <a title="CJ-00F4T-2" href="../wiki/SEB1206">Tech 2 Mass Storage</a>
-* <a title="AM-24 Anti-Armor" href="../wiki/SEB2221">Tech 2 Proximity Mine</a>
-* <a title="UX Dragonlady" href="../wiki/SEA0201">Tech 2 Recon Plane</a>
-* <a title="Wally" href="../wiki/SEL0119">Tech 1 Field Engineer</a>
-* <a title="Mendy Class" href="../wiki/SES0119">Tech 1 Field Engineering Boat</a>
-* <a title="Resupply" href="../wiki/SEB5104">Tech 1 Light Air Staging Facility</a>
-* <a title="Poker" href="../wiki/SEB2103">Tech 1 Light Artillery Installation</a>
-* <a title="Pigeon" href="../wiki/SEA0105">Tech 1 Light Gunship</a>
-* <a title="LSD - Pulse" href="../wiki/SEB4102">Tech 1 Light Shield Generator</a>
-* <a title="Seagull" href="../wiki/SEA0106">Tech 1 Light Torpedo Bomber</a>
-* <a title="AP-12 Trapper" href="../wiki/SEB2220">Tech 1 Pressure Mine</a>
-* <a title="ASFaux" href="../wiki/SEA4302">False Radar Signal</a>
+* <a title="Suedath-Zmara" href="../wiki/SSL0405">Experimental Heavy Arthrobot</a>
+* <a title="Souiya" href="../wiki/SSB0401">Experimental Naval Factory</a>
+* <a title="Chappa'ai" href="../wiki/SSB5401">Experimental Quantum Gateway</a>
+* <a title="Suthanus" href="../wiki/SSB2404">Experimental Rapid-Fire Artillery</a>
+* <a title="Iyadesu" href="../wiki/SSL0403">Experimental Reconstruction Engineer</a>
+* <a title="Sisha-Ah" href="../wiki/SSL0404">Experimental Sniper Bot</a>
+* <a title="Sinn Unthe" href="../wiki/SSB2311">Tech 3 Anti-Armor Point Defense</a>
+* <a title="Hyalatoh" href="../wiki/SSB1312">Tech 3 Armored Mass Extractor</a>
+* <a title="Hyaliya" href="../wiki/SSB1313">Tech 3 Armored Mass Fabricator</a>
+* <a title="Uya-iyathan" href="../wiki/SSB1311">Tech 3 Armored Power Generator</a>
+* <a title="Iyazyne" href="../wiki/SSL0319">Tech 3 Field Engineer</a>
+* <a title="Vishuum" href="../wiki/SSA0306">Tech 3 Heavy Air Transport</a>
+* <a title="Ilshatha" href="../wiki/SSL0311">Tech 3 Heavy Assault Bot</a>
+* <a title="Vulthuum" href="../wiki/SSA0305">Tech 3 Heavy Gunship</a>
+* <a title="Othuushala" href="../wiki/SSB2306">Tech 3 Heavy Point Defense</a>
+* <a title="Souioz" href="../wiki/SSA0307">Tech 3 Heavy Torpedo Bomber</a>
+* <a title="Uosthuum" href="../wiki/SSS0306">Tech 3 Heavy Torpedo Platform</a>
+* <a title="Atha-Ythia" href="../wiki/SSL0320">Tech 3 Mobile Anti-Air Defense</a>
+* <a title="Yenesel" href="../wiki/SSL0324">Tech 3 Mobile Sensor Array</a>
+* <a title="Ythhu" href="../wiki/SSL0321">Tech 3 Mobile Strategic Missile Defense</a>
+* <a title="Inaino" href="../wiki/SSB2222">Tech 3 Nuclear Mine</a>
+* <a title="Aezselen" href="../wiki/SSB3301">Tech 3 Optics Tracking Facility</a>
+* <a title="Yathesel" href="../wiki/SSB4317">Tech 3 Radar Jammer</a>
+* <a title="Athahaas" href="../wiki/SSB5301">Tech 3 Shield Wall Section</a>
+* <a title="Aezhou" href="../wiki/SSS0305">Tech 3 Sonar Platform</a>
+* <a title="Vishuyal" href="../wiki/SSB1205">Tech 2 Energy Storage</a>
+* <a title="Iya" href="../wiki/SSB0104">Tech 2 Engineering Station</a>
+* <a title="Iya" href="../wiki/SSB0204">Tech 2 Engineering Station</a>
+* <a title="Iya" href="../wiki/SSB0304">Tech 2 Engineering Station</a>
+* <a title="Iyazyn" href="../wiki/SSL0219">Tech 2 Field Engineer</a>
+* <a title="Haas-haas" href="../wiki/SSB5210">Tech 2 Heavy Wall Section</a>
+* <a title="Vishyal" href="../wiki/SSB1206">Tech 2 Mass Storage</a>
+* <a title="Athanne" href="../wiki/SSL0222">Tech 2 Mobile Shield Generator</a>
+* <a title="Zhanasee" href="../wiki/SSB2221">Tech 2 Proximity Mine</a>
+* <a title="Selia" href="../wiki/SSA0201">Tech 2 Recon Plane</a>
+* <a title="Iyaz" href="../wiki/SSL0119">Tech 1 Field Engineer</a>
+* <a title="Iathu-uhthe" href="../wiki/SSB5104">Tech 1 Light Air Staging Beacon</a>
+* <a title="Thaam-atha" href="../wiki/SSB2103">Tech 1 Light Artillery Installation</a>
+* <a title="Vulesel" href="../wiki/SSA0105">Tech 1 Light Gunship</a>
+* <a title="Atha-istle" href="../wiki/SSB4102">Tech 1 Light Shield Generator</a>
+* <a title="Sou-ioz" href="../wiki/SSA0106">Tech 1 Light Torpedo Bomber</a>
+* <a title="Othe" href="../wiki/SSB2220">Tech 1 Pressure Mine</a>
+* <a title="SSA0001" href="../wiki/SSA0001">Drone</a>
+* <a title="SSL0001" href="../wiki/SSL0001">Hologram</a>
+* <a title="SSA0002" href="../wiki/SSA0002">Hologram</a>
 </p>
 </details>
 <details markdown="1">
@@ -102,54 +104,52 @@
 </p>
 </details>
 <details markdown="1">
-<summary>Seraphim</summary>
+<summary>UEF</summary>
 <p>
 
-* <a title="Suedath-Zmara" href="../wiki/SSL0405">Experimental Heavy Arthrobot</a>
-* <a title="Souiya" href="../wiki/SSB0401">Experimental Naval Factory</a>
-* <a title="Chappa'ai" href="../wiki/SSB5401">Experimental Quantum Gateway</a>
-* <a title="Suthanus" href="../wiki/SSB2404">Experimental Rapid-Fire Artillery</a>
-* <a title="Iyadesu" href="../wiki/SSL0403">Experimental Reconstruction Engineer</a>
-* <a title="Sisha-Ah" href="../wiki/SSL0404">Experimental Sniper Bot</a>
-* <a title="Sinn Unthe" href="../wiki/SSB2311">Tech 3 Anti-Armor Point Defense</a>
-* <a title="Hyalatoh" href="../wiki/SSB1312">Tech 3 Armored Mass Extractor</a>
-* <a title="Hyaliya" href="../wiki/SSB1313">Tech 3 Armored Mass Fabricator</a>
-* <a title="Uya-iyathan" href="../wiki/SSB1311">Tech 3 Armored Power Generator</a>
-* <a title="Iyazyne" href="../wiki/SSL0319">Tech 3 Field Engineer</a>
-* <a title="Vishuum" href="../wiki/SSA0306">Tech 3 Heavy Air Transport</a>
-* <a title="Ilshatha" href="../wiki/SSL0311">Tech 3 Heavy Assault Bot</a>
-* <a title="Vulthuum" href="../wiki/SSA0305">Tech 3 Heavy Gunship</a>
-* <a title="Othuushala" href="../wiki/SSB2306">Tech 3 Heavy Point Defense</a>
-* <a title="Souioz" href="../wiki/SSA0307">Tech 3 Heavy Torpedo Bomber</a>
-* <a title="Uosthuum" href="../wiki/SSS0306">Tech 3 Heavy Torpedo Platform</a>
-* <a title="Atha-Ythia" href="../wiki/SSL0320">Tech 3 Mobile Anti-Air Defense</a>
-* <a title="Yenesel" href="../wiki/SSL0324">Tech 3 Mobile Sensor Array</a>
-* <a title="Ythhu" href="../wiki/SSL0321">Tech 3 Mobile Strategic Missile Defense</a>
-* <a title="Inaino" href="../wiki/SSB2222">Tech 3 Nuclear Mine</a>
-* <a title="Aezselen" href="../wiki/SSB3301">Tech 3 Optics Tracking Facility</a>
-* <a title="Yathesel" href="../wiki/SSB4317">Tech 3 Radar Jammer</a>
-* <a title="Athahaas" href="../wiki/SSB5301">Tech 3 Shield Wall Section</a>
-* <a title="Aezhou" href="../wiki/SSS0305">Tech 3 Sonar Platform</a>
-* <a title="Vishuyal" href="../wiki/SSB1205">Tech 2 Energy Storage</a>
-* <a title="Iya" href="../wiki/SSB0104">Tech 2 Engineering Station</a>
-* <a title="Iya" href="../wiki/SSB0204">Tech 2 Engineering Station</a>
-* <a title="Iya" href="../wiki/SSB0304">Tech 2 Engineering Station</a>
-* <a title="Iyazyn" href="../wiki/SSL0219">Tech 2 Field Engineer</a>
-* <a title="Haas-haas" href="../wiki/SSB5210">Tech 2 Heavy Wall Section</a>
-* <a title="Vishyal" href="../wiki/SSB1206">Tech 2 Mass Storage</a>
-* <a title="Athanne" href="../wiki/SSL0222">Tech 2 Mobile Shield Generator</a>
-* <a title="Zhanasee" href="../wiki/SSB2221">Tech 2 Proximity Mine</a>
-* <a title="Selia" href="../wiki/SSA0201">Tech 2 Recon Plane</a>
-* <a title="Iyaz" href="../wiki/SSL0119">Tech 1 Field Engineer</a>
-* <a title="Iathu-uhthe" href="../wiki/SSB5104">Tech 1 Light Air Staging Beacon</a>
-* <a title="Thaam-atha" href="../wiki/SSB2103">Tech 1 Light Artillery Installation</a>
-* <a title="Vulesel" href="../wiki/SSA0105">Tech 1 Light Gunship</a>
-* <a title="Atha-istle" href="../wiki/SSB4102">Tech 1 Light Shield Generator</a>
-* <a title="Sou-ioz" href="../wiki/SSA0106">Tech 1 Light Torpedo Bomber</a>
-* <a title="Othe" href="../wiki/SSB2220">Tech 1 Pressure Mine</a>
-* <a title="SSA0001" href="../wiki/SSA0001">Drone</a>
-* <a title="SSL0001" href="../wiki/SSL0001">Hologram</a>
-* <a title="SSA0002" href="../wiki/SSA0002">Hologram</a>
+* <a title="AC-500 Centurion" href="../wiki/SEA0401">Experimental AA Gunship</a>
+* <a title="Ivan" href="../wiki/SEB2404">Experimental Drop-Pod Artillery</a>
+* <a title="Gantry" href="../wiki/SEB0401">Experimental Factory</a>
+* <a title="Excalibur" href="../wiki/SEB2401">Experimental Point Defence</a>
+* <a title="Panopticon" href="../wiki/SEB3404">Experimental Sensor Array</a>
+* <a title="Guardian" href="../wiki/SEB2311">Tech 3 Anti-Armor Point Defense</a>
+* <a title="Harrow" href="../wiki/SEB5311">Tech 3 Armored Gate Section</a>
+* <a title="Citadel" href="../wiki/SEB5310">Tech 3 Armored Wall Section</a>
+* <a title="Recoil" href="../wiki/SEB4303">Tech 3 Artillery Defense Grid</a>
+* <a title="Vaxis" href="../wiki/SEA4301">Tech 3 Counterintelligence Satellite</a>
+* <a title="Nark" href="../wiki/SEA0310">Tech 3 Decoy Plane</a>
+* <a title="Mass Pump 3E" href="../wiki/SEB1312">Tech 3 Engineering Mass Extractor</a>
+* <a title="SEB1313" href="../wiki/SEB1313">Tech 3 Engineering Mass Fabricator</a>
+* <a title="Bessemer Reactor" href="../wiki/SEB1311">Tech 3 Engineering Power Generator</a>
+* <a title="Custodian" href="../wiki/SEL0319">Tech 3 Field Engineer</a>
+* <a title="Patch Class" href="../wiki/SES0319">Tech 3 Field Engineering Ship</a>
+* <a title="Albatross" href="../wiki/SEA0307">Tech 3 Heavy Torpedo Bomber</a>
+* <a title="Harpoon" href="../wiki/SEB2308">Tech 3 Heavy Torpedo Launcher</a>
+* <a title="Bird Nest" href="../wiki/SEL0326">Tech 3 Mobile Air Staging Platform</a>
+* <a title="NG3 Longbow" href="../wiki/SEL0324">Tech 3 Mobile SAM Launcher</a>
+* <a title="Archimedes" href="../wiki/SEL0320">Tech 3 Mobile Satellite Uplink</a>
+* <a title="Ella" href="../wiki/SEL0322">Tech 3 Mobile Shield Generator</a>
+* <a title="Aster" href="../wiki/SEL0321">Tech 3 Mobile Strategic Missile Defense</a>
+* <a title="Trickshot" href="../wiki/SEL0323">Tech 3 Mobile Tactical Missile Defense</a>
+* <a title="AM-36 Trinity" href="../wiki/SEB2222">Tech 3 Nuclear Mine</a>
+* <a title="Burning Star" href="../wiki/SEA3301">Tech 3 Observation Satellite</a>
+* <a title="Novax Center" href="../wiki/SEB3303">Tech 3 Satellite Launch Complex</a>
+* <a title="Cochrane" href="../wiki/SES0204">Tech 2 Attack Submarine</a>
+* <a title="PW4TH12-ST Capacitor" href="../wiki/SEB1205">Tech 2 Energy Storage</a>
+* <a title="Fixxie Class" href="../wiki/SES0219">Tech 2 Field Engineering Ship</a>
+* <a title="General Destruction Impasse" href="../wiki/SEB5210">Tech 2 Heavy Wall Section</a>
+* <a title="CJ-00F4T-2" href="../wiki/SEB1206">Tech 2 Mass Storage</a>
+* <a title="AM-24 Anti-Armor" href="../wiki/SEB2221">Tech 2 Proximity Mine</a>
+* <a title="UX Dragonlady" href="../wiki/SEA0201">Tech 2 Recon Plane</a>
+* <a title="Wally" href="../wiki/SEL0119">Tech 1 Field Engineer</a>
+* <a title="Mendy Class" href="../wiki/SES0119">Tech 1 Field Engineering Boat</a>
+* <a title="Resupply" href="../wiki/SEB5104">Tech 1 Light Air Staging Facility</a>
+* <a title="Poker" href="../wiki/SEB2103">Tech 1 Light Artillery Installation</a>
+* <a title="Pigeon" href="../wiki/SEA0105">Tech 1 Light Gunship</a>
+* <a title="LSD - Pulse" href="../wiki/SEB4102">Tech 1 Light Shield Generator</a>
+* <a title="Seagull" href="../wiki/SEA0106">Tech 1 Light Torpedo Bomber</a>
+* <a title="AP-12 Trapper" href="../wiki/SEB2220">Tech 1 Pressure Mine</a>
+* <a title="ASFaux" href="../wiki/SEA4302">False Radar Signal</a>
 </p>
 </details>
 <details markdown="1">
@@ -206,13 +206,12 @@
 <td>
 
 <details markdown="1">
-<summary>UEF</summary>
+<summary>Seraphim</summary>
 <p>
 
-* <a title="Tomcat" href="../wiki/SEA0313">Tech 3 Penetration Fighter</a>
-* <a title="Lancer" href="../wiki/SEA0314">Tech 3 Penetrator Bomber</a>
-* <a title="Raptor" href="../wiki/SEA0202">Tech 2 Combat Fighter</a>
-* <a title="Tornado" href="../wiki/SEA0211">Tech 2 Tactical Bomber</a>
+* <a title="Ialosaare" href="../wiki/SSA0313">Tech 3 Penetration Fighter</a>
+* <a title="Sinnaino" href="../wiki/SSA0314">Tech 3 Penetrator Bomber</a>
+* <a title="Sinn" href="../wiki/SSA0211">Tech 2 Tactical Bomber</a>
 </p>
 </details>
 <details markdown="1">
@@ -229,12 +228,13 @@
 </p>
 </details>
 <details markdown="1">
-<summary>Seraphim</summary>
+<summary>UEF</summary>
 <p>
 
-* <a title="Ialosaare" href="../wiki/SSA0313">Tech 3 Penetration Fighter</a>
-* <a title="Sinnaino" href="../wiki/SSA0314">Tech 3 Penetrator Bomber</a>
-* <a title="Sinn" href="../wiki/SSA0211">Tech 2 Tactical Bomber</a>
+* <a title="Tomcat" href="../wiki/SEA0313">Tech 3 Penetration Fighter</a>
+* <a title="Lancer" href="../wiki/SEA0314">Tech 3 Penetrator Bomber</a>
+* <a title="Raptor" href="../wiki/SEA0202">Tech 2 Combat Fighter</a>
+* <a title="Tornado" href="../wiki/SEA0211">Tech 2 Tactical Bomber</a>
 </p>
 </details>
 <details markdown="1">
@@ -259,11 +259,10 @@
 <td>
 
 <details markdown="1">
-<summary>UEF</summary>
+<summary>Seraphim</summary>
 <p>
 
-* <a title="Teatut" href="../wiki/SEL3401">Experimental Mobile Sensor</a>
-* <a title="Welchman" href="../wiki/SEB3301">Tech 3 Omni Sensor Array</a>
+* <a title="Selaez" href="../wiki/SSB3302">Tech 3 Omni Sensor Array</a>
 </p>
 </details>
 <details markdown="1">
@@ -274,10 +273,11 @@
 </p>
 </details>
 <details markdown="1">
-<summary>Seraphim</summary>
+<summary>UEF</summary>
 <p>
 
-* <a title="Selaez" href="../wiki/SSB3302">Tech 3 Omni Sensor Array</a>
+* <a title="Teatut" href="../wiki/SEL3401">Experimental Mobile Sensor</a>
+* <a title="Welchman" href="../wiki/SEB3301">Tech 3 Omni Sensor Array</a>
 </p>
 </details>
 <details markdown="1">
@@ -321,16 +321,15 @@
 <td>
 
 <details markdown="1">
-<summary>UEF</summary>
+<summary>Seraphim</summary>
 <p>
 
-* <a title="Hawking Campus" href="../wiki/SEB9301">Tech 3 Research Center</a>
-* <a title="EG–100 Fusion Reactor" href="../wiki/SEB1201">Tech 2 Power Generator</a>
-* <a title="Sagan Campus" href="../wiki/SEB9201">Tech 2 Research Center</a>
-* <a title="SEB0105" href="../wiki/SEB0105">Tech 1 Hovercraft Factory</a>
-* <a title="Tyson Campus" href="../wiki/SEB9101">Tech 1 Research Center</a>
-* <a title="Tide Pod" href="../wiki/SEB1102">Tech 1 Tidal Generator</a>
-* <a title="Turbine" href="../wiki/SEB1101">Tech 1 Wind Generator</a>
+* <a title="Iyathluub" href="../wiki/SSB9301">Tech 3 Research Center</a>
+* <a title="Uya-iya" href="../wiki/SSB1201">Tech 2 Power Generator</a>
+* <a title="Iyathlab" href="../wiki/SSB9201">Tech 2 Research Center</a>
+* <a title="Iyathlabistle" href="../wiki/SSB9101">Tech 1 Research Center</a>
+* <a title="Uyaluos" href="../wiki/SSB1102">Tech 1 Tidal Generator</a>
+* <a title="Uyalai" href="../wiki/SSB1101">Tech 1 Wind Generator</a>
 </p>
 </details>
 <details markdown="1">
@@ -345,15 +344,16 @@
 </p>
 </details>
 <details markdown="1">
-<summary>Seraphim</summary>
+<summary>UEF</summary>
 <p>
 
-* <a title="Iyathluub" href="../wiki/SSB9301">Tech 3 Research Center</a>
-* <a title="Uya-iya" href="../wiki/SSB1201">Tech 2 Power Generator</a>
-* <a title="Iyathlab" href="../wiki/SSB9201">Tech 2 Research Center</a>
-* <a title="Iyathlabistle" href="../wiki/SSB9101">Tech 1 Research Center</a>
-* <a title="Uyaluos" href="../wiki/SSB1102">Tech 1 Tidal Generator</a>
-* <a title="Uyalai" href="../wiki/SSB1101">Tech 1 Wind Generator</a>
+* <a title="Hawking Campus" href="../wiki/SEB9301">Tech 3 Research Center</a>
+* <a title="EG–100 Fusion Reactor" href="../wiki/SEB1201">Tech 2 Power Generator</a>
+* <a title="Sagan Campus" href="../wiki/SEB9201">Tech 2 Research Center</a>
+* <a title="SEB0105" href="../wiki/SEB0105">Tech 1 Hovercraft Factory</a>
+* <a title="Tyson Campus" href="../wiki/SEB9101">Tech 1 Research Center</a>
+* <a title="Tide Pod" href="../wiki/SEB1102">Tech 1 Tidal Generator</a>
+* <a title="Turbine" href="../wiki/SEB1101">Tech 1 Wind Generator</a>
 </p>
 </details>
 <details markdown="1">
@@ -384,19 +384,19 @@
 <td>
 
 <details markdown="1">
-<summary>UEF</summary>
-<p>
-
-* <a title="BFS - Stalwart" href="../wiki/SEB4401">Experimental Shield Generator</a>
-</p>
-</details>
-<details markdown="1">
 <summary>Seraphim</summary>
 <p>
 
 * <a title="Iaathanah" href="../wiki/SSB4401_Large">Experimental Shield Drone</a>
 * <a title="Iaathanahee" href="../wiki/SSB4401_Small">Experimental Shield Drone</a>
 * <a title="Iaathan" href="../wiki/SSB4401">Experimental Shield Generator</a>
+</p>
+</details>
+<details markdown="1">
+<summary>UEF</summary>
+<p>
+
+* <a title="BFS - Stalwart" href="../wiki/SEB4401">Experimental Shield Generator</a>
 </p>
 </details>
 <details markdown="1">
@@ -440,15 +440,10 @@
 <td>
 
 <details markdown="1">
-<summary>UEF</summary>
+<summary>Seraphim</summary>
 <p>
 
-* <a title="Maelstrom" href="../wiki/SEB2402">Experimental Anti-Air Defense</a>
-* <a title="Superhot" href="../wiki/SEB5381">Tech 3 Damage Boost Node</a>
-* <a title="Benson" href="../wiki/SEB5382">Tech 3 Factory Health Node</a>
-* <a title="Hiro" href="../wiki/SEB2320">Tech 3 Heavy Point Defense</a>
-* <a title="Stouty" href="../wiki/SEB2211">Tech 2 Anti-Armor Point Defense</a>
-* <a title="Shorty" href="../wiki/SEB2111">Tech 1 Anti-Armor Point Defense</a>
+* <a title="Uttaus" href="../wiki/SSB2380">Tech 3 Prototype Disarmer Point Defense</a>
 </p>
 </details>
 <details markdown="1">
@@ -462,10 +457,15 @@
 </p>
 </details>
 <details markdown="1">
-<summary>Seraphim</summary>
+<summary>UEF</summary>
 <p>
 
-* <a title="Uttaus" href="../wiki/SSB2380">Tech 3 Prototype Disarmer Point Defense</a>
+* <a title="Maelstrom" href="../wiki/SEB2402">Experimental Anti-Air Defense</a>
+* <a title="Superhot" href="../wiki/SEB5381">Tech 3 Damage Boost Node</a>
+* <a title="Benson" href="../wiki/SEB5382">Tech 3 Factory Health Node</a>
+* <a title="Hiro" href="../wiki/SEB2320">Tech 3 Heavy Point Defense</a>
+* <a title="Stouty" href="../wiki/SEB2211">Tech 2 Anti-Armor Point Defense</a>
+* <a title="Shorty" href="../wiki/SEB2111">Tech 1 Anti-Armor Point Defense</a>
 </p>
 </details>
 
