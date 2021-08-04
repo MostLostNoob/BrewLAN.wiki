@@ -2,114 +2,6 @@
 <blockquote>Adds a large number of units and changes a number of existing units.</blockquote>
 Version 0.891 contains the following units:
 
-## Seraphim
-
-### Tech 1
-<a title="Vulesel" href="../wiki/SSA0105"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0105_icon.png" /></a>
-<a title="Sou-ioz" href="../wiki/SSA0106"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0106_icon.png" /></a>
-<a title="Thaam-atha" href="../wiki/SSB2103"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2103_icon.png" /></a>
-<a title="Othe" href="../wiki/SSB2220"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2220_icon.png" /></a>
-<a title="Atha-istle" href="../wiki/SSB4102"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB4102_icon.png" /></a>
-<a title="Iathu-uhthe" href="../wiki/SSB5104"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB5104_icon.png" /></a>
-<a title="Iyaz" href="../wiki/SSL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0119_icon.png" /></a>
-
-### Tech 2
-<a title="Selia" href="../wiki/SSA0201"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0201_icon.png" /></a>
-<a title="Iya" href="../wiki/SSB0104"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0104_icon.png" /></a>
-<a title="Iya" href="../wiki/SSB0204"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0204_icon.png" /></a>
-<a title="Iya" href="../wiki/SSB0304"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0304_icon.png" /></a>
-<a title="Vishuyal" href="../wiki/SSB1205"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1205_icon.png" /></a>
-<a title="Vishyal" href="../wiki/SSB1206"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1206_icon.png" /></a>
-<a title="Zhanasee" href="../wiki/SSB2221"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2221_icon.png" /></a>
-<a title="Haas-haas" href="../wiki/SSB5210"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB5210_icon.png" /></a>
-<a title="Iyazyn" href="../wiki/SSL0219"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0219_icon.png" /></a>
-<a title="Athanne" href="../wiki/SSL0222"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0222_icon.png" /></a>
-
-### Tech 3
-<a title="Vulthuum" href="../wiki/SSA0305"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0305_icon.png" /></a>
-<a title="Vishuum" href="../wiki/SSA0306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0306_icon.png" /></a>
-<a title="Souioz" href="../wiki/SSA0307"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0307_icon.png" /></a>
-<a title="Uya-iyathan" href="../wiki/SSB1311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1311_icon.png" /></a>
-<a title="Hyalatoh" href="../wiki/SSB1312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1312_icon.png" /></a>
-<a title="Hyaliya" href="../wiki/SSB1313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1313_icon.png" /></a>
-<a title="Inaino" href="../wiki/SSB2222"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2222_icon.png" /></a>
-<a title="Othuushala" href="../wiki/SSB2306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2306_icon.png" /></a>
-<a title="Sinn Unthe" href="../wiki/SSB2311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2311_icon.png" /></a>
-<a title="Aezselen" href="../wiki/SSB3301"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB3301_icon.png" /></a>
-<a title="Yathesel" href="../wiki/SSB4317"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB4317_icon.png" /></a>
-<a title="Athahaas" href="../wiki/SSB5301"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB5301_icon.png" /></a>
-<a title="Ilshatha" href="../wiki/SSL0311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0311_icon.png" /></a>
-<a title="Iyazyne" href="../wiki/SSL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0319_icon.png" /></a>
-<a title="Atha-Ythia" href="../wiki/SSL0320"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0320_icon.png" /></a>
-<a title="Ythhu" href="../wiki/SSL0321"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0321_icon.png" /></a>
-<a title="Yenesel" href="../wiki/SSL0324"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0324_icon.png" /></a>
-<a title="Aezhou" href="../wiki/SSS0305"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSS0305_icon.png" /></a>
-<a title="Uosthuum" href="../wiki/SSS0306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSS0306_icon.png" /></a>
-
-### Experimental
-<a title="Souiya" href="../wiki/SSB0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0401_icon.png" /></a>
-<a title="Suthanus" href="../wiki/SSB2404"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2404_icon.png" /></a>
-<a title="Chappa'ai" href="../wiki/SSB5401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB5401_icon.png" /></a>
-<a title="Iyadesu" href="../wiki/SSL0403"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0403_icon.png" /></a>
-<a title="Sisha-Ah" href="../wiki/SSL0404"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0404_icon.png" /></a>
-<a title="Suedath-Zmara" href="../wiki/SSL0405"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0405_icon.png" /></a>
-
-### Other
-<a title="SSA0001" href="../wiki/SSA0001"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0001_icon.png" /></a>
-<a title="SSA0002" href="../wiki/SSA0002"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0002_icon.png" /></a>
-<a title="SSL0001" href="../wiki/SSL0001"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0001_icon.png" /></a>
-
-## Cybran
-
-### Tech 1
-<a title="Gannet" href="../wiki/SRA0106"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0106_icon.png" /></a>
-<a title="Little Bertha" href="../wiki/SRB2103"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2103_icon.png" /></a>
-<a title="Mutter" href="../wiki/SRB2220"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2220_icon.png" /></a>
-<a title="Ravitailler" href="../wiki/SRB5104"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5104_icon.png" /></a>
-<a title="Outy" href="../wiki/SRL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0119_icon.png" /></a>
-<a title="Franklin Class" href="../wiki/SRS0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0119_icon.png" /></a>
-
-### Tech 2
-<a title="Blade Raven" href="../wiki/SRA0201"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0201_icon.png" /></a>
-<a title="SRB1205" href="../wiki/SRB1205"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1205_icon.png" /></a>
-<a title="SRB1206" href="../wiki/SRB1206"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1206_icon.png" /></a>
-<a title="Whisper" href="../wiki/SRB2221"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2221_icon.png" /></a>
-<a title="Bulkhead" href="../wiki/SRB5210"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5210_icon.png" /></a>
-<a title="Wilson" href="../wiki/SRL0209"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0209_icon.png" /></a>
-<a title="Barwick Class" href="../wiki/SRS0219"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0219_icon.png" /></a>
-
-### Tech 3
-<a title="Night Skimmer" href="../wiki/SRA0306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0306_icon.png" /></a>
-<a title="Zenith" href="../wiki/SRA0307"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0307_icon.png" /></a>
-<a title="Vanguard" href="../wiki/SRA0310"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0310_icon.png" /></a>
-<a title="Faraday Reactor" href="../wiki/SRB1311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1311_icon.png" /></a>
-<a title="SRB1312" href="../wiki/SRB1312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1312_icon.png" /></a>
-<a title="SRB1313" href="../wiki/SRB1313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1313_icon.png" /></a>
-<a title="Silencer" href="../wiki/SRB2222"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2222_icon.png" /></a>
-<a title="Hades" href="../wiki/SRB2306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2306_icon.png" /></a>
-<a title="Punisher" href="../wiki/SRB2311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2311_icon.png" /></a>
-<a title="Nightshade" href="../wiki/SRB4313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB4313_icon.png" /></a>
-<a title="Procyon Defiance" href="../wiki/SRB5310"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5310_icon.png" /></a>
-<a title="Procyon Offering" href="../wiki/SRB5311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5311_icon.png" /></a>
-<a title="Procyon Defiance" href="../wiki/SRB5312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5312_icon.png" /></a>
-<a title="SRL0000" href="../wiki/SRL0000"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0000_icon.png" /></a>
-<a title="Triseptitron" href="../wiki/SRL0311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0311_icon.png" /></a>
-<a title="Toxotai" href="../wiki/SRL0312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0312_icon.png" /></a>
-<a title="Operative" href="../wiki/SRL0316"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0316_icon.png" /></a>
-<a title="Aracme" href="../wiki/SRL0318"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0318_icon.png" /></a>
-<a title="House" href="../wiki/SRL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0319_icon.png" /></a>
-<a title="Slink" href="../wiki/SRL0320"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0320_icon.png" /></a>
-<a title="Hedgehog" href="../wiki/SRL0321"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0321_icon.png" /></a>
-<a title="Adramelech" href="../wiki/SRL0324"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0324_icon.png" /></a>
-<a title="Stillson Class" href="../wiki/SRS0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0319_icon.png" /></a>
-
-### Experimental
-<a title="Arthrolab" href="../wiki/SRB0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB0401_icon.png" /></a>
-<a title="Scathis Mark II" href="../wiki/SRB2401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2401_icon.png" /></a>
-<a title="Iron Curtain" href="../wiki/SRB4401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB4401_icon.png" /></a>
-<a title="Darkness" href="../wiki/SRB4402"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB4402_icon.png" /></a>
-<a title="Abyss Crawler" href="../wiki/SRL0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0401_icon.png" /></a>
-
 ## UEF
 
 ### Tech 1
@@ -208,3 +100,111 @@ Version 0.891 contains the following units:
 <a title="Independence Engine" href="../wiki/SAB0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB0401_icon.png" /></a>
 <a title="Ascension" href="../wiki/SAB5401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB5401_icon.png" /></a>
 <a title="Absolution" href="../wiki/SAL0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAL0401_icon.png" /></a>
+
+## Cybran
+
+### Tech 1
+<a title="Gannet" href="../wiki/SRA0106"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0106_icon.png" /></a>
+<a title="Little Bertha" href="../wiki/SRB2103"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2103_icon.png" /></a>
+<a title="Mutter" href="../wiki/SRB2220"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2220_icon.png" /></a>
+<a title="Ravitailler" href="../wiki/SRB5104"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5104_icon.png" /></a>
+<a title="Outy" href="../wiki/SRL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0119_icon.png" /></a>
+<a title="Franklin Class" href="../wiki/SRS0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0119_icon.png" /></a>
+
+### Tech 2
+<a title="Blade Raven" href="../wiki/SRA0201"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0201_icon.png" /></a>
+<a title="SRB1205" href="../wiki/SRB1205"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1205_icon.png" /></a>
+<a title="SRB1206" href="../wiki/SRB1206"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1206_icon.png" /></a>
+<a title="Whisper" href="../wiki/SRB2221"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2221_icon.png" /></a>
+<a title="Bulkhead" href="../wiki/SRB5210"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5210_icon.png" /></a>
+<a title="Wilson" href="../wiki/SRL0209"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0209_icon.png" /></a>
+<a title="Barwick Class" href="../wiki/SRS0219"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0219_icon.png" /></a>
+
+### Tech 3
+<a title="Night Skimmer" href="../wiki/SRA0306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0306_icon.png" /></a>
+<a title="Zenith" href="../wiki/SRA0307"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0307_icon.png" /></a>
+<a title="Vanguard" href="../wiki/SRA0310"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRA0310_icon.png" /></a>
+<a title="Faraday Reactor" href="../wiki/SRB1311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1311_icon.png" /></a>
+<a title="SRB1312" href="../wiki/SRB1312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1312_icon.png" /></a>
+<a title="SRB1313" href="../wiki/SRB1313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB1313_icon.png" /></a>
+<a title="Silencer" href="../wiki/SRB2222"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2222_icon.png" /></a>
+<a title="Hades" href="../wiki/SRB2306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2306_icon.png" /></a>
+<a title="Punisher" href="../wiki/SRB2311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2311_icon.png" /></a>
+<a title="Nightshade" href="../wiki/SRB4313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB4313_icon.png" /></a>
+<a title="Procyon Defiance" href="../wiki/SRB5310"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5310_icon.png" /></a>
+<a title="Procyon Offering" href="../wiki/SRB5311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5311_icon.png" /></a>
+<a title="Procyon Defiance" href="../wiki/SRB5312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB5312_icon.png" /></a>
+<a title="SRL0000" href="../wiki/SRL0000"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0000_icon.png" /></a>
+<a title="Triseptitron" href="../wiki/SRL0311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0311_icon.png" /></a>
+<a title="Toxotai" href="../wiki/SRL0312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0312_icon.png" /></a>
+<a title="Operative" href="../wiki/SRL0316"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0316_icon.png" /></a>
+<a title="Aracme" href="../wiki/SRL0318"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0318_icon.png" /></a>
+<a title="House" href="../wiki/SRL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0319_icon.png" /></a>
+<a title="Slink" href="../wiki/SRL0320"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0320_icon.png" /></a>
+<a title="Hedgehog" href="../wiki/SRL0321"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0321_icon.png" /></a>
+<a title="Adramelech" href="../wiki/SRL0324"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0324_icon.png" /></a>
+<a title="Stillson Class" href="../wiki/SRS0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRS0319_icon.png" /></a>
+
+### Experimental
+<a title="Arthrolab" href="../wiki/SRB0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB0401_icon.png" /></a>
+<a title="Scathis Mark II" href="../wiki/SRB2401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB2401_icon.png" /></a>
+<a title="Iron Curtain" href="../wiki/SRB4401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB4401_icon.png" /></a>
+<a title="Darkness" href="../wiki/SRB4402"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRB4402_icon.png" /></a>
+<a title="Abyss Crawler" href="../wiki/SRL0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SRL0401_icon.png" /></a>
+
+## Seraphim
+
+### Tech 1
+<a title="Vulesel" href="../wiki/SSA0105"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0105_icon.png" /></a>
+<a title="Sou-ioz" href="../wiki/SSA0106"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0106_icon.png" /></a>
+<a title="Thaam-atha" href="../wiki/SSB2103"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2103_icon.png" /></a>
+<a title="Othe" href="../wiki/SSB2220"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2220_icon.png" /></a>
+<a title="Atha-istle" href="../wiki/SSB4102"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB4102_icon.png" /></a>
+<a title="Iathu-uhthe" href="../wiki/SSB5104"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB5104_icon.png" /></a>
+<a title="Iyaz" href="../wiki/SSL0119"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0119_icon.png" /></a>
+
+### Tech 2
+<a title="Selia" href="../wiki/SSA0201"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0201_icon.png" /></a>
+<a title="Iya" href="../wiki/SSB0104"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0104_icon.png" /></a>
+<a title="Iya" href="../wiki/SSB0204"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0204_icon.png" /></a>
+<a title="Iya" href="../wiki/SSB0304"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0304_icon.png" /></a>
+<a title="Vishuyal" href="../wiki/SSB1205"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1205_icon.png" /></a>
+<a title="Vishyal" href="../wiki/SSB1206"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1206_icon.png" /></a>
+<a title="Zhanasee" href="../wiki/SSB2221"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2221_icon.png" /></a>
+<a title="Haas-haas" href="../wiki/SSB5210"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB5210_icon.png" /></a>
+<a title="Iyazyn" href="../wiki/SSL0219"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0219_icon.png" /></a>
+<a title="Athanne" href="../wiki/SSL0222"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0222_icon.png" /></a>
+
+### Tech 3
+<a title="Vulthuum" href="../wiki/SSA0305"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0305_icon.png" /></a>
+<a title="Vishuum" href="../wiki/SSA0306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0306_icon.png" /></a>
+<a title="Souioz" href="../wiki/SSA0307"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0307_icon.png" /></a>
+<a title="Uya-iyathan" href="../wiki/SSB1311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1311_icon.png" /></a>
+<a title="Hyalatoh" href="../wiki/SSB1312"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1312_icon.png" /></a>
+<a title="Hyaliya" href="../wiki/SSB1313"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB1313_icon.png" /></a>
+<a title="Inaino" href="../wiki/SSB2222"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2222_icon.png" /></a>
+<a title="Othuushala" href="../wiki/SSB2306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2306_icon.png" /></a>
+<a title="Sinn Unthe" href="../wiki/SSB2311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2311_icon.png" /></a>
+<a title="Aezselen" href="../wiki/SSB3301"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB3301_icon.png" /></a>
+<a title="Yathesel" href="../wiki/SSB4317"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB4317_icon.png" /></a>
+<a title="Athahaas" href="../wiki/SSB5301"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB5301_icon.png" /></a>
+<a title="Ilshatha" href="../wiki/SSL0311"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0311_icon.png" /></a>
+<a title="Iyazyne" href="../wiki/SSL0319"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0319_icon.png" /></a>
+<a title="Atha-Ythia" href="../wiki/SSL0320"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0320_icon.png" /></a>
+<a title="Ythhu" href="../wiki/SSL0321"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0321_icon.png" /></a>
+<a title="Yenesel" href="../wiki/SSL0324"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0324_icon.png" /></a>
+<a title="Aezhou" href="../wiki/SSS0305"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSS0305_icon.png" /></a>
+<a title="Uosthuum" href="../wiki/SSS0306"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSS0306_icon.png" /></a>
+
+### Experimental
+<a title="Souiya" href="../wiki/SSB0401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB0401_icon.png" /></a>
+<a title="Suthanus" href="../wiki/SSB2404"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB2404_icon.png" /></a>
+<a title="Chappa'ai" href="../wiki/SSB5401"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSB5401_icon.png" /></a>
+<a title="Iyadesu" href="../wiki/SSL0403"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0403_icon.png" /></a>
+<a title="Sisha-Ah" href="../wiki/SSL0404"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0404_icon.png" /></a>
+<a title="Suedath-Zmara" href="../wiki/SSL0405"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0405_icon.png" /></a>
+
+### Other
+<a title="SSA0001" href="../wiki/SSA0001"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0001_icon.png" /></a>
+<a title="SSA0002" href="../wiki/SSA0002"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSA0002_icon.png" /></a>
+<a title="SSL0001" href="../wiki/SSL0001"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SSL0001_icon.png" /></a>
