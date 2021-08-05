@@ -2,6 +2,7 @@ Units with the <code>STRUCTURE</code> category.
 <table>
 <tr><td><a href="SAB0105"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB0105_icon.png" width="21px" /></a><td><code>SAB0105</code></td><td><a href="SAB0105">Tech 1 Hovercraft Factory</a>
 <tr><td><a href="SAB1101"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1101_icon.png" width="21px" /></a><td><code>SAB1101</code></td><td><a href="SAB1101">Lamp: Tech 1 Wind Generator</a>
+<tr><td><a href="SAB1102"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1102_icon.png" width="21px" /></a><td><code>SAB1102</code></td><td><a href="SAB1102">Flow: Tech 1 Tidal Generator</a>
 <tr><td><a href="SAB2103"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2103_icon.png" width="21px" /></a><td><code>SAB2103</code></td><td><a href="SAB2103">Charis: Tech 1 Light Artillery Installation</a>
 <tr><td><a href="SAB2220"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB2220_icon.png" width="21px" /></a><td><code>SAB2220</code></td><td><a href="SAB2220">Molehill: Tech 1 Pressure Mine</a>
 <tr><td><a href="SAB4102"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB4102_icon.png" width="21px" /></a><td><code>SAB4102</code></td><td><a href="SAB4102">Aspis: Tech 1 Light Shield Generator</a>

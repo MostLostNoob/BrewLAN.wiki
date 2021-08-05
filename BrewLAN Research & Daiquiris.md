@@ -22,6 +22,7 @@ Version 0.7 contains the following units:
 ### Tech 1
 <a title="SAB0105" href="../wiki/SAB0105"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB0105_icon.png" /></a>
 <a title="Lamp" href="../wiki/SAB1101"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1101_icon.png" /></a>
+<a title="Flow" href="../wiki/SAB1102"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB1102_icon.png" /></a>
 <a title="Insight" href="../wiki/SAB9101"><img src="/The-Balthazar/The-Balthazar.github.io/raw/master/BrewLAN-wiki/icons/units/SAB9101_icon.png" /></a>
 
 ### Tech 2

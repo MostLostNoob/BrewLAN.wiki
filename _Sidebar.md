@@ -344,6 +344,7 @@
 * <a title="Guidance" href="../wiki/SAB9201">Tech 2 Research Center</a>
 * <a title="SAB0105" href="../wiki/SAB0105">Tech 1 Hovercraft Factory</a>
 * <a title="Insight" href="../wiki/SAB9101">Tech 1 Research Center</a>
+* <a title="Flow" href="../wiki/SAB1102">Tech 1 Tidal Generator</a>
 * <a title="Lamp" href="../wiki/SAB1101">Tech 1 Wind Generator</a>
 </p>
 </details>
