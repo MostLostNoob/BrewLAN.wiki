@@ -39,6 +39,10 @@
             <td align=right><strong>Shield radius:</strong></td>
             <td>35</td>
         </tr>
+        <tr>
+            <td align=right><strong>Flags:</strong></td>
+            <td>Unselectable<br /></td>
+        </tr>
         <tr><td colspan='2' align=center></td></tr>
         <tr>
             <td align=right><strong>Energy cost:</strong></td>
