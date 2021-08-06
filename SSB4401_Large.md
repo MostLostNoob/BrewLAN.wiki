@@ -54,7 +54,7 @@
         </tr>
         <tr>
             <td align=right><strong>Build time:</strong></td>
-            <td>1915 (<a href="#construction">Details</a>)</td>
+            <td>1915</td>
         </tr>
         <tr>
             <td align=right><strong>Maintenance cost:</strong></td>
@@ -87,7 +87,7 @@
 </table>
 
 "Iaathanah" is a Seraphim aircraft unit included in *BrewLAN: Bubble Tea*.
-It is classified as a experimental shield drone unit with no defined tech level. It has no defined build description.
+It is classified as a experimental shield drone unit with no defined tech level. It has no defined build description, and no build categories.
 
 ### Abilities
 Hover over abilities to see effect descriptions.
