@@ -87,7 +87,7 @@
 </table>
 
 "Iaathanahee" is a Seraphim aircraft unit included in *BrewLAN: Bubble Tea*.
-It is classified as a experimental shield drone unit with no defined tech level.It has no defined build description.
+It is classified as a experimental shield drone unit with no defined tech level. It has no defined build description.
 
 ### Abilities
 Hover over abilities to see effect descriptions.
