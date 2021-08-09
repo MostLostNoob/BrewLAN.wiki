@@ -103,4 +103,4 @@ The following orders can be issued to the unit:
 </table>
 
 <table align=center>
-<td>Categories : <a href="_categories.SERAPHIM">SERAPHIM</a> · <a href="_categories.AIR">AIR</a>
+<td>Categories : <a href="_categories.SERAPHIM">SERAPHIM</a> · <a href="_categories.AIR">AIR</a> · <a href="_categories.SHIELD">SHIELD</a>
