@@ -1,3 +1,28 @@
+<table align=right>
+    <thead>
+        <tr>
+            <th colspan='2'>
+                BrewLAN: Bletchley Park
+            </th>
+        </tr>
+        <tr>
+            <th colspan='2'>
+                <img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-bletchley-park.png" width="256px" />
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align=right><strong>Author:</strong></td>
+            <td>Balthazar</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Version:</strong></td>
+            <td>3</td>
+        </tr>
+    </tbody>
+</table>
+
 ***BrewLAN: Bletchley Park*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds additional intelligence options.</blockquote>
 Version 3 contains the following units:

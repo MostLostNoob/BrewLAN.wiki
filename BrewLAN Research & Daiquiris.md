@@ -1,3 +1,28 @@
+<table align=right>
+    <thead>
+        <tr>
+            <th colspan='2'>
+                BrewLAN: Research & Daiquiris
+            </th>
+        </tr>
+        <tr>
+            <th colspan='2'>
+                <img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-research-&-daiquiris.png" width="256px" />
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align=right><strong>Author:</strong></td>
+            <td>Balthazar</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Version:</strong></td>
+            <td>0.7</td>
+        </tr>
+    </tbody>
+</table>
+
 ***BrewLAN: Research & Daiquiris*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Separates the hardware and software for tech levels, and adds research for unlocking tech tevels and units.</blockquote>
 Version 0.7 contains the following units:

@@ -1,3 +1,28 @@
+<table align=right>
+    <thead>
+        <tr>
+            <th colspan='2'>
+                BrewLAN
+            </th>
+        </tr>
+        <tr>
+            <th colspan='2'>
+                <img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan.png" width="256px" />
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align=right><strong>Author:</strong></td>
+            <td>Balthazar</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Version:</strong></td>
+            <td>0.891</td>
+        </tr>
+    </tbody>
+</table>
+
 ***BrewLAN*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds a large number of units and changes a number of existing units.</blockquote>
 Version 0.891 contains the following units:

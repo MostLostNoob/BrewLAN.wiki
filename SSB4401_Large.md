@@ -83,7 +83,7 @@
             <td>5</td>
         </tr>
         <tr><td colspan='2' align=center></td></tr>
-    </thead>
+    </tbody>
 </table>
 
 "Iaathanah" is a Seraphim aircraft unit included in *BrewLAN: Bubble Tea*.

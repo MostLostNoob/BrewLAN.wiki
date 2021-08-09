@@ -1,3 +1,28 @@
+<table align=right>
+    <thead>
+        <tr>
+            <th colspan='2'>
+                BrewLAN: Caffe Corretto
+            </th>
+        </tr>
+        <tr>
+            <th colspan='2'>
+                <img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-caffe-corretto.png" width="256px" />
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align=right><strong>Author:</strong></td>
+            <td>Balthazar</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Version:</strong></td>
+            <td>0.3</td>
+        </tr>
+    </tbody>
+</table>
+
 ***BrewLAN: Caffe Corretto*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Coffee with a shot; adds turrets and buff nodes. All units built by BrewLAN field engineers.</blockquote>
 Version 0.3 contains the following units:

@@ -1,3 +1,28 @@
+<table align=right>
+    <thead>
+        <tr>
+            <th colspan='2'>
+                BrewLAN: Penetration
+            </th>
+        </tr>
+        <tr>
+            <th colspan='2'>
+                <img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-penetration.png" width="256px" />
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align=right><strong>Author:</strong></td>
+            <td>Balthazar</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Version:</strong></td>
+            <td>2</td>
+        </tr>
+    </tbody>
+</table>
+
 ***BrewLAN: Penetration*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds extended aircraft options.</blockquote>
 Version 2 contains the following units:
