@@ -37,7 +37,7 @@
         </tr>
         <tr>
             <td align=right><strong>Shield radius:</strong></td>
-            <td>26</td>
+            <td>13</td>
         </tr>
         <tr>
             <td align=right><strong>Flags:</strong></td>
