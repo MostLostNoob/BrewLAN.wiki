@@ -89,6 +89,8 @@
 "Iaathanah" is a Seraphim aircraft unit included in *BrewLAN: Bubble Tea*.
 It is classified as a experimental shield drone unit with no defined tech level. It has no defined build description, and no categories to define common builders.
 
+It is created as part of the shield activation of "<a href="SSB4401">Iaathan</a>" alongside "<a href="SSB4401_Small">Iaathanahee</a>".
+
 ### Abilities
 Hover over abilities to see effect descriptions.
 
