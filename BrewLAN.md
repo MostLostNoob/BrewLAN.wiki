@@ -20,6 +20,28 @@
             <td align=right><strong>Version:</strong></td>
             <td>0.891</td>
         </tr>
+        <tr><td colspan='2' align=center></td></tr>
+        <tr><td colspan='2' align=center><strong>Unit counts:</strong></td></tr>
+        <tr>
+            <td align=right><strong>UEF:</strong></td>
+            <td>43</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Aeon:</strong></td>
+            <td>34</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Cybran:</strong></td>
+            <td>41</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Seraphim:</strong></td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Total:</strong></td>
+            <td>163</td>
+        </tr>
     </tbody>
 </table>
 

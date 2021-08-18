@@ -20,6 +20,16 @@
             <td align=right><strong>Version:</strong></td>
             <td>2</td>
         </tr>
+        <tr><td colspan='2' align=center></td></tr>
+        <tr><td colspan='2' align=center><strong>Unit counts:</strong></td></tr>
+        <tr>
+            <td align=right><strong>Cybran:</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align=right><strong>Total:</strong></td>
+            <td>1</td>
+        </tr>
     </tbody>
 </table>
 
