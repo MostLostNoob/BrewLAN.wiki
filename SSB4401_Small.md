@@ -41,7 +41,7 @@
         </tr>
         <tr>
             <td align=right><strong>Flags:</strong></td>
-            <td>Unselectable<br /></td>
+            <td>Unselectable</td>
         </tr>
         <tr><td colspan='2' align=center></td></tr>
         <tr>
