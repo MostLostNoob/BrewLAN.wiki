@@ -59,5 +59,7 @@ Version 0.6 contains the following units:
 
 ### Experimental
 <a title="Iaathan" href="SSB4401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_icon.png" /></a>
+
+### Other
 <a title="Iaathanah" href="SSB4401_Large"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Large_icon.png" /></a>
 <a title="Iaathanahee" href="SSB4401_Small"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Small_icon.png" /></a>

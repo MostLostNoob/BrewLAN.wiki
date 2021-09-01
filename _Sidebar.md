@@ -145,6 +145,7 @@
 <summary>Seraphim</summary>
 <p>
 
+* <a title="SSA0001" href="SSA0001">Drone</a>
 * <a title="Suedath-Zmara" href="SSL0405">Experimental Heavy Arthrobot</a>
 * <a title="Souiya" href="SSB0401">Experimental Naval Factory</a>
 * <a title="Chappa'ai" href="SSB5401">Experimental Quantum Gateway</a>
@@ -187,9 +188,8 @@
 * <a title="Atha-istle" href="SSB4102">Tech 1 Light Shield Generator</a>
 * <a title="Sou-ioz" href="SSA0106">Tech 1 Light Torpedo Bomber</a>
 * <a title="Othe" href="SSB2220">Tech 1 Pressure Mine</a>
-* <a title="SSA0001" href="SSA0001">Drone</a>
-* <a title="SSL0001" href="SSL0001">Hologram</a>
 * <a title="SSA0002" href="SSA0002">Hologram</a>
+* <a title="SSL0001" href="SSL0001">Hologram</a>
 </p>
 </details>
 
@@ -402,9 +402,9 @@
 <summary>Seraphim</summary>
 <p>
 
+* <a title="Iaathan" href="SSB4401">Experimental Shield Generator</a>
 * <a title="Iaathanah" href="SSB4401_Large">Experimental Shield Drone</a>
 * <a title="Iaathanahee" href="SSB4401_Small">Experimental Shield Drone</a>
-* <a title="Iaathan" href="SSB4401">Experimental Shield Generator</a>
 </p>
 </details>
 
