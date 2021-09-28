@@ -244,7 +244,6 @@ Version 0.891 contains the following units:
 <a title="Uosthuum" href="SSS0306"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSS0306_icon.png" /></a>
 
 ### Experimental
-<a title="SSA0001" href="SSA0001"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0001_icon.png" /></a>
 <a title="Souiya" href="SSB0401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB0401_icon.png" /></a>
 <a title="Suthanus" href="SSB2404"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB2404_icon.png" /></a>
 <a title="Chappa'ai" href="SSB5401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB5401_icon.png" /></a>
@@ -253,5 +252,6 @@ Version 0.891 contains the following units:
 <a title="Suedath-Zmara" href="SSL0405"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSL0405_icon.png" /></a>
 
 ### Other
+<a title="SSA0001" href="SSA0001"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0001_icon.png" /></a>
 <a title="SSA0002" href="SSA0002"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0002_icon.png" /></a>
 <a title="SSL0001" href="SSL0001"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSL0001_icon.png" /></a>
