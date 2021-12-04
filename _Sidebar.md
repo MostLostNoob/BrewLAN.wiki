@@ -12,7 +12,7 @@
 * <a title="AC-500 Centurion" href="SEA0401">Experimental AA Gunship</a>
 * <a title="Ivan" href="SEB2404">Experimental Drop-Pod Artillery</a>
 * <a title="Gantry" href="SEB0401">Experimental Factory</a>
-* <a title="Excalibur" href="SEB2401">Experimental Point Defence</a>
+* <a title="Excalibur" href="SEB2401">Experimental Point Defense</a>
 * <a title="Panopticon" href="SEB3404">Experimental Sensor Array</a>
 * <a title="Guardian" href="SEB2311">Tech 3 Anti-Armor Point Defense</a>
 * <a title="Harrow" href="SEB5311">Tech 3 Armored Gate Section</a>
