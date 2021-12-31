@@ -1,88 +1,88 @@
 "Iaathanah": Experimental Shield Drone
 ----
-<table align=right>
+<table align="right">
     <thead>
         <tr>
-            <th colspan='2' align=left>
+            <th align="left" colspan="2">
                 <img align="left" title="Iaathanah unit icon" src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Large_icon.png" />Iaathanah<br />Experimental Shield Drone
             </th>
         </tr>
     </thead>
     <tbody>
-        <tr><td colspan='2' align=center>Note: Several units have stats defined at the<br />start of the game based on the stats of others.</td></tr>
+        <tr><td align="center" colspan="2">Note: Several units have stats defined at the<br />start of the game based on the stats of others.</td></tr>
         <tr>
-            <td align=right><strong>Source:</strong></td>
+            <td align="right"><strong>Source:</strong></td>
             <td><a href="BrewLAN Bubble Tea">BrewLAN: Bubble Tea</a></td>
         </tr>
         <tr>
-            <td align=right><strong>Unit ID:</strong></td>
+            <td align="right"><strong>Unit ID:</strong></td>
             <td><code>ssb4401_large</code></td>
         </tr>
         <tr>
-            <td align=right><strong>Faction:</strong></td>
+            <td align="right"><strong>Faction:</strong></td>
             <td>Seraphim</td>
         </tr>
-        <tr><td colspan='2' align=center></td></tr>
+        <tr><td align="center" colspan="2"></td></tr>
         <tr>
-            <td align=right><strong>Health:</strong></td>
+            <td align="right"><strong>Health:</strong></td>
             <td><img src="/The-Balthazar/BrewLAN/wiki/icons/health.png" title="Health" /> 6390</td>
         </tr>
         <tr>
-            <td align=right><strong>Armour:</strong></td>
+            <td align="right"><strong>Armour:</strong></td>
             <td><code>Structure</code></td>
         </tr>
         <tr>
-            <td align=right><strong>Shield health:</strong></td>
+            <td align="right"><strong>Shield health:</strong></td>
             <td><img src="/The-Balthazar/BrewLAN/wiki/icons/shield.png" title="Shield" /> 35000 (+336/s)</td>
         </tr>
         <tr>
-            <td align=right><strong>Shield radius:</strong></td>
+            <td align="right"><strong>Shield radius:</strong></td>
             <td>17.5</td>
         </tr>
         <tr>
-            <td align=right><strong>Flags:</strong></td>
+            <td align="right"><strong>Flags:</strong></td>
             <td>Unselectable</td>
         </tr>
-        <tr><td colspan='2' align=center></td></tr>
+        <tr><td align="center" colspan="2"></td></tr>
         <tr>
-            <td align=right><strong>Energy cost:</strong></td>
+            <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="/The-Balthazar/BrewLAN/wiki/icons/energy.png" title="Energy" /> 0</td>
         </tr>
         <tr>
-            <td align=right><strong>Mass cost:</strong></td>
+            <td align="right"><strong>Mass cost:</strong></td>
             <td><img src="/The-Balthazar/BrewLAN/wiki/icons/mass.png" title="Mass" /> 0</td>
         </tr>
         <tr>
-            <td align=right><strong>Build time:</strong></td>
+            <td align="right"><strong>Build time:</strong></td>
             <td>1915</td>
         </tr>
         <tr>
-            <td align=right><strong>Maintenance cost:</strong></td>
+            <td align="right"><strong>Maintenance cost:</strong></td>
             <td><img src="/The-Balthazar/BrewLAN/wiki/icons/energy.png" title="Energy" /> 50/s</td>
         </tr>
-        <tr><td colspan='2' align=center></td></tr>
+        <tr><td align="center" colspan="2"></td></tr>
         <tr>
-            <td align=right><strong>Vision radius:</strong></td>
+            <td align="right"><strong>Vision radius:</strong></td>
             <td>18</td>
         </tr>
         <tr>
-            <td align=right><strong>Water vision radius:</strong></td>
+            <td align="right"><strong>Water vision radius:</strong></td>
             <td>10</td>
         </tr>
-        <tr><td colspan='2' align=center></td></tr>
+        <tr><td align="center" colspan="2"></td></tr>
         <tr>
-            <td align=right><strong>Motion type:</strong></td>
+            <td align="right"><strong>Motion type:</strong></td>
             <td><code>RULEUMT_Air</code></td>
         </tr>
         <tr>
-            <td align=right><strong>Movement speed:</strong></td>
+            <td align="right"><strong>Movement speed:</strong></td>
             <td>4</td>
         </tr>
         <tr>
-            <td align=right><strong>Elevation:</strong></td>
+            <td align="right"><strong>Elevation:</strong></td>
             <td>5</td>
         </tr>
-        <tr><td colspan='2' align=center></td></tr>
+        <tr><td align="center" colspan="2"></td></tr>
     </tbody>
 </table>
 
@@ -94,7 +94,7 @@ It is created as part of the shield activation of "<a href="SSB4401">Iaathan</a>
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="Has a bubble shield that can protect others" >Shield Dome</span>
+* <span title="Has a bubble shield that can protect others">Shield Dome</span>
 
 ### Order capabilities
 The following orders can be issued to the unit:

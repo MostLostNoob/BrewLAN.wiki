@@ -1,45 +1,45 @@
-<table align=right>
+<table align="right">
     <thead>
         <tr>
-            <th colspan='2'>
+            <th colspan="2">
                 BrewLAN
             </th>
         </tr>
         <tr>
-            <th colspan='2'>
+            <th colspan="2">
                 <img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan.png" width="256px" />
             </th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td align=right><strong>Author:</strong></td>
+            <td align="right"><strong>Author:</strong></td>
             <td>Balthazar</td>
         </tr>
         <tr>
-            <td align=right><strong>Version:</strong></td>
+            <td align="right"><strong>Version:</strong></td>
             <td>0.891</td>
         </tr>
-        <tr><td colspan='2' align=center></td></tr>
-        <tr><td colspan='2' align=center><strong>Unit counts:</strong></td></tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
         <tr>
-            <td align=right><strong>UEF:</strong></td>
+            <td align="right"><strong>UEF:</strong></td>
             <td>43</td>
         </tr>
         <tr>
-            <td align=right><strong>Aeon:</strong></td>
+            <td align="right"><strong>Aeon:</strong></td>
             <td>34</td>
         </tr>
         <tr>
-            <td align=right><strong>Cybran:</strong></td>
+            <td align="right"><strong>Cybran:</strong></td>
             <td>41</td>
         </tr>
         <tr>
-            <td align=right><strong>Seraphim:</strong></td>
+            <td align="right"><strong>Seraphim:</strong></td>
             <td>45</td>
         </tr>
         <tr>
-            <td align=right><strong>Total:</strong></td>
+            <td align="right"><strong>Total:</strong></td>
             <td>163</td>
         </tr>
     </tbody>
