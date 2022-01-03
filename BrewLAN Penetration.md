@@ -52,8 +52,8 @@ Version 2 contains the following units:
 ## UEF
 
 ### Tech 2
-<a title="Raptor" href="SEA0202"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0202_icon.png" /></a>
 <a title="Tornado" href="SEA0211"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0211_icon.png" /></a>
+<a title="Raptor" href="SEA0212"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0212_icon.png" /></a>
 
 ### Tech 3
 <a title="Tomcat" href="SEA0313"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0313_icon.png" /></a>

@@ -215,7 +215,7 @@
 
 * <a title="Tomcat" href="SEA0313">Tech 3 Penetration Fighter</a>
 * <a title="Lancer" href="SEA0314">Tech 3 Penetrator Bomber</a>
-* <a title="Raptor" href="SEA0202">Tech 2 Combat Fighter</a>
+* <a title="Raptor" href="SEA0212">Tech 2 Combat Fighter</a>
 * <a title="Tornado" href="SEA0211">Tech 2 Tactical Bomber</a>
 </p>
 </details>

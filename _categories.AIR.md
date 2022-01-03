@@ -61,16 +61,16 @@ Units with the <code>AIR</code> category.
         <td><a href="SEA0201">UX Dragonlady: Tech 2 Recon Plane</a></td>
     </tr>
     <tr>
-        <td><a href="SEA0202"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0202_icon.png" width="21px" /></a></td>
-        <td><code>sea0202</code></td>
-        <td><a href="BrewLAN Penetration"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-penetration.png" width="21px" /></a></td>
-        <td><a href="SEA0202">Raptor: Tech 2 Combat Fighter</a></td>
-    </tr>
-    <tr>
         <td><a href="SEA0211"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0211_icon.png" width="21px" /></a></td>
         <td><code>sea0211</code></td>
         <td><a href="BrewLAN Penetration"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-penetration.png" width="21px" /></a></td>
         <td><a href="SEA0211">Tornado: Tech 2 Tactical Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SEA0212"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0212_icon.png" width="21px" /></a></td>
+        <td><code>sea0212</code></td>
+        <td><a href="BrewLAN Penetration"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SEA0212">Raptor: Tech 2 Combat Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SRA0201"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0201_icon.png" width="21px" /></a></td>
