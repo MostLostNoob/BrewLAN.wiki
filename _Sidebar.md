@@ -1,3 +1,7 @@
+* [Home](Home)
+* [Installation](Installation)
+
+<brewwikisidebar>
 <details markdown="1">
 <summary>[Show] <a href="BrewLAN">BrewLAN</a></summary>
 <p>
@@ -475,3 +479,4 @@
 </table>
 </p>
 </details>
+</brewwikisidebar>

@@ -1,85 +1,42 @@
-# BrewLAN Wiki
+### Welcome to the BrewLAN wiki
 
-## Installation
+***BrewLAN*** is a large *Supreme Commander: Forged Alliance* unit mod that comes packaged with a collection of sub-mods, consisting of optional additional content, game modes, mutators, randomisers, cursed mods, removed content, dev tools, and more. This wiki has details on the main unit mods, and the units contained within them. Access those details by clicking through on the mod icons below, or access any page through the sidebar.
 
-Locate the game directory for *Supreme Commander: Forged Alliance*.
+For other topics such as **[installation](Installation)**, see their relevant pages.
 
-Default locations are:
-* `%ProgramFiles(x86)%\Steam\SteamApps\common\supreme commander forged alliance\`
-* `%ProgramFiles(x86)%\THQ\Gas Powered Games\Supreme Commander - Forged Alliance\`
+> Most of the content on this wiki is auto generated from data collected from the master branch of the *[BrewLAN Github repo](https://github.com/The-Balthazar/BrewLAN)* using *[BrewWikiGen](https://github.com/The-Balthazar/BrewWikiGen)*; the *Supreme Commander: Forged Alliance* unit mod wiki generation tool. This means the data is always up-to-date, however it can only take hard-coded values into account, and is blind to most dynamic values, launch scripts, and any other scripted content.
 
-If using Steam, in your library you can:
+## Unit mod pages
+<brewwikihome>
+<table align="center">
+<tr>
+<th align="center"><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan.png" title="BrewLAN" /></a></th>
+<th align="center"><a href="BrewLAN Penetration"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-penetration.png" title="BrewLAN Penetration" /></a></th>
+<th align="center"><a href="BrewLAN Bletchley Park"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-bletchley-park.png" title="BrewLAN Bletchley Park" /></a></th>
+<th align="center"><a href="BrewLAN Magnum Dong"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-magnum-dong.png" title="BrewLAN Magnum Dong" /></a></th></tr>
+<tr>
+<th align="center"><a href="BrewLAN">BrewLAN</a></th>
+<th align="center"><a href="BrewLAN Penetration">BrewLAN: Penetration</a></th>
+<th align="center"><a href="BrewLAN Bletchley Park">BrewLAN: Bletchley Park</a></th>
+<th align="center"><a href="BrewLAN Magnum Dong">BrewLAN: Magnum Dong</a></th></tr>
+</table>
+<table align="center">
+<tr>
+<th align="center"><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-research-&-daiquiris.png" title="BrewLAN Research & Daiquiris" /></a></th>
+<th align="center"><a href="BrewLAN Bubble Tea"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-bubble-tea.png" title="BrewLAN Bubble Tea" /></a></th>
+<th align="center"><a href="BrewLAN Tea Party"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-tea-party.png" title="BrewLAN Tea Party" /></a></th>
+<th align="center"><a href="BrewLAN Caffe Corretto"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-caffe-corretto.png" title="BrewLAN Caffe Corretto" /></a></th></tr>
+<tr>
+<th align="center"><a href="BrewLAN Research & Daiquiris">BrewLAN: Research & Daiquiris</a></th>
+<th align="center"><a href="BrewLAN Bubble Tea">BrewLAN: Bubble Tea</a></th>
+<th align="center"><a href="BrewLAN Tea Party">BrewLAN: Tea Party</a></th>
+<th align="center"><a href="BrewLAN Caffe Corretto">BrewLAN: Caffe Corretto</a></th></tr>
+</table>
+<dl>
+<dt><img align="left" height="27px" src="https://raw.githubusercontent.com/The-Balthazar/BrewWikiGen/master/BrewWikiGen.png" /></dt>
+<dd>
 
-Right-click on the game > Properties... > Local Files > Browse...
+*Powered by [BrewWikiGen](https://github.com/The-Balthazar/BrewWikiGen)*
 
-### Via zip file
-
-This is the recommended way for most players.
-
-Make sure to remove any old versions of BrewLAN files first, download the
-[latest release](https://github.com/The-Balthazar/BrewLAN/releases), then merge
-the contents of the `/maps/`, `/mods/`, and `/gamedata/` folders with that of
-the game directory's. If you have a fresh install, there may not be a `mods`
-folder.
-
-Alternatively, or if you're trying to use them with FAF, the `/mods/` and `/maps`
-folders can be installed into your documents folder. The `/gamedata/` folder can
-only be installed in the main directory. The documents folder location for the
-English language version of the game is:
-
-* `%UserProfile%\My Documents\My Games\Gas Powered Games\Supreme Commander Forged Alliance\`
-
-### Via Git Bash
-
-This is only recommended for players who wish to receive experimental updates
-regularly and "know computers" to some degree.
-
-1. Install [Git Bash](https://gitforwindows.org/) or another Git client of your
-   choice (skip if you already have).
-2. In Windows Explorer, copy the game directory's entire address.
-3. Open Git Bash (or your preferred Git client).
-4. Enter the following commands, one line at a time (in Git Bash, shift+insert
-   is the default shortcut for pasting):
-   ```
-   cd "copypasted game directory address"
-   git init
-   git remote add origin https://github.com/The-Balthazar/BrewLAN.git
-   git fetch origin
-   git branch -u origin/master
-   git pull
-   ```
-
-#### Notes
-
-* The `cd` command requires the double quotes around the game directory
-address unless there are no spaces in the address.
-* `git fetch origin` has a tendency to take a few minutes.
-* If `git pull` complains about file conflicts, you will have to either deal
-  with them in some way (perhaps rename/move them, which essentially backs them
-  up) before retrying or run `git pull -f` (if you don't care what files you
-  overwrite during the installation process).
-
-#### Setup of semi-automated updates (optional)
-
-Git Bash can be configured to automatically update BrewLAN whenever you launch
-Git Bash.
-
-1. In Git Bash, enter `touch ~/.bashrc`
-2. In Windows Explorer, navigate to Git Bash's home directory (by default, you
-   can enter `%userprofile%` in the address bar; if you customized its home
-   directory during the installation and forgot where it is, you can enter
-   `cd ~; pwd` in Git Bash to see).
-3. Open `.bashrc` with a text editor (you may have to check the "Hidden items"
-   box in the "View" menu of Windows Explorer).
-4. Add the following lines and save the file:
-   ```
-   cd "copypasted game directory address"
-   git pull
-   ```
-
-When you launch Git Bash, pay attention to the output so that you know whether
-or not it updated successfully. Upon file conflicts, you'll have to deal with
-them before retrying `git pull` just like in the installation step.
-
-(Of course, if you already know how to use a text editor in the terminal,
-something like `vim ~/.bashrc` would suffice for steps 1–3.)
+</dd>
+</dl></brewwikihome>
