@@ -31,12 +31,8 @@
             <td>4</td>
         </tr>
         <tr>
-            <td align="right"><strong>Seraphim:</strong></td>
-            <td>1</td>
-        </tr>
-        <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>11</td>
+            <td>10</td>
         </tr>
     </tbody>
 </table>
@@ -70,8 +66,3 @@ Version 0.3 contains the following units:
 
 ### Experimental
 <a title="Neolith" href="SRB2402"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2402_icon.png" /></a>
-
-## Seraphim
-
-### Tech 3
-<a title="Uttaus" href="SSB2380"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB2380_icon.png" /></a>

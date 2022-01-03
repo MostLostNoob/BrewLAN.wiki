@@ -13,12 +13,6 @@ Units with the <code>LAND</code> category.
         <td><a href="SAL0119">Vivifier: Tech 1 Defense Engineer</a></td>
     </tr>
     <tr>
-        <td><a href="SEB0105"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB0105_icon.png" width="21px" /></a></td>
-        <td><code>seb0105</code></td>
-        <td><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-research-&-daiquiris.png" width="21px" /></a></td>
-        <td><a href="SEB0105">Tech 1 Hovercraft Factory</a></td>
-    </tr>
-    <tr>
         <td><a href="SEL0119"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEL0119_icon.png" width="21px" /></a></td>
         <td><code>sel0119</code></td>
         <td><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan.png" width="21px" /></a></td>

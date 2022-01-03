@@ -49,12 +49,6 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SAB9101">Insight: Tech 1 Research Center</a></td>
     </tr>
     <tr>
-        <td><a href="SEB0105"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB0105_icon.png" width="21px" /></a></td>
-        <td><code>seb0105</code></td>
-        <td><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-research-&-daiquiris.png" width="21px" /></a></td>
-        <td><a href="SEB0105">Tech 1 Hovercraft Factory</a></td>
-    </tr>
-    <tr>
         <td><a href="SEB1101"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB1101_icon.png" width="21px" /></a></td>
         <td><code>seb1101</code></td>
         <td><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-research-&-daiquiris.png" width="21px" /></a></td>
@@ -601,12 +595,6 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SRB9301">Heisenberg Facility: Tech 3 Research Center</a></td>
     </tr>
     <tr>
-        <td><a href="SRL0000"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0000_icon.png" width="21px" /></a></td>
-        <td><code>srl0000</code></td>
-        <td><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan.png" width="21px" /></a></td>
-        <td><a href="SRL0000">Tech 3 Crab Egg</a></td>
-    </tr>
-    <tr>
         <td><a href="SSB1311"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB1311_icon.png" width="21px" /></a></td>
         <td><code>ssb1311</code></td>
         <td><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan.png" width="21px" /></a></td>
@@ -641,12 +629,6 @@ Units with the <code>STRUCTURE</code> category.
         <td><code>ssb2311</code></td>
         <td><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SSB2311">Sinn Unthe: Tech 3 Anti-Armor Point Defense</a></td>
-    </tr>
-    <tr>
-        <td><a href="SSB2380"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB2380_icon.png" width="21px" /></a></td>
-        <td><code>ssb2380</code></td>
-        <td><a href="BrewLAN Caffe Corretto"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-caffe-corretto.png" width="21px" /></a></td>
-        <td><a href="SSB2380">Uttaus: Tech 3 Prototype Disarmer Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="SSB3301"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB3301_icon.png" width="21px" /></a></td>

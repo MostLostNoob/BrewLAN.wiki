@@ -205,12 +205,6 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="SSB2311">Sinn Unthe: Tech 3 Anti-Armor Point Defense</a></td>
     </tr>
     <tr>
-        <td><a href="SSB2380"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB2380_icon.png" width="21px" /></a></td>
-        <td><code>ssb2380</code></td>
-        <td><a href="BrewLAN Caffe Corretto"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-caffe-corretto.png" width="21px" /></a></td>
-        <td><a href="SSB2380">Uttaus: Tech 3 Prototype Disarmer Point Defense</a></td>
-    </tr>
-    <tr>
         <td><a href="SSB3301"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB3301_icon.png" width="21px" /></a></td>
         <td><code>ssb3301</code></td>
         <td><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan.png" width="21px" /></a></td>

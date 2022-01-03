@@ -79,12 +79,6 @@ Units with the <code>TECH1</code> category.
         <td><a href="SEA0106">Seagull: Tech 1 Light Torpedo Bomber</a></td>
     </tr>
     <tr>
-        <td><a href="SEB0105"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB0105_icon.png" width="21px" /></a></td>
-        <td><code>seb0105</code></td>
-        <td><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-research-&-daiquiris.png" width="21px" /></a></td>
-        <td><a href="SEB0105">Tech 1 Hovercraft Factory</a></td>
-    </tr>
-    <tr>
         <td><a href="SEB1101"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB1101_icon.png" width="21px" /></a></td>
         <td><code>seb1101</code></td>
         <td><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-research-&-daiquiris.png" width="21px" /></a></td>

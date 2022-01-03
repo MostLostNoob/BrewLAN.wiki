@@ -13,12 +13,6 @@ Units with the <code>FACTORY</code> category.
         <td><a href="SAB9101">Insight: Tech 1 Research Center</a></td>
     </tr>
     <tr>
-        <td><a href="SEB0105"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB0105_icon.png" width="21px" /></a></td>
-        <td><code>seb0105</code></td>
-        <td><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-research-&-daiquiris.png" width="21px" /></a></td>
-        <td><a href="SEB0105">Tech 1 Hovercraft Factory</a></td>
-    </tr>
-    <tr>
         <td><a href="SEB9101"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB9101_icon.png" width="21px" /></a></td>
         <td><code>seb9101</code></td>
         <td><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan-research-&-daiquiris.png" width="21px" /></a></td>

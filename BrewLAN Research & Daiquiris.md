@@ -24,7 +24,7 @@
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
         <tr>
             <td align="right"><strong>UEF:</strong></td>
-            <td>7</td>
+            <td>6</td>
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
@@ -40,7 +40,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>27</td>
+            <td>26</td>
         </tr>
     </tbody>
 </table>
@@ -52,7 +52,6 @@ Version 0.7 contains the following units:
 ## UEF
 
 ### Tech 1
-<a title="SEB0105" href="SEB0105"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB0105_icon.png" /></a>
 <a title="Turbine" href="SEB1101"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB1101_icon.png" /></a>
 <a title="Tide Pod" href="SEB1102"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB1102_icon.png" /></a>
 <a title="Tyson Campus" href="SEB9101"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB9101_icon.png" /></a>

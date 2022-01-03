@@ -32,7 +32,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
-            <td>41</td>
+            <td>40</td>
         </tr>
         <tr>
             <td align="right"><strong>Seraphim:</strong></td>
@@ -40,7 +40,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>163</td>
+            <td>162</td>
         </tr>
     </tbody>
 </table>
@@ -181,7 +181,6 @@ Version 0.891 contains the following units:
 <a title="Procyon Defiance" href="SRB5310"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5310_icon.png" /></a>
 <a title="Procyon Offering" href="SRB5311"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5311_icon.png" /></a>
 <a title="Procyon Defiance" href="SRB5312"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5312_icon.png" /></a>
-<a title="SRL0000" href="SRL0000"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0000_icon.png" /></a>
 <a title="Triseptitron" href="SRL0311"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0311_icon.png" /></a>
 <a title="Toxotai" href="SRL0312"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0312_icon.png" /></a>
 <a title="Operative" href="SRL0316"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0316_icon.png" /></a>

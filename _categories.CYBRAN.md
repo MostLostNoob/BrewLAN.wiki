@@ -247,12 +247,6 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="SRB9301">Heisenberg Facility: Tech 3 Research Center</a></td>
     </tr>
     <tr>
-        <td><a href="SRL0000"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0000_icon.png" width="21px" /></a></td>
-        <td><code>srl0000</code></td>
-        <td><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan.png" width="21px" /></a></td>
-        <td><a href="SRL0000">Tech 3 Crab Egg</a></td>
-    </tr>
-    <tr>
         <td><a href="SRL0311"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0311_icon.png" width="21px" /></a></td>
         <td><code>srl0311</code></td>
         <td><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/icons/mods/brewlan.png" width="21px" /></a></td>

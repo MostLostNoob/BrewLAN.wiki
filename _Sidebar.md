@@ -115,7 +115,6 @@
 * <a title="SRB1313" href="SRB1313">Tech 3 Cloakable Mass Fabricator</a>
 * <a title="Faraday Reactor" href="SRB1311">Tech 3 Cloakable Power Generator</a>
 * <a title="Nightshade" href="SRB4313">Tech 3 Cloakable Stealth Field Generator</a>
-* <a title="SRL0000" href="SRL0000">Tech 3 Crab Egg</a>
 * <a title="Vanguard" href="SRA0310">Tech 3 Decoy Plane</a>
 * <a title="House" href="SRL0319">Tech 3 Field Engineer</a>
 * <a title="Stillson Class" href="SRS0319">Tech 3 Field Engineering Ship</a>
@@ -331,7 +330,6 @@
 * <a title="Hawking Campus" href="SEB9301">Tech 3 Research Center</a>
 * <a title="EG–100 Fusion Reactor" href="SEB1201">Tech 2 Power Generator</a>
 * <a title="Sagan Campus" href="SEB9201">Tech 2 Research Center</a>
-* <a title="SEB0105" href="SEB0105">Tech 1 Hovercraft Factory</a>
 * <a title="Tyson Campus" href="SEB9101">Tech 1 Research Center</a>
 * <a title="Tide Pod" href="SEB1102">Tech 1 Tidal Generator</a>
 * <a title="Turbine" href="SEB1101">Tech 1 Wind Generator</a>
@@ -464,13 +462,6 @@
 * <a title="Deadshot" href="SRB5380">Tech 3 Accuracy Boost Node</a>
 * <a title="The Lost" href="SRB5383">Tech 3 Factory Stealth Toggle Node</a>
 * <a title="Tesla Coil" href="SRB2391">Tech 3 Heavy Point Defense</a>
-</p>
-</details>
-<details>
-<summary>Seraphim</summary>
-<p>
-
-* <a title="Uttaus" href="SSB2380">Tech 3 Prototype Disarmer Point Defense</a>
 </p>
 </details>
 
