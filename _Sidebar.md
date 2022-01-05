@@ -7,7 +7,7 @@
 <p>
 <table>
 <tr>
-<td>
+<td width="269px">
 
 <details>
 <summary>UEF</summary>
@@ -206,7 +206,7 @@
 <p>
 <table>
 <tr>
-<td>
+<td width="269px">
 
 <details>
 <summary>UEF</summary>
@@ -259,7 +259,7 @@
 <p>
 <table>
 <tr>
-<td>
+<td width="269px">
 
 <details>
 <summary>UEF</summary>
@@ -301,7 +301,7 @@
 <p>
 <table>
 <tr>
-<td>
+<td width="269px">
 
 <details>
 <summary>Cybran</summary>
@@ -321,7 +321,7 @@
 <p>
 <table>
 <tr>
-<td>
+<td width="269px">
 
 <details>
 <summary>UEF</summary>
@@ -384,7 +384,7 @@
 <p>
 <table>
 <tr>
-<td>
+<td width="269px">
 
 <details>
 <summary>UEF</summary>
@@ -420,7 +420,7 @@
 <p>
 <table>
 <tr>
-<td>
+<td width="269px">
 
 <details>
 <summary>Aeon</summary>
@@ -440,7 +440,7 @@
 <p>
 <table>
 <tr>
-<td>
+<td width="269px">
 
 <details>
 <summary>UEF</summary>
