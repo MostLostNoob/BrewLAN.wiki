@@ -44,25 +44,25 @@ Version 0.3 contains the following units:
 ## UEF
 
 ### Tech 1
-<a title="Shorty" href="SEB2111"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2111_icon.png" /></a>
+<a href="SEB2111" title="Shorty"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2111_icon.png" /></a>
 
 ### Tech 2
-<a title="Stouty" href="SEB2211"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2211_icon.png" /></a>
+<a href="SEB2211" title="Stouty"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2211_icon.png" /></a>
 
 ### Tech 3
-<a title="Hiro" href="SEB2320"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2320_icon.png" /></a>
-<a title="Superhot" href="SEB5381"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB5381_icon.png" /></a>
-<a title="Benson" href="SEB5382"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB5382_icon.png" /></a>
+<a href="SEB2320" title="Hiro"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2320_icon.png" /></a>
+<a href="SEB5381" title="Superhot"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB5381_icon.png" /></a>
+<a href="SEB5382" title="Benson"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB5382_icon.png" /></a>
 
 ### Experimental
-<a title="Maelstrom" href="SEB2402"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2402_icon.png" /></a>
+<a href="SEB2402" title="Maelstrom"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2402_icon.png" /></a>
 
 ## Cybran
 
 ### Tech 3
-<a title="Tesla Coil" href="SRB2391"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2391_icon.png" /></a>
-<a title="Deadshot" href="SRB5380"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5380_icon.png" /></a>
-<a title="The Lost" href="SRB5383"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5383_icon.png" /></a>
+<a href="SRB2391" title="Tesla Coil"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2391_icon.png" /></a>
+<a href="SRB5380" title="Deadshot"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5380_icon.png" /></a>
+<a href="SRB5383" title="The Lost"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5383_icon.png" /></a>
 
 ### Experimental
-<a title="Neolith" href="SRB2402"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2402_icon.png" /></a>
+<a href="SRB2402" title="Neolith"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2402_icon.png" /></a>

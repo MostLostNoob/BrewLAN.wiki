@@ -103,5 +103,9 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/The-Balthazar/BrewLAN/wiki/icons/orders/stop.png" title="Stop" /></td>
 </table>
 
-<table align=center>
-<td>Categories : <a href="_categories.SERAPHIM">SERAPHIM</a> · <a href="_categories.AIR">AIR</a> · <a href="_categories.SHIELD">SHIELD</a>
+<table align="center">
+<td width="1215px">Categories : 
+<a href="_categories.SERAPHIM">SERAPHIM</a> · 
+<a href="_categories.AIR">AIR</a> · 
+<a href="_categories.SHIELD">SHIELD</a></td>
+</table>

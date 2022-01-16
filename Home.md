@@ -4,7 +4,7 @@
 
 For other topics such as **[installation](Installation)**, see their relevant pages.
 
-> Most of the content on this wiki is auto generated from data collected from the master branch of the *[BrewLAN Github repo](https://github.com/The-Balthazar/BrewLAN)* using *[BrewWikiGen](https://github.com/The-Balthazar/BrewWikiGen)*; the *Supreme Commander: Forged Alliance* unit mod wiki generation tool. This means the data is always up-to-date, however it can only take hard-coded values into account, and is blind to most dynamic values, launch scripts, and any other scripted content.
+> Most of the content on this wiki is auto generated from data collected from the master branch of the *[BrewLAN Github repo](https://github.com/The-Balthazar/BrewLAN)* using *[BrewWikiGen](https://github.com/The-Balthazar/BrewWikiGen)*; the *Supreme Commander: Forged Alliance* unit mod wiki generation tool. This means the data is always up-to-date, however while it does load blueprint-affecting launch scripts, it is blind to non-standard scripted content.
 
 ## Unit mod pages
 <brewwikihome>

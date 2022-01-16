@@ -40,4 +40,4 @@ Version 2 contains the following units:
 ## Cybran
 
 ### Experimental
-<a title="Retributor" href="SRL0403"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0403_icon.png" /></a>
+<a href="SRL0403" title="Retributor"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0403_icon.png" /></a>

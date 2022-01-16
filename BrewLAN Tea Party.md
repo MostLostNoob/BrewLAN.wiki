@@ -40,4 +40,4 @@ Version 1 contains the following units:
 ## Aeon
 
 ### Experimental
-<a title="Deluge Class" href="SAS0401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAS0401_icon.png" /></a>
+<a href="SAS0401" title="Deluge Class"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAS0401_icon.png" /></a>
