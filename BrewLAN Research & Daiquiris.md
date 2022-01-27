@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,8 +46,13 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***BrewLAN: Research & Daiquiris*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Separates the hardware and software for tech levels, and adds research for unlocking tech levels and units.</blockquote>
+</brewwikileadtext>
+<brewwikimodunits>
 Version 0.7 contains the following units:
 
 ## UEF
@@ -106,3 +112,4 @@ Version 0.7 contains the following units:
 
 ### Tech 3
 <a href="SSB9301" title="Iyathluub"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB9301_icon.png" /></a>
+</brewwikimodunits>

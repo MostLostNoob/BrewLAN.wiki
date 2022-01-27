@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -33,11 +34,17 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***BrewLAN: Magnum Dong*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds a Cybran experimental mobile artillery.</blockquote>
+</brewwikileadtext>
+<brewwikimodunits>
 Version 2 contains the following units:
 
 ## Cybran
 
 ### Experimental
 <a href="SRL0403" title="Retributor"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRL0403_icon.png" /></a>
+</brewwikimodunits>

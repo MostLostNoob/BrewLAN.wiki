@@ -28,7 +28,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
-            <td><code>Structure</code></td>
+            <td><code>Light</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Shield health:</strong></td>

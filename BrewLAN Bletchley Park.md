@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,8 +46,13 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***BrewLAN: Bletchley Park*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds additional intelligence options.</blockquote>
+</brewwikileadtext>
+<brewwikimodunits>
 Version 3 contains the following units:
 
 ## UEF
@@ -71,3 +77,4 @@ Version 3 contains the following units:
 
 ### Tech 3
 <a href="SSB3302" title="Selaez"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB3302_icon.png" /></a>
+</brewwikimodunits>

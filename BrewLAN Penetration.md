@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,8 +46,13 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***BrewLAN: Penetration*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds extended aircraft options.</blockquote>
+</brewwikileadtext>
+<brewwikimodunits>
 Version 2 contains the following units:
 
 ## UEF
@@ -88,3 +94,4 @@ Version 2 contains the following units:
 ### Tech 3
 <a href="SSA0313" title="Ialosaare"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0313_icon.png" /></a>
 <a href="SSA0314" title="Sinnaino"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0314_icon.png" /></a>
+</brewwikimodunits>

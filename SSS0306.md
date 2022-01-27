@@ -32,7 +32,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
-            <td><code>Structure</code></td>
+            <td><code>Normal</code></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>

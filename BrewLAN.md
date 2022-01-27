@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,8 +46,18 @@
     </tbody>
 </table>
 
-***BrewLAN*** is a mod by Balthazar. Its mod menu description is:
-<blockquote>Adds a large number of units and changes a number of existing units.</blockquote>
+</brewwikimodinfobox>
+<brewwikileadtext />
+
+***BrewLAN*** is a large unit mod created by Balthazar for *Supreme Commander: Forged Alliance*. It adds a wide variety of new units for all factions with the simple design goals to add new, interesting, and visually aesthetic units which complement those already in existence with maximum technical compatibility.
+
+## History
+
+Development for what would become *BrewLAN* began on the 26th of August 2009, under the short lived temporary name of *Tech 1 Balance Mod*. It had that name in private for a week before getting renamed *BrewLAN*, named in honour of a friends birthday a LAN where the mod saw its first multiplayer usage. The host was known for their love of tea, and much tea was drank at said LAN.
+
+Shortly thereafter on the 13th of October 2009 the first public download of *BrewLAN*, version 0.2b, was released with 16 new buildable units (17 if you count the modified Novax, 18 if you count the observation satellite separately); a tiny fraction of the current unit count.
+
+<brewwikimodunits>
 Version 0.891 contains the following units:
 
 ## UEF
@@ -254,3 +265,4 @@ Version 0.891 contains the following units:
 <a href="SSA0001" title="SSA0001"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0001_icon.png" /></a>
 <a href="SSA0002" title="SSA0002"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0002_icon.png" /></a>
 <a href="SSL0001" title="SSL0001"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSL0001_icon.png" /></a>
+</brewwikimodunits>

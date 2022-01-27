@@ -19,8 +19,6 @@ For other topics such as **[installation](Installation)**, see their relevant pa
 <th align="center"><a href="BrewLAN Penetration">BrewLAN: Penetration</a></th>
 <th align="center"><a href="BrewLAN Bletchley Park">BrewLAN: Bletchley Park</a></th>
 <th align="center"><a href="BrewLAN Magnum Dong">BrewLAN: Magnum Dong</a></th></tr>
-</table>
-<table align="center">
 <tr>
 <th align="center"><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-research-&-daiquiris.png" title="BrewLAN Research & Daiquiris" /></a></th>
 <th align="center"><a href="BrewLAN Bubble Tea"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-bubble-tea.png" title="BrewLAN Bubble Tea" /></a></th>
