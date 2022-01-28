@@ -82,6 +82,10 @@
             <td>5</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Wreckage:</strong></td>
+            <td><img src="/The-Balthazar/BrewLAN/wiki/icons/health.png" title="Health" /> 4275<br /><img src="/The-Balthazar/BrewLAN/wiki/icons/mass.png" title="Mass" /> 0</td>
+        </tr>
     </tbody>
 </table>
 
