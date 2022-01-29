@@ -43,8 +43,11 @@
 <brewwikimodunits>
 Version 1 contains the following units:
 
-## Aeon
-
-### Experimental
-<a href="SAS0401" title="Deluge Class"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAS0401_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="SAS0401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAS0401_icon.png" title="Experimental Battlecruiser" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

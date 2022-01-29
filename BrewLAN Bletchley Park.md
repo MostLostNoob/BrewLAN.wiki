@@ -55,26 +55,39 @@
 <brewwikimodunits>
 Version 3 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SEB3301"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="SEL3401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEL3401_icon.png" title="Experimental Mobile Sensor" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 3
-<a href="SEB3301" title="Welchman"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB3301_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SAB3301"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Experimental
-<a href="SEL3401" title="Teatut"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEL3401_icon.png" /></a>
+### Cybran
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SRB3301"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
+    </tr>
+</table>
 
-## Aeon
-
-### Tech 3
-<a href="SAB3301" title="Heimdallr"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAB3301_icon.png" /></a>
-
-## Cybran
-
-### Tech 3
-<a href="SRB3301" title="Qain"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB3301_icon.png" /></a>
-
-## Seraphim
-
-### Tech 3
-<a href="SSB3302" title="Selaez"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB3302_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SSB3302"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB3302_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

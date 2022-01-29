@@ -55,43 +55,59 @@
 <brewwikimodunits>
 Version 2 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T2.png" title="T2" /></td>
+        <td><a href="SEA0212"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0212_icon.png" title="Tech 2 Combat Fighter" width="64px" /></a></td>
+        <td><a href="SEA0211"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0211_icon.png" title="Tech 2 Tactical Bomber" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SEA0313"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0313_icon.png" title="Tech 3 Penetration Fighter" width="64px" /></a></td>
+        <td><a href="SEA0314"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0314_icon.png" title="Tech 3 Penetrator Bomber" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 2
-<a href="SEA0211" title="Tornado"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0211_icon.png" /></a>
-<a href="SEA0212" title="Raptor"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0212_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SAA0313"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAA0313_icon.png" title="Tech 3 Penetration Fighter" width="64px" /></a></td>
+        <td><a href="SAA0314"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAA0314_icon.png" title="Tech 3 Penetrator Bomber" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 3
-<a href="SEA0313" title="Tomcat"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0313_icon.png" /></a>
-<a href="SEA0314" title="Lancer"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEA0314_icon.png" /></a>
+### Cybran
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T2.png" title="T2" /></td>
+        <td><a href="SRA0212"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0212_icon.png" title="Tech 2 Combat Fighter" width="64px" /></a></td>
+        <td><a href="SRA0402"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0402_icon.png" title="Tech 2 Fighter/Bomber" width="64px" /></a></td>
+        <td><a href="SRA0211"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0211_icon.png" title="Tech 2 Tactical Bomber" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SRA0313"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0313_icon.png" title="Tech 3 Penetration Fighter" width="64px" /></a></td>
+        <td><a href="SRA0314"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0314_icon.png" title="Tech 3 Penetrator Bomber" width="64px" /></a></td>
+        <td><a href="SRA0315"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0315_icon.png" title="Tech 3 Interdiction Gunship" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="SRA0401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0401_icon.png" title="Experimental Aircraft Carrier" width="64px" /></a></td>
+    </tr>
+</table>
 
-## Aeon
-
-### Tech 3
-<a href="SAA0313" title="Helios"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAA0313_icon.png" /></a>
-<a href="SAA0314" title="Shrieker"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAA0314_icon.png" /></a>
-
-## Cybran
-
-### Tech 2
-<a href="SRA0211" title="Condor"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0211_icon.png" /></a>
-<a href="SRA0212" title="Dioscuri"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0212_icon.png" /></a>
-<a href="SRA0402" title="Talon"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0402_icon.png" /></a>
-
-### Tech 3
-<a href="SRA0313" title="Twilight Patron"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0313_icon.png" /></a>
-<a href="SRA0314" title="Sanguine Tyrant"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0314_icon.png" /></a>
-<a href="SRA0315" title="Xiphos"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0315_icon.png" /></a>
-
-### Experimental
-<a href="SRA0401" title="Simurgh"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRA0401_icon.png" /></a>
-
-## Seraphim
-
-### Tech 2
-<a href="SSA0211" title="Sinn"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0211_icon.png" /></a>
-
-### Tech 3
-<a href="SSA0313" title="Ialosaare"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0313_icon.png" /></a>
-<a href="SSA0314" title="Sinnaino"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0314_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T2.png" title="T2" /></td>
+        <td><a href="SSA0211"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0211_icon.png" title="Tech 2 Tactical Bomber" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SSA0313"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0313_icon.png" title="Tech 3 Penetration Fighter" width="64px" /></a></td>
+        <td><a href="SSA0314"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSA0314_icon.png" title="Tech 3 Penetrator Bomber" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

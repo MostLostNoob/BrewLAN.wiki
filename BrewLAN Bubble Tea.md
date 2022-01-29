@@ -51,22 +51,32 @@
 <brewwikimodunits>
 Version 0.6 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="SEB4401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Experimental
-<a href="SEB4401" title="BFS - Stalwart"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB4401_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="SAB4401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
+    </tr>
+</table>
 
-## Aeon
-
-### Experimental
-<a href="SAB4401" title="Pillar of Prominence"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAB4401_icon.png" /></a>
-
-## Seraphim
-
-### Experimental
-<a href="SSB4401" title="Iaathan"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_icon.png" /></a>
-
-### Other
-<a href="SSB4401_Large" title="Iaathanah"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Large_icon.png" /></a>
-<a href="SSB4401_Small" title="Iaathanahee"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Small_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="SSB4401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td><a href="SSB4401_Large"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Large_icon.png" title="Experimental Shield Drone" width="64px" /></a></td>
+        <td><a href="SSB4401_Small"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Small_icon.png" title="Experimental Shield Drone" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

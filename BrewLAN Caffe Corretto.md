@@ -47,29 +47,39 @@
 <brewwikimodunits>
 Version 0.3 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T1.png" title="T1" /></td>
+        <td><a href="SEB2111"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2111_icon.png" title="Tech 1 Anti-Armor Point Defense" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T2.png" title="T2" /></td>
+        <td><a href="SEB2211"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2211_icon.png" title="Tech 2 Anti-Armor Point Defense" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SEB2320"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2320_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
+        <td><a href="SEB5381"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB5381_icon.png" title="Tech 3 Damage Boost Node" width="64px" /></a></td>
+        <td><a href="SEB5382"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB5382_icon.png" title="Tech 3 Factory Health Node" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="SEB2402"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2402_icon.png" title="Experimental Anti-Air Defense" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 1
-<a href="SEB2111" title="Shorty"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2111_icon.png" /></a>
-
-### Tech 2
-<a href="SEB2211" title="Stouty"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2211_icon.png" /></a>
-
-### Tech 3
-<a href="SEB2320" title="Hiro"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2320_icon.png" /></a>
-<a href="SEB5381" title="Superhot"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB5381_icon.png" /></a>
-<a href="SEB5382" title="Benson"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB5382_icon.png" /></a>
-
-### Experimental
-<a href="SEB2402" title="Maelstrom"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB2402_icon.png" /></a>
-
-## Cybran
-
-### Tech 3
-<a href="SRB2391" title="Tesla Coil"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2391_icon.png" /></a>
-<a href="SRB5380" title="Deadshot"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5380_icon.png" /></a>
-<a href="SRB5383" title="The Lost"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5383_icon.png" /></a>
-
-### Experimental
-<a href="SRB2402" title="Neolith"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2402_icon.png" /></a>
+### Cybran
+<table>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="SRB2391"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2391_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
+        <td><a href="SRB5380"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5380_icon.png" title="Tech 3 Accuracy Boost Node" width="64px" /></a></td>
+        <td><a href="SRB5383"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB5383_icon.png" title="Tech 3 Factory Stealth Toggle Node" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="SRB2402"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB2402_icon.png" title="Experimental Point Defense" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>
