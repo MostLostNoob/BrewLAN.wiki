@@ -8,7 +8,7 @@
         </tr>
         <tr>
             <th colspan="2">
-                <img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-bubble-tea.png" width="256px" />
+                <img src="images/mods/brewlan-bubble-tea.png" width="256px" />
             </th>
         </tr>
     </thead>
@@ -54,29 +54,29 @@ Version 0.6 contains the following units:
 ### UEF
 <table>
     <tr>
-        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
-        <td><a href="SEB4401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="SEB4401"><img src="icons/units/SEB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
     </tr>
 </table>
 
 ### Aeon
 <table>
     <tr>
-        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
-        <td><a href="SAB4401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
     </tr>
 </table>
 
 ### Seraphim
 <table>
     <tr>
-        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
-        <td><a href="SSB4401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="SSB4401"><img src="icons/units/SSB4401_icon.png" title="Experimental Shield Generator" width="64px" /></a></td>
     </tr>
     <tr>
         <td></td>
-        <td><a href="SSB4401_Large"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Large_icon.png" title="Experimental Shield Drone" width="64px" /></a></td>
-        <td><a href="SSB4401_Small"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Small_icon.png" title="Experimental Shield Drone" width="64px" /></a></td>
+        <td><a href="SSB4401_Large"><img src="icons/units/SSB4401_Large_icon.png" title="Experimental Shield Drone" width="64px" /></a></td>
+        <td><a href="SSB4401_Small"><img src="icons/units/SSB4401_Small_icon.png" title="Experimental Shield Drone" width="64px" /></a></td>
     </tr>
 </table>
 </brewwikimodunits>

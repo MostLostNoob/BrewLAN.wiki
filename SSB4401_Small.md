@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Iaathanahee unit icon" src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB4401_Small_icon.png" />Iaathanahee<br />Experimental Shield Drone
+                <img align="left" title="Iaathanahee unit icon" src="icons/units/SSB4401_Small_icon.png" />Iaathanahee<br />Experimental Shield Drone
             </th>
         </tr>
     </thead>
@@ -24,7 +24,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="/The-Balthazar/BrewLAN/wiki/icons/health.png" title="Health" /> 4750</td>
+            <td><img src="icons/health.png" title="Health" /> 4750</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -32,7 +32,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield health:</strong></td>
-            <td><img src="/The-Balthazar/BrewLAN/wiki/icons/shield.png" title="Shield" /> 17500 (+336/s)</td>
+            <td><img src="icons/shield.png" title="Shield" /> 17500 (+336/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
@@ -45,11 +45,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="/The-Balthazar/BrewLAN/wiki/icons/energy.png" title="Energy" /> 0</td>
+            <td><img src="icons/energy.png" title="Energy" /> 0</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="/The-Balthazar/BrewLAN/wiki/icons/mass.png" title="Mass" /> 0</td>
+            <td><img src="icons/mass.png" title="Mass" /> 0</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
@@ -57,7 +57,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Maintenance cost:</strong></td>
-            <td><img src="/The-Balthazar/BrewLAN/wiki/icons/energy.png" title="Energy" /> 15/s</td>
+            <td><img src="icons/energy.png" title="Energy" /> 15/s</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -84,7 +84,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/The-Balthazar/BrewLAN/wiki/icons/health.png" title="Health" /> 4275</td>
+            <td><img src="icons/health.png" title="Health" /> 4275</td>
         </tr>
     </tbody>
 </table>
@@ -102,9 +102,9 @@ Hover over abilities to see effect descriptions.
 ### Order capabilities
 The following orders can be issued to the unit:
 <table>
-<td><img float="left" src="/The-Balthazar/BrewLAN/wiki/icons/orders/move.png" title="Move" /></td>
-<td><img float="left" src="/The-Balthazar/BrewLAN/wiki/icons/orders/patrol.png" title="Patrol" /></td>
-<td><img float="left" src="/The-Balthazar/BrewLAN/wiki/icons/orders/stop.png" title="Stop" /></td>
+<td><img float="left" src="icons/orders/move.png" title="Move" /></td>
+<td><img float="left" src="icons/orders/patrol.png" title="Patrol" /></td>
+<td><img float="left" src="icons/orders/stop.png" title="Stop" /></td>
 </table>
 
 <table align="center">

@@ -8,7 +8,7 @@
         </tr>
         <tr>
             <th colspan="2">
-                <img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-bletchley-park.png" width="256px" />
+                <img src="images/mods/brewlan-bletchley-park.png" width="256px" />
             </th>
         </tr>
     </thead>
@@ -58,36 +58,36 @@ Version 3 contains the following units:
 ### UEF
 <table>
     <tr>
-        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
-        <td><a href="SEB3301"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SEB3301"><img src="icons/units/SEB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T4.png" title="T4" /></td>
-        <td><a href="SEL3401"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SEL3401_icon.png" title="Experimental Mobile Sensor" width="64px" /></a></td>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="SEL3401"><img src="icons/units/SEL3401_icon.png" title="Experimental Mobile Sensor" width="64px" /></a></td>
     </tr>
 </table>
 
 ### Aeon
 <table>
     <tr>
-        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
-        <td><a href="SAB3301"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SAB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SAB3301"><img src="icons/units/SAB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
     </tr>
 </table>
 
 ### Cybran
 <table>
     <tr>
-        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
-        <td><a href="SRB3301"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SRB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SRB3301"><img src="icons/units/SRB3301_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
     </tr>
 </table>
 
 ### Seraphim
 <table>
     <tr>
-        <td><img src="/The-Balthazar/BrewLAN/wiki/icons/T3.png" title="T3" /></td>
-        <td><a href="SSB3302"><img src="/The-Balthazar/BrewLAN/wiki/icons/units/SSB3302_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SSB3302"><img src="icons/units/SSB3302_icon.png" title="Tech 3 Omni Sensor Array" width="64px" /></a></td>
     </tr>
 </table>
 </brewwikimodunits>

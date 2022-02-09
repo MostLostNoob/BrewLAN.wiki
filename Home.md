@@ -10,20 +10,20 @@ For other topics such as **[installation](Installation)**, see their relevant pa
 <brewwikihome>
 <table align="center">
 <tr>
-<th align="center"><a href="BrewLAN"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan.png" title="BrewLAN" /></a></th>
-<th align="center"><a href="BrewLAN Penetration"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-penetration.png" title="BrewLAN Penetration" /></a></th>
-<th align="center"><a href="BrewLAN Bletchley Park"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-bletchley-park.png" title="BrewLAN Bletchley Park" /></a></th>
-<th align="center"><a href="BrewLAN Magnum Dong"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-magnum-dong.png" title="BrewLAN Magnum Dong" /></a></th></tr>
+<th align="center"><a href="BrewLAN"><img src="images/mods/brewlan.png" title="BrewLAN" /></a></th>
+<th align="center"><a href="BrewLAN Penetration"><img src="images/mods/brewlan-penetration.png" title="BrewLAN Penetration" /></a></th>
+<th align="center"><a href="BrewLAN Bletchley Park"><img src="images/mods/brewlan-bletchley-park.png" title="BrewLAN Bletchley Park" /></a></th>
+<th align="center"><a href="BrewLAN Magnum Dong"><img src="images/mods/brewlan-magnum-dong.png" title="BrewLAN Magnum Dong" /></a></th></tr>
 <tr>
 <th align="center"><a href="BrewLAN">BrewLAN</a></th>
 <th align="center"><a href="BrewLAN Penetration">BrewLAN: Penetration</a></th>
 <th align="center"><a href="BrewLAN Bletchley Park">BrewLAN: Bletchley Park</a></th>
 <th align="center"><a href="BrewLAN Magnum Dong">BrewLAN: Magnum Dong</a></th></tr>
 <tr>
-<th align="center"><a href="BrewLAN Research & Daiquiris"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-research-&-daiquiris.png" title="BrewLAN Research & Daiquiris" /></a></th>
-<th align="center"><a href="BrewLAN Bubble Tea"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-bubble-tea.png" title="BrewLAN Bubble Tea" /></a></th>
-<th align="center"><a href="BrewLAN Tea Party"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-tea-party.png" title="BrewLAN Tea Party" /></a></th>
-<th align="center"><a href="BrewLAN Caffe Corretto"><img src="/The-Balthazar/BrewLAN/wiki/images/mods/brewlan-caffe-corretto.png" title="BrewLAN Caffe Corretto" /></a></th></tr>
+<th align="center"><a href="BrewLAN Research & Daiquiris"><img src="images/mods/brewlan-research-&-daiquiris.png" title="BrewLAN Research & Daiquiris" /></a></th>
+<th align="center"><a href="BrewLAN Bubble Tea"><img src="images/mods/brewlan-bubble-tea.png" title="BrewLAN Bubble Tea" /></a></th>
+<th align="center"><a href="BrewLAN Tea Party"><img src="images/mods/brewlan-tea-party.png" title="BrewLAN Tea Party" /></a></th>
+<th align="center"><a href="BrewLAN Caffe Corretto"><img src="images/mods/brewlan-caffe-corretto.png" title="BrewLAN Caffe Corretto" /></a></th></tr>
 <tr>
 <th align="center"><a href="BrewLAN Research & Daiquiris">BrewLAN: Research & Daiquiris</a></th>
 <th align="center"><a href="BrewLAN Bubble Tea">BrewLAN: Bubble Tea</a></th>
