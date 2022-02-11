@@ -41,7 +41,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
-            <td>13</td>
+            <td> <span title="0.26 km, 0.16 mi">13 (260 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Flags:</strong></td>
@@ -67,11 +67,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>13</td>
+            <td> <span title="0.26 km, 0.16 mi">13 (260 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -80,7 +80,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>4</td>
+            <td> <span title="288 km/h, 179 mph">4 (80 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Elevation:</strong></td>
