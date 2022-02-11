@@ -7,6 +7,11 @@
                 <img align="left" title="Iaathanah unit icon" src="icons/units/SSB4401_Large_icon.png" />Iaathanah<br />Experimental Shield Drone
             </th>
         </tr>
+        <tr>
+            <th colspan="2">
+                <a href="images/units/SSB4401_Large.jpg"><img src="images/units/SSB4401_Large.jpg" width="256px" /></a>
+            </th>
+        </tr>
     </thead>
     <tbody>
         <tr>
