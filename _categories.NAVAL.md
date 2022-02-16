@@ -1,4 +1,4 @@
-Units with the <code>NAVAL</code> category.
+14 units have the <code>NAVAL</code> category.
 <table>
     <tr>
         <td><a href="SAB1102"><img src="icons/units/SAB1102_icon.png" width="21px" /></a></td>

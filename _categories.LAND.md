@@ -1,4 +1,4 @@
-Units with the <code>LAND</code> category.
+50 units have the <code>LAND</code> category.
 <table>
     <tr>
         <td><a href="SAB0105"><img src="icons/units/SAB0105_icon.png" width="21px" /></a></td>

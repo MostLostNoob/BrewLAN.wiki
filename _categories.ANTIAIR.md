@@ -1,4 +1,4 @@
-Units with the <code>ANTIAIR</code> category.
+14 units have the <code>ANTIAIR</code> category.
 <table>
     <tr>
         <td><a href="SEA0212"><img src="icons/units/SEA0212_icon.png" width="21px" /></a></td>

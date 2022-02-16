@@ -1,4 +1,4 @@
-Units with the <code>AEON</code> category.
+48 units have the <code>AEON</code> category.
 <table>
     <tr>
         <td><a href="SAA0105"><img src="icons/units/SAA0105_icon.png" width="21px" /></a></td>

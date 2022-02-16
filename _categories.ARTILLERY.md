@@ -1,4 +1,4 @@
-Units with the <code>ARTILLERY</code> category.
+9 units have the <code>ARTILLERY</code> category.
 <table>
     <tr>
         <td><a href="SAB2103"><img src="icons/units/SAB2103_icon.png" width="21px" /></a></td>

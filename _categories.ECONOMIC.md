@@ -1,4 +1,4 @@
-Units with the <code>ECONOMIC</code> category.
+31 units have the <code>ECONOMIC</code> category.
 <table>
     <tr>
         <td><a href="SAB1101"><img src="icons/units/SAB1101_icon.png" width="21px" /></a></td>

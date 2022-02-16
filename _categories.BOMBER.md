@@ -1,4 +1,4 @@
-Units with the <code>BOMBER</code> category.
+9 units have the <code>BOMBER</code> category.
 <table>
     <tr>
         <td><a href="SAA0211"><img src="icons/units/SAA0211_icon.png" width="21px" /></a></td>

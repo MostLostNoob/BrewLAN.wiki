@@ -1,4 +1,4 @@
-Units with the <code>DIRECTFIRE</code> category.
+22 units have the <code>DIRECTFIRE</code> category.
 <table>
     <tr>
         <td><a href="SEB2111"><img src="icons/units/SEB2111_icon.png" width="21px" /></a></td>

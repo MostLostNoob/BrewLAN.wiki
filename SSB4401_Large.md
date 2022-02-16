@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Iaathanah unit icon" src="icons/units/SSB4401_Large_icon.png" />Iaathanah<br />Experimental Shield Drone
+                <img align="left" src="icons/units/SSB4401_Large_icon.png" title="Iaathanah unit icon" /><img align="right" src="icons/strategicicons/icon_gunship_shield_rest.png" table="Strategic icon" />Iaathanah<br />Experimental Shield Drone
             </th>
         </tr>
         <tr>
@@ -24,7 +24,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Seraphim</td>
+            <td><a href="_categories.SERAPHIM">Seraphim</a></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -97,7 +97,7 @@
 "Iaathanah" is a Seraphim aircraft unit included in *BrewLAN: Bubble Tea*.
 It is classified as a experimental shield drone unit with no defined tech level. It has no defined build description, and no categories to define common builders.
 
-It is created as part of the shield activation of "<a href="SSB4401">Iaathan</a>" alongside "<a href="SSB4401_Small">Iaathanahee</a>".
+It is created as part of the shield activation of "[Iaathan](SSB4401)" alongside "[Iaathanahee](SSB4401_Small)".
 
 ### Abilities
 Hover over abilities to see effect descriptions.

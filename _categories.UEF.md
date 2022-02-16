@@ -1,4 +1,4 @@
-Units with the <code>UEF</code> category.
+62 units have the <code>UEF</code> category.
 <table>
     <tr>
         <td><a href="SEA0105"><img src="icons/units/SEA0105_icon.png" width="21px" /></a></td>

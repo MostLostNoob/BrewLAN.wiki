@@ -1,4 +1,4 @@
-Units with the <code>TECH2</code> category.
+48 units have the <code>TECH2</code> category.
 <table>
     <tr>
         <td><a href="SAA0201"><img src="icons/units/SAA0201_icon.png" width="21px" /></a></td>

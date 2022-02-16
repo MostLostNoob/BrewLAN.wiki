@@ -1,4 +1,4 @@
-Units with the <code>EXPERIMENTAL</code> category.
+28 units have the <code>EXPERIMENTAL</code> category.
 <table>
     <tr>
         <td><a href="SAB0401"><img src="icons/units/SAB0401_icon.png" width="21px" /></a></td>

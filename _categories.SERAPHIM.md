@@ -1,4 +1,4 @@
-Units with the <code>SERAPHIM</code> category.
+58 units have the <code>SERAPHIM</code> category.
 <table>
     <tr>
         <td><a href="SSA0105"><img src="icons/units/SSA0105_icon.png" width="21px" /></a></td>

@@ -1,4 +1,4 @@
-Units with the <code>TRANSPORTATION</code> category.
+5 units have the <code>TRANSPORTATION</code> category.
 <table>
     <tr>
         <td><a href="SEA0105"><img src="icons/units/SEA0105_icon.png" width="21px" /></a></td>

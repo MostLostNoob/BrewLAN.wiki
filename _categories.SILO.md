@@ -1,4 +1,4 @@
-Units with the <code>SILO</code> category.
+6 units have the <code>SILO</code> category.
 <table>
     <tr>
         <td><a href="SAL0321"><img src="icons/units/SAL0321_icon.png" width="21px" /></a></td>

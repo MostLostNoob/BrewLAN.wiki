@@ -1,4 +1,4 @@
-Units with the <code>MOBILE</code> category.
+96 units have the <code>MOBILE</code> category.
 <table>
     <tr>
         <td><a href="SAA0105"><img src="icons/units/SAA0105_icon.png" width="21px" /></a></td>

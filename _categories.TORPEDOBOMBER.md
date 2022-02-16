@@ -1,4 +1,4 @@
-Units with the <code>TORPEDOBOMBER</code> category.
+7 units have the <code>TORPEDOBOMBER</code> category.
 <table>
     <tr>
         <td><a href="SAA0106"><img src="icons/units/SAA0106_icon.png" width="21px" /></a></td>

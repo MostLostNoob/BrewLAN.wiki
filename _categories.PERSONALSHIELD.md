@@ -1,4 +1,4 @@
-Units with the <code>PERSONALSHIELD</code> category.
+13 units have the <code>PERSONALSHIELD</code> category.
 <table>
     <tr>
         <td><a href="SAL0119"><img src="icons/units/SAL0119_icon.png" width="21px" /></a></td>

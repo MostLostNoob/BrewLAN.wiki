@@ -1,4 +1,4 @@
-Units with the <code>TECH3</code> category.
+103 units have the <code>TECH3</code> category.
 <table>
     <tr>
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>

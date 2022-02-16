@@ -1,4 +1,4 @@
-Units with the <code>MINE</code> category.
+12 units have the <code>MINE</code> category.
 <table>
     <tr>
         <td><a href="SAB2220"><img src="icons/units/SAB2220_icon.png" width="21px" /></a></td>

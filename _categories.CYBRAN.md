@@ -1,4 +1,4 @@
-Units with the <code>CYBRAN</code> category.
+58 units have the <code>CYBRAN</code> category.
 <table>
     <tr>
         <td><a href="SRA0106"><img src="icons/units/SRA0106_icon.png" width="21px" /></a></td>

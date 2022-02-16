@@ -1,4 +1,4 @@
-Units with the <code>STRUCTURE</code> category.
+128 units have the <code>STRUCTURE</code> category.
 <table>
     <tr>
         <td><a href="SAB0105"><img src="icons/units/SAB0105_icon.png" width="21px" /></a></td>

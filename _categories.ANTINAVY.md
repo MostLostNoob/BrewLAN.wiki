@@ -1,4 +1,4 @@
-Units with the <code>ANTINAVY</code> category.
+10 units have the <code>ANTINAVY</code> category.
 <table>
     <tr>
         <td><a href="SAA0106"><img src="icons/units/SAA0106_icon.png" width="21px" /></a></td>

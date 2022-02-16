@@ -1,4 +1,4 @@
-Units with the <code>AIRSTAGINGPLATFORM</code> category.
+5 units have the <code>AIRSTAGINGPLATFORM</code> category.
 <table>
     <tr>
         <td><a href="SAB5104"><img src="icons/units/SAB5104_icon.png" width="21px" /></a></td>

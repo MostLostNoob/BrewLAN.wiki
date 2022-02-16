@@ -1,4 +1,4 @@
-Units with the <code>SHIELD</code> category.
+13 units have the <code>SHIELD</code> category.
 <table>
     <tr>
         <td><a href="SAB4102"><img src="icons/units/SAB4102_icon.png" width="21px" /></a></td>
