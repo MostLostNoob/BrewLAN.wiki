@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/SSB4401_Large_icon.png" title="Iaathanah unit icon" /><img align="right" src="icons/strategicicons/icon_gunship_shield_rest.png" table="Strategic icon" />Iaathanah<br />Experimental Shield Drone
+                <img align="left" src="icons/units/SSB4401_Large_icon.png" title="Iaathanah unit icon" /><img align="right" src="icons/strategicicons/icon_gunship_shield_rest.png" title="icon_gunship_shield" />Iaathanah<br />Experimental Shield Drone
             </th>
         </tr>
         <tr>
