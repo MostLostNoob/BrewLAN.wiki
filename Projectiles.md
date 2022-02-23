@@ -11,6 +11,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/effects/entities/scudeath01/scudeath01_proj.bp">/effects/entities/sc...</code> <span title="/effects/entities/scudeath01/scudeath01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -33,6 +37,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] </summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/effects/entities/uefnukeeffectcontroller01/uefnukeeffectcontroller01_proj.bp">/effects/entities/ue...</code> <span title="/effects/entities/uefnukeeffectcontroller01/uefnukeeffectcontroller01_proj.bp">(<u>?</u>)</span></td>
@@ -93,6 +101,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 </td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -126,6 +138,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/icon_strategic_antinuke.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan/projectiles/aimmobilesaintantinuke01/aimmobilesaintantinuke01_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/aimmobilesaintantinuke01/aimmobilesaintantinuke01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -149,6 +165,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td><img src="icons/energy.png" title="Energy" /> 360000<br /><img src="icons/mass.png" title="Mass" /> 3600<br /><img src="icons/time.png" title="Time" /> 16200</td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>180</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Lead target<br />Track target</td>
         </tr>
@@ -161,6 +189,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] CYBRAN Anti Nuclear Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/icon_strategic_antinuke.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan/projectiles/caamobiledissidentantinuke01/caamobiledissidentantinuke01_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/caamobiledissidentantinuke01/caamobiledissidentantinuke01_proj.bp">(<u>?</u>)</span></td>
@@ -185,6 +217,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td><img src="icons/energy.png" title="Energy" /> 360000<br /><img src="icons/mass.png" title="Mass" /> 3600<br /><img src="icons/time.png" title="Time" /> 16200</td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>180</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Lead target<br />Track target</td>
         </tr>
@@ -197,6 +241,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Iridium Rocket Barrage</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan/projectiles/cdfrocketiridium03/cdfrocketiridium03_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/cdfrocketiridium03/cdfrocketiridium03_proj.bp">(<u>?</u>)</span></td>
@@ -221,6 +269,14 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>PROJECTILE</code><br /><code>INDIRECTFIRE</code><br /><code>TACTICAL</code><br /><code>MISSILE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>40</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -233,6 +289,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan/projectiles/ciftoxmissiletactical01/ciftoxmissiletactical01_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/ciftoxmissiletactical01/ciftoxmissiletactical01_proj.bp">(<u>?</u>)</span></td>
@@ -257,6 +317,14 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code><br /><code>TACTICAL</code><br /><code>MISSILE</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>12</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water<br />Lead target<br />Track target</td>
         </tr>
@@ -269,6 +337,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Seraphim Anti Nuclear Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/icon_strategic_antinuke.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan/projectiles/sifmobilehuantinuke01/sifmobilehuantinuke01_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/sifmobilehuantinuke01/sifmobilehuantinuke01_proj.bp">(<u>?</u>)</span></td>
@@ -293,6 +365,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td><img src="icons/energy.png" title="Energy" /> 360000<br /><img src="icons/mass.png" title="Mass" /> 3600<br /><img src="icons/time.png" title="Time" /> 16200</td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>180</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Lead target<br />Track target</td>
         </tr>
@@ -305,6 +389,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Gauss Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/6.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan/projectiles/tdfrailgun/tdfrailgun_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/tdfrailgun/tdfrailgun_proj.bp">(<u>?</u>)</span></td>
@@ -324,6 +412,10 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -333,6 +425,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Anti Matter Artillery</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan/projectiles/tifdroppodartillery/tifdroppodartillery_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/tifdroppodartillery/tifdroppodartillery_proj.bp">(<u>?</u>)</span></td>
@@ -360,6 +456,10 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td align="right"><strong>Cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 140<br /><img src="icons/mass.png" title="Mass" /> 35</td>
         </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -369,6 +469,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] UEF Anti Nuclear Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/icon_strategic_antinuke.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan/projectiles/timmobilemissileintercerptor01/timmobilemissileintercerptor01_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/timmobilemissileintercerptor01/timmobilemissileintercerptor01_proj.bp">(<u>?</u>)</span></td>
@@ -393,6 +497,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td><img src="icons/energy.png" title="Energy" /> 180000<br /><img src="icons/mass.png" title="Mass" /> 1800<br /><img src="icons/time.png" title="Time" /> 8100</td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>180</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Lead target<br />Track target</td>
         </tr>
@@ -405,6 +521,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan_units/brewair/projectiles/apm_helix_agm/apm_helix_agm_proj.bp">/mods/brewlan_units/...</code> <span title="/mods/brewlan_units/brewair/projectiles/apm_helix_agm/apm_helix_agm_proj.bp">(<u>?</u>)</span></td>
@@ -429,6 +549,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>PROJECTILE</code><br /><code>INDIRECTFIRE</code><br /><code>TACTICAL</code><br /><code>MISSILE</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>100</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -441,6 +573,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Iridium Tyrant Air-Surface-Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan_units/brewair/projectiles/cpm_tyrant_agm/cpm_tyrant_agm_proj.bp">/mods/brewlan_units/...</code> <span title="/mods/brewlan_units/brewair/projectiles/cpm_tyrant_agm/cpm_tyrant_agm_proj.bp">(<u>?</u>)</span></td>
@@ -465,6 +601,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>PROJECTILE</code><br /><code>DIRECTFIRE</code><br /><code>TACTICAL</code><br /><code>MISSILE</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>25</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -477,6 +625,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan_units/brewair/projectiles/spm_sinnaino_agm/spm_sinnaino_agm_proj.bp">/mods/brewlan_units/...</code> <span title="/mods/brewlan_units/brewair/projectiles/spm_sinnaino_agm/spm_sinnaino_agm_proj.bp">(<u>?</u>)</span></td>
@@ -501,6 +653,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>PROJECTILE</code><br /><code>INDIRECTFIRE</code><br /><code>TACTICAL</code><br /><code>MISSILE</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>25</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -513,6 +677,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Tactical Bomb</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan_units/brewair/projectiles/tiftacticalbomb01/tiftacticalbomb01_proj.bp">/mods/brewlan_units/...</code> <span title="/mods/brewlan_units/brewair/projectiles/tiftacticalbomb01/tiftacticalbomb01_proj.bp">(<u>?</u>)</span></td>
@@ -533,6 +701,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -545,6 +717,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Lancer Air-Surface-Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/mods/brewlan_units/brewair/projectiles/tpm_lancer_agm/tpm_lancer_agm_proj.bp">/mods/brewlan_units/...</code> <span title="/mods/brewlan_units/brewair/projectiles/tpm_lancer_agm/tpm_lancer_agm_proj.bp">(<u>?</u>)</span></td>
@@ -569,6 +745,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>PROJECTILE</code><br /><code>INDIRECTFIRE</code><br /><code>TACTICAL</code><br /><code>MISSILE</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>25</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -581,6 +769,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Fizz Launcher</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aaafizz01/aaafizz01_proj.bp">/projectiles/aaafizz...</code> <span title="/projectiles/aaafizz01/aaafizz01_proj.bp">(<u>?</u>)</span></td>
@@ -614,6 +806,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aaazealotmissile01/aaazealotmissile01_proj.bp">/projectiles/aaazeal...</code> <span title="/projectiles/aaazealotmissile01/aaazealotmissile01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -633,6 +829,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>ANTIAIR</code><br /><code>MISSILE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>180</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water<br />Track target</td>
         </tr>
@@ -645,6 +853,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Harmonic Depth Charge</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aandepthcharge03/aandepthcharge03_proj.bp">/projectiles/aandept...</code> <span title="/projectiles/aandepthcharge03/aandepthcharge03_proj.bp">(<u>?</u>)</span></td>
@@ -668,6 +880,14 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>14</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -677,6 +897,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Chrono Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aantorpedochronopack01/aantorpedochronopack01_proj.bp">/projectiles/aantorp...</code> <span title="/projectiles/aantorpedochronopack01/aantorpedochronopack01_proj.bp">(<u>?</u>)</span></td>
@@ -700,6 +924,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -709,6 +945,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Direct Fire</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/adflaserlight01/adflaserlight01_proj.bp">/projectiles/adflase...</code> <span title="/projectiles/adflaserlight01/adflaserlight01_proj.bp">(<u>?</u>)</span></td>
@@ -742,6 +982,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/adfoblivioncannon02/adfoblivioncannon02_proj.bp">/projectiles/adfobli...</code> <span title="/projectiles/adfoblivioncannon02/adfoblivioncannon02_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -761,6 +1005,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -773,6 +1021,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Oblivion Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/adfoblivioncannon03/adfoblivioncannon03_proj.bp">/projectiles/adfobli...</code> <span title="/projectiles/adfoblivioncannon03/adfoblivioncannon03_proj.bp">(<u>?</u>)</span></td>
@@ -793,6 +1045,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -805,6 +1061,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Oblivion Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/adfoblivioncannon04/adfoblivioncannon04_proj.bp">/projectiles/adfobli...</code> <span title="/projectiles/adfoblivioncannon04/adfoblivioncannon04_proj.bp">(<u>?</u>)</span></td>
@@ -825,6 +1085,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -837,6 +1101,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Disruptor Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/adfshielddisruptor01/adfshielddisruptor01_proj.bp">/projectiles/adfshie...</code> <span title="/projectiles/adfshielddisruptor01/adfshielddisruptor01_proj.bp">(<u>?</u>)</span></td>
@@ -870,6 +1138,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aifbombquark01/aifbombquark01_proj.bp">/projectiles/aifbomb...</code> <span title="/projectiles/aifbombquark01/aifbombquark01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -902,6 +1174,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aiffragmentationsensorshell01/aiffragmentationsensorshell01_proj.bp">/projectiles/aiffrag...</code> <span title="/projectiles/aiffragmentationsensorshell01/aiffragmentationsensorshell01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -921,6 +1197,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -933,6 +1213,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Miasma Artillery</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aifmiasmashell01/aifmiasmashell01_proj.bp">/projectiles/aifmias...</code> <span title="/projectiles/aifmiasmashell01/aifmiasmashell01_proj.bp">(<u>?</u>)</span></td>
@@ -966,6 +1250,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aimantimissile01/aimantimissile01_proj.bp">/projectiles/aimanti...</code> <span title="/projectiles/aimantimissile01/aimantimissile01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -989,6 +1277,14 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>ANTIMISSILE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1001,6 +1297,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Defense</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/aimantitorpedo02/aimantitorpedo02_proj.bp">/projectiles/aimanti...</code> <span title="/projectiles/aimantitorpedo02/aimantitorpedo02_proj.bp">(<u>?</u>)</span></td>
@@ -1020,6 +1320,14 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>ANTITORPEDO</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1029,6 +1337,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Electron Autocannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/caaautocannon01/caaautocannon01_proj.bp">/projectiles/caaauto...</code> <span title="/projectiles/caaautocannon01/caaautocannon01_proj.bp">(<u>?</u>)</span></td>
@@ -1062,6 +1374,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/caaautocannon02/caaautocannon02_proj.bp">/projectiles/caaauto...</code> <span title="/projectiles/caaautocannon02/caaautocannon02_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1094,6 +1410,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/caamissilenanite02/caamissilenanite02_proj.bp">/projectiles/caamiss...</code> <span title="/projectiles/caamissilenanite02/caamissilenanite02_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1113,6 +1433,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>ANTIAIR</code><br /><code>MISSILE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>180</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water<br />Track target</td>
         </tr>
@@ -1125,6 +1457,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Nanodart Launcher</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/caananodart04/caananodart04_proj.bp">/projectiles/caanano...</code> <span title="/projectiles/caananodart04/caananodart04_proj.bp">(<u>?</u>)</span></td>
@@ -1145,6 +1481,14 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>ANTIAIR</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>50</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water<br />Track target</td>
         </tr>
@@ -1157,6 +1501,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Meson Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cantorpedomeson02/cantorpedomeson02_proj.bp">/projectiles/cantorp...</code> <span title="/projectiles/cantorpedomeson02/cantorpedomeson02_proj.bp">(<u>?</u>)</span></td>
@@ -1180,6 +1528,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1189,6 +1549,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Nanite Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cantorpedonanite02/cantorpedonanite02_proj.bp">/projectiles/cantorp...</code> <span title="/projectiles/cantorpedonanite02/cantorpedonanite02_proj.bp">(<u>?</u>)</span></td>
@@ -1212,6 +1576,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1221,6 +1597,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Nanite Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cantorpedonanite03/cantorpedonanite03_proj.bp">/projectiles/cantorp...</code> <span title="/projectiles/cantorpedonanite03/cantorpedonanite03_proj.bp">(<u>?</u>)</span></td>
@@ -1244,6 +1624,14 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>14</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1253,6 +1641,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Heavy Electron Bolter</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cdfbolter02/cdfbolter02_proj.bp">/projectiles/cdfbolt...</code> <span title="/projectiles/cdfbolter02/cdfbolter02_proj.bp">(<u>?</u>)</span></td>
@@ -1286,6 +1678,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cdflaserdisintegrator01/cdflaserdisintegrator01_proj.bp">/projectiles/cdflase...</code> <span title="/projectiles/cdflaserdisintegrator01/cdflaserdisintegrator01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1317,6 +1713,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Proton Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cdfprotoncannon02/cdfprotoncannon02_proj.bp">/projectiles/cdfprot...</code> <span title="/projectiles/cdfprotoncannon02/cdfprotoncannon02_proj.bp">(<u>?</u>)</span></td>
@@ -1350,6 +1750,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cdfprotoncannon03/cdfprotoncannon03_proj.bp">/projectiles/cdfprot...</code> <span title="/projectiles/cdfprotoncannon03/cdfprotoncannon03_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1369,6 +1773,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1381,6 +1789,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Proton Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cdfprotoncannon05/cdfprotoncannon05_proj.bp">/projectiles/cdfprot...</code> <span title="/projectiles/cdfprotoncannon05/cdfprotoncannon05_proj.bp">(<u>?</u>)</span></td>
@@ -1414,6 +1826,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cifartilleryproton01/cifartilleryproton01_proj.bp">/projectiles/cifarti...</code> <span title="/projectiles/cifartilleryproton01/cifartilleryproton01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1433,6 +1849,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1445,6 +1865,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Corsair Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cifcorsairmissile01/cifcorsairmissile01_proj.bp">/projectiles/cifcors...</code> <span title="/projectiles/cifcorsairmissile01/cifcorsairmissile01_proj.bp">(<u>?</u>)</span></td>
@@ -1465,6 +1889,14 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>35</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>45</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1477,6 +1909,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] ?</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cifemp01/cifemp01_proj.bp">/projectiles/cifemp0...</code> <span title="/projectiles/cifemp01/cifemp01_proj.bp">(<u>?</u>)</span></td>
@@ -1497,6 +1933,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>500</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>500</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>720</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1509,6 +1957,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Artillery</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cifmolecularresonanceshell01/cifmolecularresonanceshell01_proj.bp">/projectiles/cifmole...</code> <span title="/projectiles/cifmolecularresonanceshell01/cifmolecularresonanceshell01_proj.bp">(<u>?</u>)</span></td>
@@ -1529,6 +1981,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1541,6 +1997,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Proton Bomb</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cifprotonbomb01/cifprotonbomb01_proj.bp">/projectiles/cifprot...</code> <span title="/projectiles/cifprotonbomb01/cifprotonbomb01_proj.bp">(<u>?</u>)</span></td>
@@ -1574,6 +2034,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/cimantitorpedo01/cimantitorpedo01_proj.bp">/projectiles/cimanti...</code> <span title="/projectiles/cimantitorpedo01/cimantitorpedo01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1592,6 +2056,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>ANTITORPEDO</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>270</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1601,6 +2077,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Losaare AA Autocannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/saalosaareautocannon01/saalosaareautocannon01_proj.bp">/projectiles/saalosa...</code> <span title="/projectiles/saalosaareautocannon01/saalosaareautocannon01_proj.bp">(<u>?</u>)</span></td>
@@ -1634,6 +2114,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/saalosaareautocannon04/saalosaareautocannon04_proj.bp">/projectiles/saalosa...</code> <span title="/projectiles/saalosaareautocannon04/saalosaareautocannon04_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1665,6 +2149,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Olaris AA Artilery</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/saaolarisaaartillery03/saaolarisaaartillery03_proj.bp">/projectiles/saaolar...</code> <span title="/projectiles/saaolarisaaartillery03/saaolarisaaartillery03_proj.bp">(<u>?</u>)</span></td>
@@ -1698,6 +2186,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sanajelluantitorpedo01/sanajelluantitorpedo01_proj.bp">/projectiles/sanajel...</code> <span title="/projectiles/sanajelluantitorpedo01/sanajelluantitorpedo01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1716,6 +2208,14 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>ANTITORPEDO</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1725,6 +2225,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Heavy Cavitation Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sanheavycavitationtorpedo01/sanheavycavitationtorpedo01_proj.bp">/projectiles/sanheav...</code> <span title="/projectiles/sanheavycavitationtorpedo01/sanheavycavitationtorpedo01_proj.bp">(<u>?</u>)</span></td>
@@ -1744,6 +2248,14 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>14</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1753,6 +2265,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Heavy Cavitation Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sanheavycavitationtorpedo02/sanheavycavitationtorpedo02_proj.bp">/projectiles/sanheav...</code> <span title="/projectiles/sanheavycavitationtorpedo02/sanheavycavitationtorpedo02_proj.bp">(<u>?</u>)</span></td>
@@ -1772,6 +2288,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1781,6 +2309,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Uall Cavitation Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sanuallcavitationtorpedo04/sanuallcavitationtorpedo04_proj.bp">/projectiles/sanuall...</code> <span title="/projectiles/sanuallcavitationtorpedo04/sanuallcavitationtorpedo04_proj.bp">(<u>?</u>)</span></td>
@@ -1800,6 +2332,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -1809,6 +2353,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Zhanasee Strategic Bomb</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sbozhanaseebomb01/sbozhanaseebomb01_proj.bp">/projectiles/sbozhan...</code> <span title="/projectiles/sbozhanaseebomb01/sbozhanaseebomb01_proj.bp">(<u>?</u>)</span></td>
@@ -1842,6 +2390,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sdfaireaubolter01/sdfaireaubolter01_proj.bp">/projectiles/sdfaire...</code> <span title="/projectiles/sdfaireaubolter01/sdfaireaubolter01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1861,6 +2413,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1873,6 +2429,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Aire-Au Autocannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sdfaireauweapon01/sdfaireauweapon01_proj.bp">/projectiles/sdfaire...</code> <span title="/projectiles/sdfaireauweapon01/sdfaireauweapon01_proj.bp">(<u>?</u>)</span></td>
@@ -1906,6 +2466,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sdfheavyphasicautogun01/sdfheavyphasicautogun01_proj.bp">/projectiles/sdfheav...</code> <span title="/projectiles/sdfheavyphasicautogun01/sdfheavyphasicautogun01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -1925,6 +2489,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1937,6 +2505,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Heavy Phasic Autogun</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sdfheavyphasicautogun02/sdfheavyphasicautogun02_proj.bp">/projectiles/sdfheav...</code> <span title="/projectiles/sdfheavyphasicautogun02/sdfheavyphasicautogun02_proj.bp">(<u>?</u>)</span></td>
@@ -1957,6 +2529,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -1969,6 +2545,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Oh Spectra Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sdfohcannon01/sdfohcannon01_proj.bp">/projectiles/sdfohca...</code> <span title="/projectiles/sdfohcannon01/sdfohcannon01_proj.bp">(<u>?</u>)</span></td>
@@ -1989,6 +2569,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -2001,6 +2585,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Experimental Phason Beam</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sdfsinnuntheweapon01/sdfsinnuntheweapon01_proj.bp">/projectiles/sdfsinn...</code> <span title="/projectiles/sdfsinnuntheweapon01/sdfsinnuntheweapon01_proj.bp">(<u>?</u>)</span></td>
@@ -2021,6 +2609,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -2033,6 +2625,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Tau Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sdftaucannon01/sdftaucannon01_proj.bp">/projectiles/sdftauc...</code> <span title="/projectiles/sdftaucannon01/sdftaucannon01_proj.bp">(<u>?</u>)</span></td>
@@ -2053,6 +2649,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -2065,6 +2665,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Suthanus Artillery Shell</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sifsuthanusartilleryshell02/sifsuthanusartilleryshell02_proj.bp">/projectiles/sifsuth...</code> <span title="/projectiles/sifsuthanusartilleryshell02/sifsuthanusartilleryshell02_proj.bp">(<u>?</u>)</span></td>
@@ -2085,6 +2689,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -2097,6 +2705,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Zthuthaam Artillery Shell</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/sifzthuthaamartilleryshell02/sifzthuthaamartilleryshell02_proj.bp">/projectiles/sifzthu...</code> <span title="/projectiles/sifzthuthaamartilleryshell02/sifzthuthaamartilleryshell02_proj.bp">(<u>?</u>)</span></td>
@@ -2117,6 +2729,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -2129,6 +2745,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Defense</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/simantimissile01/simantimissile01_proj.bp">/projectiles/simanti...</code> <span title="/projectiles/simantimissile01/simantimissile01_proj.bp">(<u>?</u>)</span></td>
@@ -2153,6 +2773,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>SERAPHIM</code><br /><code>PROJECTILE</code><br /><code>ANTIMISSILE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>720</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Track target</td>
         </tr>
@@ -2165,6 +2797,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Fragmentation Artillery</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/taalightfragmentationshell01/taalightfragmentationshell01_proj.bp">/projectiles/taaligh...</code> <span title="/projectiles/taalightfragmentationshell01/taalightfragmentationshell01_proj.bp">(<u>?</u>)</span></td>
@@ -2198,6 +2834,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/taamissileflayer01/taamissileflayer01_proj.bp">/projectiles/taamiss...</code> <span title="/projectiles/taamissileflayer01/taamissileflayer01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -2217,6 +2857,18 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>ANTIAIR</code><br /><code>MISSILE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>180</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water<br />Track target</td>
         </tr>
@@ -2229,6 +2881,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Linked Railgun</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/taarailgun01/taarailgun01_proj.bp">/projectiles/taarail...</code> <span title="/projectiles/taarailgun01/taarailgun01_proj.bp">(<u>?</u>)</span></td>
@@ -2262,6 +2918,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tananglertorpedo01/tananglertorpedo01_proj.bp">/projectiles/tanangl...</code> <span title="/projectiles/tananglertorpedo01/tananglertorpedo01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -2280,6 +2940,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -2289,6 +2961,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Angler Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tananglertorpedo02/tananglertorpedo02_proj.bp">/projectiles/tanangl...</code> <span title="/projectiles/tananglertorpedo02/tananglertorpedo02_proj.bp">(<u>?</u>)</span></td>
@@ -2308,6 +2984,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -2317,6 +3005,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Angler Torpedo</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tananglertorpedo06/tananglertorpedo06_proj.bp">/projectiles/tanangl...</code> <span title="/projectiles/tananglertorpedo06/tananglertorpedo06_proj.bp">(<u>?</u>)</span></td>
@@ -2336,6 +3028,14 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>ANTINAVY</code><br /><code>TORPEDO</code><br /><code>NOSPLASHDAMAGE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>14</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>230</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -2345,6 +3045,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Gauss Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tdfgauss01/tdfgauss01_proj.bp">/projectiles/tdfgaus...</code> <span title="/projectiles/tdfgauss01/tdfgauss01_proj.bp">(<u>?</u>)</span></td>
@@ -2364,6 +3068,10 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td>
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
     </table>
 </p>
 </details>
@@ -2373,6 +3081,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Gauss Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tdfgauss03/tdfgauss03_proj.bp">/projectiles/tdfgaus...</code> <span title="/projectiles/tdfgauss03/tdfgauss03_proj.bp">(<u>?</u>)</span></td>
@@ -2393,6 +3105,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>DIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -2405,6 +3121,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Hells Mean Ginsu Gun</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tdfginsu01/tdfginsu01_proj.bp">/projectiles/tdfgins...</code> <span title="/projectiles/tdfginsu01/tdfginsu01_proj.bp">(<u>?</u>)</span></td>
@@ -2438,6 +3158,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tdfmachinegun01/tdfmachinegun01_proj.bp">/projectiles/tdfmach...</code> <span title="/projectiles/tdfmachinegun01/tdfmachinegun01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -2469,6 +3193,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Light Plasma Cannon</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tdfplasma02/tdfplasma02_proj.bp">/projectiles/tdfplas...</code> <span title="/projectiles/tdfplasma02/tdfplasma02_proj.bp">(<u>?</u>)</span></td>
@@ -2502,6 +3230,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tdfriot03/tdfriot03_proj.bp">/projectiles/tdfriot...</code> <span title="/projectiles/tdfriot03/tdfriot03_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -2533,6 +3265,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] </summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tdphalanx01/tdphalanx01_proj.bp">/projectiles/tdphala...</code> <span title="/projectiles/tdphalanx01/tdphalanx01_proj.bp">(<u>?</u>)</span></td>
@@ -2566,6 +3302,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
+        <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tifartillery01/tifartillery01_proj.bp">/projectiles/tifarti...</code> <span title="/projectiles/tifartillery01/tifartillery01_proj.bp">(<u>?</u>)</span></td>
         </tr>
@@ -2585,6 +3325,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -2597,6 +3341,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Small Yield Nuclear Bomb</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/2.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/tifsmallyieldnuclearbomb01/tifsmallyieldnuclearbomb01_proj.bp">/projectiles/tifsmal...</code> <span title="/projectiles/tifsmallyieldnuclearbomb01/tifsmallyieldnuclearbomb01_proj.bp">(<u>?</u>)</span></td>
@@ -2617,6 +3365,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code><br /><code>STRATEGIC</code></td>
         </tr>
         <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>360</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Destroy on water</td>
         </tr>
@@ -2629,6 +3381,10 @@ A list of all projectiles used by the weapons of units in this wiki.
 <summary>[Show] Defense</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
         <tr>
             <td align="right"><strong>ID:</strong></td>
             <td><code title="/projectiles/timantitorpedo01/timantitorpedo01_proj.bp">/projectiles/timanti...</code> <span title="/projectiles/timantitorpedo01/timantitorpedo01_proj.bp">(<u>?</u>)</span></td>
@@ -2647,6 +3403,18 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td align="right"><strong>Categories:</strong></td>
             <td>
 <code>UEF</code><br /><code>PROJECTILE</code><br /><code>ANTITORPEDO</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>270</td>
         </tr>
     </table>
 </p>
