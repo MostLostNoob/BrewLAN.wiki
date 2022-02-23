@@ -120,6 +120,42 @@ A list of all projectiles used by the weapons of units in this wiki.
 </p>
 </details>
 
+### AIM Mobile Saint Anti Nuke 01
+<details>
+<summary>[Show] AEON Anti Nuclear Missile</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>ID:</strong></td>
+            <td><code title="/mods/brewlan/projectiles/aimmobilesaintantinuke01/aimmobilesaintantinuke01_proj.bp">/mods/brewlan/projec...</code> <span title="/mods/brewlan/projectiles/aimmobilesaintantinuke01/aimmobilesaintantinuke01_proj.bp">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Source:</strong></td>
+            <td>BrewLAN</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Users:</strong></td>
+            <td><a href="SAL0321"><code>sal0321</code></a><br />
+</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Categories:</strong></td>
+            <td>
+<code>PROJECTILE</code><br /><code>ANTIMISSILE</code><br /><code>NOSPLASHDAMAGE</code><br /><code>AEON</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Cost:</strong></td>
+            <td><img src="icons/energy.png" title="Energy" /> 360000<br /><img src="icons/mass.png" title="Mass" /> 3600<br /><img src="icons/time.png" title="Time" /> 16200</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Flags:</strong></td>
+            <td>Lead target<br />Track target</td>
+        </tr>
+    </table>
+</p>
+</details>
+
 ### CAA Mobile Dissident Anti Nuke 01
 <details>
 <summary>[Show] CYBRAN Anti Nuclear Missile</summary>
@@ -135,7 +171,7 @@ A list of all projectiles used by the weapons of units in this wiki.
         </tr>
         <tr>
             <td align="right"><strong>Users:</strong></td>
-            <td><a href="SAL0321"><code>sal0321</code></a><br /><a href="SRL0321"><code>srl0321</code></a><br />
+            <td><a href="SRL0321"><code>srl0321</code></a><br />
 </td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>

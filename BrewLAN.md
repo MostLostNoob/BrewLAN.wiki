@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>0.891</td>
+            <td>0.899</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -59,7 +59,7 @@ Shortly thereafter on the 13th of October 2009 the first public download of *Bre
 
 ## Units
 <brewwikimodunits>
-Version 0.891 contains the following units:
+Version 0.899 contains the following units:
 
 ### UEF
 <table>
