@@ -58,15 +58,15 @@
 
 1. – <a href="#history">History</a>
 2. – <a href="#units">Units</a>
-  * – <a href="#uef">UEF</a>
-  * – <a href="#aeon">Aeon</a>
-  * – <a href="#cybran">Cybran</a>
-  * – <a href="#seraphim">Seraphim</a>
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+    * – <a href="#seraphim">Seraphim</a>
 3. – <a href="#blueprint-merges">Blueprint merges</a>
-  * – <a href="#uef-1">UEF</a>
-  * – <a href="#aeon-1">Aeon</a>
-  * – <a href="#cybran-1">Cybran</a>
-  * – <a href="#seraphim-1">Seraphim</a>
+    * – <a href="#uef-1">UEF</a>
+    * – <a href="#aeon-1">Aeon</a>
+    * – <a href="#cybran-1">Cybran</a>
+    * – <a href="#seraphim-1">Seraphim</a>
 </details>
 </brewwikitoc>
 
