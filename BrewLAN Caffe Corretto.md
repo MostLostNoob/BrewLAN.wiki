@@ -43,6 +43,9 @@
 
 ***BrewLAN: Caffe Corretto*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Coffee with a shot; adds turrets and buff nodes. All units built by BrewLAN field engineers.</blockquote>
+
+<brewwikitoc>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
 Version 0.3 contains the following units:
@@ -83,3 +86,6 @@ Version 0.3 contains the following units:
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

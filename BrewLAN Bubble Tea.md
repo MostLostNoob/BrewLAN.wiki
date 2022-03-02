@@ -47,8 +47,22 @@
 
 ***BrewLAN: Bubble Tea*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds UEF, Aeon, and Seraphim experimental shields.</blockquote>
+
+<brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#units">Units</a>
+  * – <a href="#uef">UEF</a>
+  * – <a href="#aeon">Aeon</a>
+  * – <a href="#seraphim">Seraphim</a>
+</details>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
+
+## Units
 Version 0.6 contains the following units:
 
 ### UEF
@@ -80,3 +94,6 @@ Version 0.6 contains the following units:
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

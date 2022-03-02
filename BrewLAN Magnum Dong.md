@@ -39,6 +39,9 @@
 
 ***BrewLAN: Magnum Dong*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds a Cybran experimental mobile artillery.</blockquote>
+
+<brewwikitoc>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
 Version 2 contains the following units:
@@ -51,3 +54,6 @@ Version 2 contains the following units:
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

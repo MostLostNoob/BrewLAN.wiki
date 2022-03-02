@@ -39,6 +39,9 @@
 
 ***BrewLAN: Tea Party*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Adds an Aeon Experimental Battlecruiser.</blockquote>
+
+<brewwikitoc>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
 Version 1 contains the following units:
@@ -51,3 +54,6 @@ Version 1 contains the following units:
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

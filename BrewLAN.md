@@ -51,14 +51,34 @@
 
 ***BrewLAN*** is a large unit mod created by Balthazar for *Supreme Commander: Forged Alliance*. It adds a wide variety of new units for all factions with the simple design goals to add new, interesting, and visually aesthetic units which complement those already in existence with maximum technical compatibility.
 
+<brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#history">History</a>
+2. – <a href="#units">Units</a>
+  * – <a href="#uef">UEF</a>
+  * – <a href="#aeon">Aeon</a>
+  * – <a href="#cybran">Cybran</a>
+  * – <a href="#seraphim">Seraphim</a>
+3. – <a href="#blueprint-merges">Blueprint merges</a>
+  * – <a href="#uef-1">UEF</a>
+  * – <a href="#aeon-1">Aeon</a>
+  * – <a href="#cybran-1">Cybran</a>
+  * – <a href="#seraphim-1">Seraphim</a>
+</details>
+</brewwikitoc>
+
 ## History
 
 Development for what would become *BrewLAN* began on the 26th of August 2009, under the short lived temporary name of *Tech 1 Balance Mod*. It had that name in private for a week before getting renamed *BrewLAN*, named in honour of a friends birthday a LAN where the mod saw its first multiplayer usage. The host was known for their love of tea, and much tea was drank at said LAN.
 
 Shortly thereafter on the 13th of October 2009 the first public download of *BrewLAN*, version 0.2b, was released with 16 new buildable units (17 if you count the modified Novax, 18 if you count the observation satellite separately); a tiny fraction of the current unit count.
 
-## Units
 <brewwikimodunits>
+
+## Units
 Version 0.899 contains the following units:
 
 ### UEF
@@ -309,3 +329,1339 @@ Version 0.899 contains the following units:
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+
+## Blueprint merges
+
+### UEF
+<details>
+<summary>[Show] Tech 3 Armored Assault Bot</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xel0305</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>20</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Engineering Station</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xeb0204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>1000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Half Price<br />Upgrade FromID</strong></td>
+            <td>xeb0104</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Rebuild Bonus<br />Ids</strong></td>
+            <td><code>xeb0204</code></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Heavy Assault Bot</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>uel0303</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>15</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Heavy Shield Generator</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ueb4301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Display</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Tarmacs 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Albedo</strong></td>
+            <td>/env/Common/decals/Tarmacs/Tar8x_01_albedo.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Length</strong></td>
+            <td>12.8</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Normal</strong></td>
+            <td>/env/Common/decals/Tarmacs/Tar8x_01_normals.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Width</strong></td>
+            <td>12.8</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Mobile Heavy Artillery</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>uel0304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>25</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Strategic Missile Defense</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ueb4302</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Display</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Tarmacs 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Albedo</strong></td>
+            <td>/mods/BrewLAN/env/Common/decals/Tarmacs/Tar7x_01_albedo.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Normal</strong></td>
+            <td>/mods/BrewLAN/env/Common/decals/Tarmacs/Tar7x_01_normals.dds</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Support Armored Command Unit</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>uel0301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Field</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>3950</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>625</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>2400</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>eesup</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td><LOC brewlan_enhancements_1>Field Engineering Suite</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Show Bones</strong></td>
+            <td>Jetpack</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>Back</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td>Jetpack</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UEL0301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Field Remove</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>0.1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Hide Bones</strong></td>
+            <td>Jetpack</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>eesup</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td><LOC brewlan_enhancements_2>Remove Field Engineering Suite</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Prerequisite</strong></td>
+            <td>Field</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Remove<br />Enhancements</strong></td>
+            <td>
+Field<br />FieldRemove</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>Back</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 2 Shield Generator</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ueb4202</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Display</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Tarmacs 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Albedo</strong></td>
+            <td>/env/Common/decals/Tarmacs/Tar8x_01_albedo.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Length</strong></td>
+            <td>12.8</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Normal</strong></td>
+            <td>/env/Common/decals/Tarmacs/Tar8x_01_normals.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Width</strong></td>
+            <td>12.8</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Land Scout</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>uel0101</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
+        <tr>
+            <td align="right"><strong>Omni Radius</strong></td>
+            <td>2</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Wall Section</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ueb5101</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
+        <tr>
+            <td align="right"><strong>Slope To<br />Terrain</strong></td>
+            <td>true</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Wall Section</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ueb5101</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>150</td>
+        </tr>
+    </table>
+</p>
+</details>
+
+### Aeon
+<details>
+<summary>[Show] Experimental Resource Generator</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xab1401</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Adjacency</strong></td>
+            <td>ParagonAdjacencyBuffs</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Heavy Assault Bot</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ual0303</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Defense</b></td></tr>
+        <tr>
+            <td align="right"><strong>Health</strong></td>
+            <td>2125</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Health</strong></td>
+            <td>2125</td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Shield</b></td></tr>
+        <tr>
+            <td align="right"><strong>Shield Max<br />Health</strong></td>
+            <td>1200</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Surface Threat<br />Level</strong></td>
+            <td>9</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5400</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>480</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>2400</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
+        <tr>
+            <td align="right"><strong>Max<br />Acceleration</strong></td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Brake</strong></td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Speed</strong></td>
+            <td>4</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Weapon 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Damage</strong></td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Radius</strong></td>
+            <td>20</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Heavy Assault Bot</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ual0303</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>15</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Mobile Heavy Artillery</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ual0304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>25</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Quantum Optics Facility</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xab3301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Footprint</b></td></tr>
+        <tr>
+            <td align="right"><strong>SizeX</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>SizeZ</strong></td>
+            <td>3</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
+        <tr>
+            <td align="right"><strong>Skirt OffsetX</strong></td>
+            <td>-2.5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Skirt OffsetZ</strong></td>
+            <td>-2.5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Skirt SizeX</strong></td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Skirt SizeZ</strong></td>
+            <td>8</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Rapid-Fire Artillery Installation</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xab2307</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Buffs</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Regen</b></td></tr>
+        <tr>
+            <td align="right"><strong>Level1</strong></td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Level2</strong></td>
+            <td>20</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Level3</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Level4</strong></td>
+            <td>40</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Level5</strong></td>
+            <td>50</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Description</strong></td>
+            <td><LOC srb2401_desc>Experimental Rapid-Fire Artillery</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Strategic Icon<br />Name</strong></td>
+            <td>icon_experimental_generic</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Sniper Bot</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xal0305</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>30</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Strategic Missile Defense</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>uab4302</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Display</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Tarmacs 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Albedo</strong></td>
+            <td>/mods/BrewLAN/env/Common/decals/Tarmacs/Tar7x_aeon_01_albedo.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Normal</strong></td>
+            <td>/mods/BrewLAN/env/Common/decals/Tarmacs/Tar7x_aeon_01_normals.dds</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Support Armored Command Unit</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ual0301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Field</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>3950</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>625</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>2400</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>eesup</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td><LOC brewlan_enhancements_1>Field Engineering Suite</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UAL0301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Field Remove</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>0.1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>eesup</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td><LOC brewlan_enhancements_2>Remove Field Engineering Suite</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Prerequisite</strong></td>
+            <td>Field</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Remove<br />Enhancements</strong></td>
+            <td>
+Field<br />FieldRemove</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Torpedo Bomber</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xaa0306</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>45</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Land Scout</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ual0101</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
+        <tr>
+            <td align="right"><strong>Omni Radius</strong></td>
+            <td>2</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Wall Section</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>uab5101</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>150</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Wall Section</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>uab5101</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
+        <tr>
+            <td align="right"><strong>Slope To<br />Terrain</strong></td>
+            <td>true</td>
+        </tr>
+    </table>
+</p>
+</details>
+
+### Cybran
+<details>
+<summary>[Show] Tech 3 Armored Assault Bot</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xrl0305</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>20</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Mobile Heavy Artillery</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>url0304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>25</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Siege Assault Bot</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>url0303</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>15</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Strategic Missile Defense</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb4302</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Display</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Tarmacs 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Albedo</strong></td>
+            <td>/mods/BrewLAN/env/Common/decals/Tarmacs/Tar7x_cybran_01_albedo.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Length</strong></td>
+            <td>12.8</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Normal</strong></td>
+            <td>/mods/BrewLAN/env/Common/decals/Tarmacs/Tar7x_cybran_01_normals.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Width</strong></td>
+            <td>12.8</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Support Armored Command Unit</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>url0301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Field</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>3950</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>625</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>2400</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>eesup</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td><LOC brewlan_enhancements_1>Field Engineering Suite</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>URL0301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Field Remove</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>0.1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>eesup</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td><LOC brewlan_enhancements_2>Remove Field Engineering Suite</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Prerequisite</strong></td>
+            <td>Field</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Remove<br />Enhancements</strong></td>
+            <td>
+Field<br />FieldRemove</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 2 Engineering Station</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xrb0304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>6400</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>960</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Half Price<br />Upgrade FromID</strong></td>
+            <td>xrb0204</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Rebuild Bonus<br />Ids</strong></td>
+            <td><code>xrb0304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade From<br />Cost Discount</strong></td>
+            <td>0.25</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 2 Shield Generator</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb4202</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Defense</b></td></tr>
+        <tr>
+            <td align="right"><strong>Health</strong></td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Health</strong></td>
+            <td>100</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Strategic Icon<br />Name</strong></td>
+            <td>icon_structure1_shield</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 2 Shield Generator</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb4204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Defense</b></td></tr>
+        <tr>
+            <td align="right"><strong>Health</strong></td>
+            <td>200</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Health</strong></td>
+            <td>200</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Strategic Icon<br />Name</strong></td>
+            <td>icon_structure1_shield</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 2 Shield Generator</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb4205</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Defense</b></td></tr>
+        <tr>
+            <td align="right"><strong>Health</strong></td>
+            <td>300</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Health</strong></td>
+            <td>300</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 2 Shield Generator</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb4206</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Defense</b></td></tr>
+        <tr>
+            <td align="right"><strong>Health</strong></td>
+            <td>400</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Health</strong></td>
+            <td>400</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Strategic Icon<br />Name</strong></td>
+            <td>icon_structure3_shield</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 2 Shield Generator</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb4207</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Half Price<br />Upgrade FromID</strong></td>
+            <td>urb4206</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade From<br />Cost Discount</strong></td>
+            <td>0.66666666666667</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Strategic Icon<br />Name</strong></td>
+            <td>icon_structure3_shield</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Land Scout</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>url0101</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
+        <tr>
+            <td align="right"><strong>Omni Radius</strong></td>
+            <td>2</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Light Gunship</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xra0105</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>45</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Wall Section</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb5101</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>150</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Wall Section</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb5101</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
+        <tr>
+            <td align="right"><strong>Slope To<br />Terrain</strong></td>
+            <td>true</td>
+        </tr>
+    </table>
+</p>
+</details>
+
+### Seraphim
+<details>
+<summary>[Show] Tech 3 Mobile Heavy Artillery</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsl0304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>25</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Siege Tank</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsl0303</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>20</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Siege Tank</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsl0303</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Defense</b></td></tr>
+        <tr>
+            <td align="right"><strong>Health</strong></td>
+            <td>9000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Health</strong></td>
+            <td>9000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Sub Threat<br />Level</strong></td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Surface Threat<br />Level</strong></td>
+            <td>27</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>14000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>1280</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>4800</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
+        <tr>
+            <td align="right"><strong>Vision Radius</strong></td>
+            <td>26</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Water Vision<br />Radius</strong></td>
+            <td>26</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
+        <tr>
+            <td align="right"><strong>Max<br />Acceleration</strong></td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Brake</strong></td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Speed</strong></td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Speed<br />Reverse</strong></td>
+            <td>2.5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn Rate</strong></td>
+            <td>60</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Weapon 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Max Radius</strong></td>
+            <td>30</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Weapon 2</b></td></tr>
+        <tr>
+            <td align="right"><strong>Damage</strong></td>
+            <td>12</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Weapon 3</b></td></tr>
+        <tr>
+            <td align="right"><strong>Max Radius</strong></td>
+            <td>30</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Weapon 4</b></td></tr>
+        <tr>
+            <td align="right"><strong>Max Radius</strong></td>
+            <td>30</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Sniper Bot</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsl0305</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>30</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Strategic Missile Defense</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsb4302</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Display</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Tarmacs 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Albedo</strong></td>
+            <td>/mods/BrewLAN/env/Common/decals/Tarmacs/Tar7x_seraphim_01_albedo.dds</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Normal</strong></td>
+            <td>/mods/BrewLAN/env/Common/decals/Tarmacs/Tar7x_seraphim_01_normals.dds</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 3 Support Armored Command Unit</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsl0301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Field</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>3950</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>625</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>2400</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>eesup</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td><LOC brewlan_enhancements_1>Field Engineering Suite</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>XSL0301</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Field Remove</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>0.1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>eesup</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td><LOC brewlan_enhancements_2>Remove Field Engineering Suite</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Prerequisite</strong></td>
+            <td>Field</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Remove<br />Enhancements</strong></td>
+            <td>
+Field<br />FieldRemove</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Combat Scout</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsl0101</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
+        <tr>
+            <td align="right"><strong>Omni Radius</strong></td>
+            <td>2</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Wall Section</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsb5101</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Icon Sort<br />Priority</strong></td>
+            <td>150</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] Tech 1 Wall Section</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsb5101</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
+        <tr>
+            <td align="right"><strong>Slope To<br />Terrain</strong></td>
+            <td>true</td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Slope To<br />Terrain Axis</b></td></tr>
+        <tr>
+            <td align="right"><strong>Axis1</strong></td>
+            <td>y</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Axis2</strong></td>
+            <td>x</td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Invert Axis</b></td></tr>
+        <tr>
+            <td align="right"><strong>1</strong></td>
+            <td>true</td>
+        </tr>
+    </table>
+</p>
+</details>
+</brewwikimergeunits>
