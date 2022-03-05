@@ -1,4 +1,4 @@
-47 units have the <code>AIR</code> category.
+48 units have the <code>AIR</code> category.
 <table>
     <tr>
         <td><a href="SAA0105"><img src="icons/units/SAA0105_icon.png" width="21px" /></a></td>
@@ -137,6 +137,12 @@
         <td><code>sea0310</code></td>
         <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SEA0310">Nark: Tech 3 Decoy Plane</a></td>
+    </tr>
+    <tr>
+        <td><a href="SEA0312"><img src="icons/units/SEA0312_icon.png" width="21px" /></a></td>
+        <td><code>sea0312</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SEA0312">Fulcrum: Tech 3 Strike Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SEA0313"><img src="icons/units/SEA0313_icon.png" width="21px" /></a></td>

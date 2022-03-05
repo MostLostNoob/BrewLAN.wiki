@@ -1,4 +1,4 @@
-14 units have the <code>ANTIAIR</code> category.
+15 units have the <code>ANTIAIR</code> category.
 <table>
     <tr>
         <td><a href="SEA0212"><img src="icons/units/SEA0212_icon.png" width="21px" /></a></td>
@@ -35,6 +35,12 @@
         <td><code>sal0320</code></td>
         <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SAL0320">Armillary: Tech 3 Mobile Anti-Air Defense</a></td>
+    </tr>
+    <tr>
+        <td><a href="SEA0312"><img src="icons/units/SEA0312_icon.png" width="21px" /></a></td>
+        <td><code>sea0312</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SEA0312">Fulcrum: Tech 3 Strike Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SEA0313"><img src="icons/units/SEA0313_icon.png" width="21px" /></a></td>

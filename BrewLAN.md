@@ -602,7 +602,7 @@ Field<br />FieldRemove</td>
         <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
         <tr>
             <td align="right"><strong>Slope To<br />Terrain</strong></td>
-            <td>true</td>
+            <td><code>true</code></td>
         </tr>
     </table>
 </p>
@@ -990,7 +990,7 @@ Field<br />FieldRemove</td>
         <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
         <tr>
             <td align="right"><strong>Slope To<br />Terrain</strong></td>
-            <td>true</td>
+            <td><code>true</code></td>
         </tr>
     </table>
 </p>
@@ -1356,7 +1356,7 @@ Field<br />FieldRemove</td>
         <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
         <tr>
             <td align="right"><strong>Slope To<br />Terrain</strong></td>
-            <td>true</td>
+            <td><code>true</code></td>
         </tr>
     </table>
 </p>
@@ -1459,6 +1459,10 @@ Field<br />FieldRemove</td>
         <tr>
             <td align="right"><strong>Max Speed<br />Reverse</strong></td>
             <td>2.5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Stand Upright</strong></td>
+            <td><code>false</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Turn Rate</strong></td>
@@ -1645,7 +1649,7 @@ Field<br />FieldRemove</td>
         <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
         <tr>
             <td align="right"><strong>Slope To<br />Terrain</strong></td>
-            <td>true</td>
+            <td><code>true</code></td>
         </tr>
         <tr><td align="center" colspan="2"><b>Slope To<br />Terrain Axis</b></td></tr>
         <tr>
@@ -1659,7 +1663,11 @@ Field<br />FieldRemove</td>
         <tr><td align="center" colspan="2"><b>Invert Axis</b></td></tr>
         <tr>
             <td align="right"><strong>1</strong></td>
-            <td>true</td>
+            <td><code>true</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>2</strong></td>
+            <td><code>false</code></td>
         </tr>
     </table>
 </p>

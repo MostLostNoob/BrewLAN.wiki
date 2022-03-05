@@ -2847,7 +2847,7 @@ A list of all projectiles used by the weapons of units in this wiki.
         </tr>
         <tr>
             <td align="right"><strong>Users:</strong></td>
-            <td><a href="SEA0212"><code>sea0212</code></a><br /><a href="SEA0313"><code>sea0313</code></a><br /><a href="SEA0401"><code>sea0401</code></a><br /><a href="SEL0324"><code>sel0324</code></a><br />
+            <td><a href="SEA0212"><code>sea0212</code></a><br /><a href="SEA0312"><code>sea0312</code></a><br /><a href="SEA0313"><code>sea0313</code></a><br /><a href="SEA0401"><code>sea0401</code></a><br /><a href="SEL0324"><code>sel0324</code></a><br />
 </td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
