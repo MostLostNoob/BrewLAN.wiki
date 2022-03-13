@@ -27,7 +27,6 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td><a href="SAB2222"><code>sab2222</code></a><br /><a href="SEB2222"><code>seb2222</code></a><br /><a href="SRB2222"><code>srb2222</code></a><br /><a href="SSB2222"><code>ssb2222</code></a><br />
 </td>
         </tr>
-        <tr><td align="center" colspan="2"></td></tr>
     </table>
 </p>
 </details>
@@ -54,7 +53,6 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td><a href="SEB2222"><code>seb2222</code></a><br />
 </td>
         </tr>
-        <tr><td align="center" colspan="2"></td></tr>
     </table>
 </p>
 </details>
@@ -77,7 +75,6 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td><a href="SRB2222"><code>srb2222</code></a><br />
 </td>
         </tr>
-        <tr><td align="center" colspan="2"></td></tr>
     </table>
 </p>
 </details>
@@ -127,7 +124,6 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td><a href="SAB2222"><code>sab2222</code></a><br />
 </td>
         </tr>
-        <tr><td align="center" colspan="2"></td></tr>
     </table>
 </p>
 </details>
