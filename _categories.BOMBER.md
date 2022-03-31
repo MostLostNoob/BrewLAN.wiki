@@ -1,4 +1,4 @@
-9 units have the <code>BOMBER</code> category.
+10 units have the <code>BOMBER</code> category.
 <table>
     <tr>
         <td><a href="SAA0211"><img src="icons/units/SAA0211_icon.png" width="21px" /></a></td>
@@ -41,6 +41,12 @@
         <td><code>sea0314</code></td>
         <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
         <td><a href="SEA0314">Lancer: Tech 3 Penetrator Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRA0308"><img src="icons/units/SRA0308_icon.png" width="21px" /></a></td>
+        <td><code>sra0308</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SRA0308">Diespiter: Tech 3 Heavy Saturation Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SRA0314"><img src="icons/units/SRA0314_icon.png" width="21px" /></a></td>

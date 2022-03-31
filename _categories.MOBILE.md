@@ -1,4 +1,4 @@
-97 units have the <code>MOBILE</code> category.
+98 units have the <code>MOBILE</code> category.
 <table>
     <tr>
         <td><a href="SAA0105"><img src="icons/units/SAA0105_icon.png" width="21px" /></a></td>
@@ -347,6 +347,12 @@
         <td><code>sra0307</code></td>
         <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SRA0307">Zenith: Tech 3 Heavy Torpedo Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRA0308"><img src="icons/units/SRA0308_icon.png" width="21px" /></a></td>
+        <td><code>sra0308</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SRA0308">Diespiter: Tech 3 Heavy Saturation Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SRA0310"><img src="icons/units/SRA0310_icon.png" width="21px" /></a></td>

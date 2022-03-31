@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>2.1</td>
+            <td>2.2</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -33,7 +33,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
-            <td>7</td>
+            <td>8</td>
         </tr>
         <tr>
             <td align="right"><strong>Seraphim:</strong></td>
@@ -41,7 +41,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>17</td>
+            <td>18</td>
         </tr>
     </tbody>
 </table>
@@ -68,7 +68,7 @@
 <brewwikimodunits>
 
 ## Units
-Version 2.1 contains the following units:
+Version 2.2 contains the following units:
 
 ### UEF
 <table>
@@ -105,6 +105,7 @@ Version 2.1 contains the following units:
     <tr>
         <td><img src="icons/T3.png" title="T3" /></td>
         <td><a href="SRA0313"><img src="icons/units/SRA0313_icon.png" title="Tech 3 Penetration Fighter" width="64px" /></a></td>
+        <td><a href="SRA0308"><img src="icons/units/SRA0308_icon.png" title="Tech 3 Heavy Saturation Bomber" width="64px" /></a></td>
         <td><a href="SRA0314"><img src="icons/units/SRA0314_icon.png" title="Tech 3 Penetrator Bomber" width="64px" /></a></td>
         <td><a href="SRA0315"><img src="icons/units/SRA0315_icon.png" title="Tech 3 Interdiction Gunship" width="64px" /></a></td>
     </tr>

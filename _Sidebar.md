@@ -232,6 +232,7 @@
 <p>
 
 * <a href="SRA0401" title="Simurgh">Experimental Aircraft Carrier</a>
+* <a href="SRA0308" title="Diespiter">Tech 3 Heavy Saturation Bomber</a>
 * <a href="SRA0315" title="Xiphos">Tech 3 Interdiction Gunship</a>
 * <a href="SRA0313" title="Twilight Patron">Tech 3 Penetration Fighter</a>
 * <a href="SRA0314" title="Sanguine Tyrant">Tech 3 Penetrator Bomber</a>

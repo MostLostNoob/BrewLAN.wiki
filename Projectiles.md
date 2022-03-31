@@ -564,6 +564,50 @@ A list of all projectiles used by the weapons of units in this wiki.
 </p>
 </details>
 
+### CIF Neutron Carpet Bomb
+<details>
+<summary>[Show] Neutron Cluster Bomb</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>ID:</strong></td>
+            <td><code title="/mods/brewlan_units/brewair/projectiles/cifneutroncarpetbomb/cifneutroncarpetbomb_proj.bp">/mods/brewlan_units/...</code> <span title="/mods/brewlan_units/brewair/projectiles/cifneutroncarpetbomb/cifneutroncarpetbomb_proj.bp">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Source:</strong></td>
+            <td>BrewLAN: Penetration</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Users:</strong></td>
+            <td><a href="SRA0308"><code>sra0308</code></a><br />
+</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Categories:</strong></td>
+            <td>
+<code>CYBRAN</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Flags:</strong></td>
+            <td>Destroy on water</td>
+        </tr>
+    </table>
+</p>
+</details>
+
 ### CPM Tyrant AGM
 <details>
 <summary>[Show] Iridium Tyrant Air-Surface-Missile</summary>
