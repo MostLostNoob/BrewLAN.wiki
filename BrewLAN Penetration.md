@@ -33,7 +33,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
-            <td>8</td>
+            <td>9</td>
         </tr>
         <tr>
             <td align="right"><strong>Seraphim:</strong></td>
@@ -41,7 +41,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>18</td>
+            <td>19</td>
         </tr>
     </tbody>
 </table>
@@ -96,6 +96,10 @@ Version 2.2 contains the following units:
 
 ### Cybran
 <table>
+    <tr>
+        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="SRA0108"><img src="icons/units/SRA0108_icon.png" title="Tech 1 Light Saturation Bomber" width="64px" /></a></td>
+    </tr>
     <tr>
         <td><img src="icons/T2.png" title="T2" /></td>
         <td><a href="SRA0212"><img src="icons/units/SRA0212_icon.png" title="Tech 2 Combat Fighter" width="64px" /></a></td>

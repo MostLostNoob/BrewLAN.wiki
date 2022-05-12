@@ -583,7 +583,7 @@ A list of all projectiles used by the weapons of units in this wiki.
         </tr>
         <tr>
             <td align="right"><strong>Users:</strong></td>
-            <td><a href="SRA0308"><code>sra0308</code></a><br />
+            <td><a href="SRA0108"><code>sra0108</code></a><br /><a href="SRA0308"><code>sra0308</code></a><br />
 </td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>

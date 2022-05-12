@@ -1,5 +1,11 @@
-10 units have the <code>BOMBER</code> category.
+11 units have the <code>BOMBER</code> category.
 <table>
+    <tr>
+        <td><a href="SRA0108"><img src="icons/units/SRA0108_icon.png" width="21px" /></a></td>
+        <td><code>sra0108</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SRA0108">Tinia: Tech 1 Light Saturation Bomber</a></td>
+    </tr>
     <tr>
         <td><a href="SAA0211"><img src="icons/units/SAA0211_icon.png" width="21px" /></a></td>
         <td><code>saa0211</code></td>

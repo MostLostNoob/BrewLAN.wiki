@@ -239,6 +239,7 @@
 * <a href="SRA0212" title="Dioscuri">Tech 2 Combat Fighter</a>
 * <a href="SRA0402" title="Talon">Tech 2 Fighter/Bomber</a>
 * <a href="SRA0211" title="Condor">Tech 2 Tactical Bomber</a>
+* <a href="SRA0108" title="Tinia">Tech 1 Light Saturation Bomber</a>
 </p>
 </details>
 <details>

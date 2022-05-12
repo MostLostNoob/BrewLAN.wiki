@@ -1,4 +1,4 @@
-49 units have the <code>AIR</code> category.
+50 units have the <code>AIR</code> category.
 <table>
     <tr>
         <td><a href="SAA0105"><img src="icons/units/SAA0105_icon.png" width="21px" /></a></td>
@@ -29,6 +29,12 @@
         <td><code>sra0106</code></td>
         <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SRA0106">Gannet: Tech 1 Light Torpedo Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRA0108"><img src="icons/units/SRA0108_icon.png" width="21px" /></a></td>
+        <td><code>sra0108</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SRA0108">Tinia: Tech 1 Light Saturation Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SSA0105"><img src="icons/units/SSA0105_icon.png" width="21px" /></a></td>
