@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>0.7</td>
+            <td>0.8</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -68,7 +68,7 @@
 <brewwikimodunits>
 
 ## Units
-Version 0.7 contains the following units:
+Version 0.8 contains the following units:
 
 ### UEF
 <table>

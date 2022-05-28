@@ -1,4 +1,4 @@
-128 units have the <code>STRUCTURE</code> category.
+131 units have the <code>STRUCTURE</code> category.
 <table>
     <tr>
         <td><a href="SAB0105"><img src="icons/units/SAB0105_icon.png" width="21px" /></a></td>
@@ -407,6 +407,24 @@
         <td><code>sab5301</code></td>
         <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SAB5301">Aegis: Tech 3 Shield Wall Section</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAB5384"><img src="icons/units/SAB5384_icon.png" width="21px" /></a></td>
+        <td><code>sab5384</code></td>
+        <td><a href="BrewLAN Caffe Corretto"><img src="icons/mods/brewlan-caffe-corretto.png" width="21px" /></a></td>
+        <td><a href="SAB5384">Tech 3 Shield Regen Boost Node</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAB5385"><img src="icons/units/SAB5385_icon.png" width="21px" /></a></td>
+        <td><code>sab5385</code></td>
+        <td><a href="BrewLAN Caffe Corretto"><img src="icons/mods/brewlan-caffe-corretto.png" width="21px" /></a></td>
+        <td><a href="SAB5385">Tech 3 Engineering Boost Node</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAB5386"><img src="icons/units/SAB5386_icon.png" width="21px" /></a></td>
+        <td><code>sab5386</code></td>
+        <td><a href="BrewLAN Caffe Corretto"><img src="icons/mods/brewlan-caffe-corretto.png" width="21px" /></a></td>
+        <td><a href="SAB5386">Tech 3 Regeneration Boost Node</a></td>
     </tr>
     <tr>
         <td><a href="SAB9301"><img src="icons/units/SAB9301_icon.png" width="21px" /></a></td>

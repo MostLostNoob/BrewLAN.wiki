@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>0.3</td>
+            <td>0.4</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -28,12 +28,16 @@
             <td>6</td>
         </tr>
         <tr>
+            <td align="right"><strong>Aeon:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Cybran:</strong></td>
             <td>4</td>
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>10</td>
+            <td>13</td>
         </tr>
     </tbody>
 </table>
@@ -45,10 +49,21 @@
 <blockquote>Coffee with a shot; adds turrets and buff nodes. All units built by BrewLAN field engineers.</blockquote>
 
 <brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#units">Units</a>
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+</details>
 </brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
-Version 0.3 contains the following units:
+
+## Units
+Version 0.4 contains the following units:
 
 ### UEF
 <table>
@@ -69,6 +84,16 @@ Version 0.3 contains the following units:
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
         <td><a href="SEB2402"><img src="icons/units/SEB2402_icon.png" title="Experimental Anti-Air Defense" width="64px" /></a></td>
+    </tr>
+</table>
+
+### Aeon
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SAB5385"><img src="icons/units/SAB5385_icon.png" title="Tech 3 Engineering Boost Node" width="64px" /></a></td>
+        <td><a href="SAB5386"><img src="icons/units/SAB5386_icon.png" title="Tech 3 Regeneration Boost Node" width="64px" /></a></td>
+        <td><a href="SAB5384"><img src="icons/units/SAB5384_icon.png" title="Tech 3 Shield Regen Boost Node" width="64px" /></a></td>
     </tr>
 </table>
 

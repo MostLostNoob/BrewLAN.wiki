@@ -458,6 +458,15 @@
 </p>
 </details>
 <details>
+<summary>Aeon</summary>
+<p>
+
+* <a href="SAB5385" title="SAB5385">Tech 3 Engineering Boost Node</a>
+* <a href="SAB5386" title="SAB5386">Tech 3 Regeneration Boost Node</a>
+* <a href="SAB5384" title="SAB5384">Tech 3 Shield Regen Boost Node</a>
+</p>
+</details>
+<details>
 <summary>Cybran</summary>
 <p>
 

@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>2.2</td>
+            <td>2.3</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -68,7 +68,7 @@
 <brewwikimodunits>
 
 ## Units
-Version 2.2 contains the following units:
+Version 2.3 contains the following units:
 
 ### UEF
 <table>
