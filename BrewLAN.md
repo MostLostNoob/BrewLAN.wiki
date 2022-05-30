@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>0.899</td>
+            <td>0.8991</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -29,7 +29,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
-            <td>34</td>
+            <td>35</td>
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
@@ -41,7 +41,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>162</td>
+            <td>163</td>
         </tr>
     </tbody>
 </table>
@@ -79,7 +79,7 @@ Shortly thereafter on the 13th of October 2009 the first public download of *Bre
 <brewwikimodunits>
 
 ## Units
-Version 0.899 contains the following units:
+Version 0.8991 contains the following units:
 
 ### UEF
 <table>
@@ -171,7 +171,7 @@ Version 0.899 contains the following units:
         <td><a href="SAB2221"><img src="icons/units/SAB2221_icon.png" title="Tech 2 Proximity Mine" width="64px" /></a></td>
     </tr>
     <tr>
-        <td rowspan="2"><img src="icons/T3.png" title="T3" /></td>
+        <td rowspan="3"><img src="icons/T3.png" title="T3" /></td>
         <td><a href="SAB0104"><img src="icons/units/SAB0104_icon.png" title="Tech 3 Engineering Station" width="64px" /></a></td>
         <td><a href="SAB1312"><img src="icons/units/SAB1312_icon.png" title="Tech 3 Shielded Mass Extractor" width="64px" /></a></td>
         <td><a href="SAB1313"><img src="icons/units/SAB1313_icon.png" title="Tech 3 Shielded Mass Fabricator" width="64px" /></a></td>
@@ -186,9 +186,12 @@ Version 0.899 contains the following units:
         <td><a href="SAL0324"><img src="icons/units/SAL0324_icon.png" title="Tech 3 Mobile Sensor Array" width="64px" /></a></td>
         <td><a href="SAL0311"><img src="icons/units/SAL0311_icon.png" title="Tech 3 Armored Assault Tank" width="64px" /></a></td>
         <td><a href="SAL0320"><img src="icons/units/SAL0320_icon.png" title="Tech 3 Mobile Anti-Air Defense" width="64px" /></a></td>
+        <td><a href="SAL0312"><img src="icons/units/SAL0312_icon.png" title="Tech 3 Mobile Missile Launcher" width="64px" /></a></td>
         <td><a href="SAL0322"><img src="icons/units/SAL0322_icon.png" title="Tech 3 Mobile Shield Generator" width="64px" /></a></td>
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" title="Tech 3 Heavy Air Transport" width="64px" /></a></td>
         <td><a href="SAL0321"><img src="icons/units/SAL0321_icon.png" title="Tech 3 Mobile Strategic Missile Defense" width="64px" /></a></td>
+    </tr>
+    <tr>
         <td><a href="SAB2222"><img src="icons/units/SAB2222_icon.png" title="Tech 3 Nuclear Mine" width="64px" /></a></td>
     </tr>
     <tr>
@@ -786,23 +789,23 @@ Field<br />FieldRemove</td>
         <tr><td align="center" colspan="2"><b>Buffs</b></td></tr>
         <tr><td align="center" colspan="2"><b>Regen</b></td></tr>
         <tr>
-            <td align="right"><strong>Level1</strong></td>
+            <td align="right"><strong>Level 1</strong></td>
             <td>10</td>
         </tr>
         <tr>
-            <td align="right"><strong>Level2</strong></td>
+            <td align="right"><strong>Level 2</strong></td>
             <td>20</td>
         </tr>
         <tr>
-            <td align="right"><strong>Level3</strong></td>
+            <td align="right"><strong>Level 3</strong></td>
             <td>30</td>
         </tr>
         <tr>
-            <td align="right"><strong>Level4</strong></td>
+            <td align="right"><strong>Level 4</strong></td>
             <td>40</td>
         </tr>
         <tr>
-            <td align="right"><strong>Level5</strong></td>
+            <td align="right"><strong>Level 5</strong></td>
             <td>50</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
@@ -1653,11 +1656,11 @@ Field<br />FieldRemove</td>
         </tr>
         <tr><td align="center" colspan="2"><b>Slope To<br />Terrain Axis</b></td></tr>
         <tr>
-            <td align="right"><strong>Axis1</strong></td>
+            <td align="right"><strong>Axis 1</strong></td>
             <td>y</td>
         </tr>
         <tr>
-            <td align="right"><strong>Axis2</strong></td>
+            <td align="right"><strong>Axis 2</strong></td>
             <td>x</td>
         </tr>
         <tr><td align="center" colspan="2"><b>Invert Axis</b></td></tr>

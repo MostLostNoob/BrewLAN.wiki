@@ -73,6 +73,7 @@
 * <a href="SAB2306" title="Orbos">Tech 3 Heavy Point Defense</a>
 * <a href="SAB2308" title="Flash Flood">Tech 3 Heavy Torpedo Launcher</a>
 * <a href="SAL0320" title="Armillary">Tech 3 Mobile Anti-Air Defense</a>
+* <a href="SAL0312" title="Cygnus X-1">Tech 3 Mobile Missile Launcher</a>
 * <a href="SAL0324" title="Metatron">Tech 3 Mobile Sensor Array</a>
 * <a href="SAL0322" title="Flame Lotus">Tech 3 Mobile Shield Generator</a>
 * <a href="SAL0321" title="Scarab">Tech 3 Mobile Strategic Missile Defense</a>

@@ -1,5 +1,11 @@
-6 units have the <code>SILO</code> category.
+7 units have the <code>SILO</code> category.
 <table>
+    <tr>
+        <td><a href="SAL0312"><img src="icons/units/SAL0312_icon.png" width="21px" /></a></td>
+        <td><code>sal0312</code></td>
+        <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
+        <td><a href="SAL0312">Cygnus X-1: Tech 3 Mobile Missile Launcher</a></td>
+    </tr>
     <tr>
         <td><a href="SAL0321"><img src="icons/units/SAL0321_icon.png" width="21px" /></a></td>
         <td><code>sal0321</code></td>
