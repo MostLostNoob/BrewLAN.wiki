@@ -282,7 +282,7 @@ A list of all projectiles used by the weapons of units in this wiki.
 
 ### CIF Tox Missile Tactical 01
 <details>
-<summary>[Show] Missile</summary>
+<summary>[Show] Toxotes Loa Tactical Missile</summary>
 <p>
     <table>
         <tr>
@@ -1275,6 +1275,58 @@ A list of all projectiles used by the weapons of units in this wiki.
             <td align="right"><strong>Categories:</strong></td>
             <td>
 <code>AEON</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Flags:</strong></td>
+            <td>Destroy on water</td>
+        </tr>
+    </table>
+</p>
+</details>
+
+### AIF Missile Serpentine 03
+<details>
+<summary>[Show] Missile</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/3.png" /></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>ID:</strong></td>
+            <td><code title="/projectiles/aifmissileserpentine03/aifmissileserpentine03_proj.bp">/projectiles/aifmiss...</code> <span title="/projectiles/aifmissileserpentine03/aifmissileserpentine03_proj.bp">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Source:</strong></td>
+            <td>Forged Alliance</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Users:</strong></td>
+            <td><a href="SAL0312"><code>sal0312</code></a><br />
+</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Health:</strong></td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Categories:</strong></td>
+            <td>
+<code>AEON</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code><br /><code>TACTICAL</code><br /><code>MISSILE</code><br /><code>NOSPLASHDAMAGE</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Acceleration:</strong></td>
+            <td>1.5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn rate:</strong></td>
+            <td>15</td>
         </tr>
         <tr>
             <td align="right"><strong>Flags:</strong></td>

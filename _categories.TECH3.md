@@ -1,4 +1,4 @@
-108 units have the <code>TECH3</code> category.
+109 units have the <code>TECH3</code> category.
 <table>
     <tr>
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
@@ -113,6 +113,12 @@
         <td><code>sal0311</code></td>
         <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SAL0311">Moldavite: Tech 3 Armored Assault Tank</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAL0312"><img src="icons/units/SAL0312_icon.png" width="21px" /></a></td>
+        <td><code>sal0312</code></td>
+        <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
+        <td><a href="SAL0312">Cygnus X-1: Tech 3 Mobile Missile Launcher</a></td>
     </tr>
     <tr>
         <td><a href="SAL0319"><img src="icons/units/SAL0319_icon.png" width="21px" /></a></td>
