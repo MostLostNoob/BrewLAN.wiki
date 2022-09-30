@@ -1172,6 +1172,46 @@ A list of all projectiles used by the weapons of units in this wiki.
 </p>
 </details>
 
+### AIF Bomb Graviton 01
+<details>
+<summary>[Show] Graviton Bomb</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Icon:</strong></td>
+            <td><img src="icons/projectiles/1.png" /></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>ID:</strong></td>
+            <td><code title="/projectiles/aifbombgraviton01/aifbombgraviton01_proj.bp">/projectiles/aifbomb...</code> <span title="/projectiles/aifbombgraviton01/aifbombgraviton01_proj.bp">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Source:</strong></td>
+            <td>Forged Alliance</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Users:</strong></td>
+            <td><a href="SAA0308"><code>saa0308</code></a><br />
+</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Categories:</strong></td>
+            <td>
+<code>AEON</code><br /><code>PROJECTILE</code><br /><code>INDIRECTFIRE</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max speed:</strong></td>
+            <td>40</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Flags:</strong></td>
+            <td>Destroy on water</td>
+        </tr>
+    </table>
+</p>
+</details>
+
 ### AIF Bomb Quark 01
 <details>
 <summary>[Show] Quark Bomb</summary>

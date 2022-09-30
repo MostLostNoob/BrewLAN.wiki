@@ -1,4 +1,4 @@
-100 units have the <code>MOBILE</code> category.
+101 units have the <code>MOBILE</code> category.
 <table>
     <tr>
         <td><a href="SAA0105"><img src="icons/units/SAA0105_icon.png" width="21px" /></a></td>
@@ -203,6 +203,12 @@
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SAA0306">Solaris: Tech 3 Heavy Air Transport</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAA0308"><img src="icons/units/SAA0308_icon.png" width="21px" /></a></td>
+        <td><code>saa0308</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SAA0308">Ishtar: Tech 3 Heavy Saturation Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SAA0313"><img src="icons/units/SAA0313_icon.png" width="21px" /></a></td>

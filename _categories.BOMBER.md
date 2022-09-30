@@ -1,4 +1,4 @@
-11 units have the <code>BOMBER</code> category.
+12 units have the <code>BOMBER</code> category.
 <table>
     <tr>
         <td><a href="SRA0108"><img src="icons/units/SRA0108_icon.png" width="21px" /></a></td>
@@ -35,6 +35,12 @@
         <td><code>ssa0211</code></td>
         <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
         <td><a href="SSA0211">Sinn: Tech 2 Tactical Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAA0308"><img src="icons/units/SAA0308_icon.png" width="21px" /></a></td>
+        <td><code>saa0308</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SAA0308">Ishtar: Tech 3 Heavy Saturation Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SAA0314"><img src="icons/units/SAA0314_icon.png" width="21px" /></a></td>

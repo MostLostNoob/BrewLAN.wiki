@@ -224,6 +224,7 @@
 <summary>Aeon</summary>
 <p>
 
+* <a href="SAA0308" title="Ishtar">Tech 3 Heavy Saturation Bomber</a>
 * <a href="SAA0313" title="Helios">Tech 3 Penetration Fighter</a>
 * <a href="SAA0314" title="Shrieker">Tech 3 Penetrator Bomber</a>
 </p>
