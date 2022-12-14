@@ -104,8 +104,8 @@ Version 2.3 contains the following units:
     <tr>
         <td><img src="icons/T2.png" title="T2" /></td>
         <td><a href="SRA0212"><img src="icons/units/SRA0212_icon.png" title="Tech 2 Combat Fighter" width="64px" /></a></td>
-        <td><a href="SRA0402"><img src="icons/units/SRA0402_icon.png" title="Tech 2 Fighter/Bomber" width="64px" /></a></td>
         <td><a href="SRA4212"><img src="icons/units/SRA4212_icon.png" title="Tech 2 Ambush Fighter" width="64px" /></a></td>
+        <td><a href="SRA0402"><img src="icons/units/SRA0402_icon.png" title="Tech 2 Fighter/Bomber" width="64px" /></a></td>
         <td><a href="SRA0211"><img src="icons/units/SRA0211_icon.png" title="Tech 2 Tactical Bomber" width="64px" /></a></td>
     </tr>
     <tr>
