@@ -1,4 +1,4 @@
-101 units have the <code>MOBILE</code> category.
+102 units have the <code>MOBILE</code> category.
 <table>
     <tr>
         <td><a href="SAA0105"><img src="icons/units/SAA0105_icon.png" width="21px" /></a></td>
@@ -161,6 +161,12 @@
         <td><code>sra0402</code></td>
         <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
         <td><a href="SRA0402">Talon: Tech 2 Fighter/Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRA4212"><img src="icons/units/SRA4212_icon.png" width="21px" /></a></td>
+        <td><code>sra4212</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SRA4212">Orlok: Tech 2 Ambush Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SRL0209"><img src="icons/units/SRL0209_icon.png" width="21px" /></a></td>

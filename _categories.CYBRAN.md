@@ -1,4 +1,4 @@
-60 units have the <code>CYBRAN</code> category.
+61 units have the <code>CYBRAN</code> category.
 <table>
     <tr>
         <td><a href="SRA0106"><img src="icons/units/SRA0106_icon.png" width="21px" /></a></td>
@@ -77,6 +77,12 @@
         <td><code>sra0402</code></td>
         <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
         <td><a href="SRA0402">Talon: Tech 2 Fighter/Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRA4212"><img src="icons/units/SRA4212_icon.png" width="21px" /></a></td>
+        <td><code>sra4212</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SRA4212">Orlok: Tech 2 Ambush Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SRB1201"><img src="icons/units/SRB1201_icon.png" width="21px" /></a></td>

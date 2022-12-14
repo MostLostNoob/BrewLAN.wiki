@@ -238,6 +238,7 @@
 * <a href="SRA0315" title="Xiphos">Tech 3 Interdiction Gunship</a>
 * <a href="SRA0313" title="Twilight Patron">Tech 3 Penetration Fighter</a>
 * <a href="SRA0314" title="Sanguine Tyrant">Tech 3 Penetrator Bomber</a>
+* <a href="SRA4212" title="Orlok">Tech 2 Ambush Fighter</a>
 * <a href="SRA0212" title="Dioscuri">Tech 2 Combat Fighter</a>
 * <a href="SRA0402" title="Talon">Tech 2 Fighter/Bomber</a>
 * <a href="SRA0211" title="Condor">Tech 2 Tactical Bomber</a>
