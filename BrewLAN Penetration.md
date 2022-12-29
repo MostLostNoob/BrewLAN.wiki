@@ -29,7 +29,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
-            <td>3</td>
+            <td>4</td>
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
@@ -41,7 +41,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>21</td>
+            <td>22</td>
         </tr>
     </tbody>
 </table>
@@ -87,6 +87,10 @@ Version 2.3 contains the following units:
 
 ### Aeon
 <table>
+    <tr>
+        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="SAA0108"><img src="icons/units/SAA0108_icon.png" title="Tech 1 Light Saturation Bomber" width="64px" /></a></td>
+    </tr>
     <tr>
         <td><img src="icons/T3.png" title="T3" /></td>
         <td><a href="SAA0313"><img src="icons/units/SAA0313_icon.png" title="Tech 3 Penetration Fighter" width="64px" /></a></td>

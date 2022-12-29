@@ -1,5 +1,11 @@
-12 units have the <code>BOMBER</code> category.
+13 units have the <code>BOMBER</code> category.
 <table>
+    <tr>
+        <td><a href="SAA0108"><img src="icons/units/SAA0108_icon.png" width="21px" /></a></td>
+        <td><code>saa0108</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SAA0108">Anunītu: Tech 1 Light Saturation Bomber</a></td>
+    </tr>
     <tr>
         <td><a href="SRA0108"><img src="icons/units/SRA0108_icon.png" width="21px" /></a></td>
         <td><code>sra0108</code></td>

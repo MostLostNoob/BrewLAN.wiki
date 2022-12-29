@@ -1191,7 +1191,7 @@ A list of all projectiles used by the weapons of units in this wiki.
         </tr>
         <tr>
             <td align="right"><strong>Users:</strong></td>
-            <td><a href="SAA0308"><code>saa0308</code></a><br />
+            <td><a href="SAA0108"><code>saa0108</code></a><br /><a href="SAA0308"><code>saa0308</code></a><br />
 </td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>

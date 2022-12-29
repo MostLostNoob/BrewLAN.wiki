@@ -1,4 +1,4 @@
-102 units have the <code>MOBILE</code> category.
+103 units have the <code>MOBILE</code> category.
 <table>
     <tr>
         <td><a href="SAA0105"><img src="icons/units/SAA0105_icon.png" width="21px" /></a></td>
@@ -11,6 +11,12 @@
         <td><code>saa0106</code></td>
         <td><a href="BrewLAN"><img src="icons/mods/brewlan.png" width="21px" /></a></td>
         <td><a href="SAA0106">Saksinokka: Tech 1 Light Torpedo Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAA0108"><img src="icons/units/SAA0108_icon.png" width="21px" /></a></td>
+        <td><code>saa0108</code></td>
+        <td><a href="BrewLAN Penetration"><img src="icons/mods/brewlan-penetration.png" width="21px" /></a></td>
+        <td><a href="SAA0108">Anunītu: Tech 1 Light Saturation Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SAL0119"><img src="icons/units/SAL0119_icon.png" width="21px" /></a></td>
